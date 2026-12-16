@@ -200,7 +200,7 @@ static class PhotoCatalog {
  static HttpClient MakeClient(){
     var c=new HttpClient(new HttpClientHandler{AllowAutoRedirect=false,UseCookies=false,AutomaticDecompression=DecompressionMethods.All}){
        Timeout=TimeSpan.FromSeconds(7),MaxResponseContentBufferSize=4500000};
-    c.DefaultRequestHeaders.UserAgent.ParseAdd("CoreTune/4.2 (Windows; Headphones artwork)");
+    c.DefaultRequestHeaders.UserAgent.ParseAdd("CoreTune/4.3 (Windows; Headphones artwork)");
     return c;
  }
  static async Task<byte[]> Fetch(string url,bool image,CancellationToken ct){

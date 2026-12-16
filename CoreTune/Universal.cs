@@ -51,7 +51,7 @@ sealed partial class PanelForm {
     var match=Db.Best(Selected(audio),displayName);
     audio.filter=match?.Id??"";audio.enabled=match!=null;
  }
- bool AirEnabled=>GenericMode&&(Library.Key(generic).Contains("airpods")||Library.Key(generic).Contains("beats")||Selected(SoundForPair())?.Apple==true);
+ bool AirEnabled=>AirPodsOutput||GenericMode&&(Library.Key(generic).Contains("beats")||Selected(SoundForPair())?.Apple==true);
  object UniversalState(){
     var audio=SoundForPair();
     var m=Selected(audio);if(!GenericMode&&!Buds.online)m=null;var visual=ArtState(m,audio);var best=Db.Best(m,displayName);
@@ -59,7 +59,8 @@ sealed partial class PanelForm {
     return new{visual,audio,pinned,endpoint=generic,route=GenericMode?HashId(altEndpoint):"",assign=ShownBuds.identity.Length==16&&(GenericMode||Buds.online),
       model=m?.Title??displayName,make=m?.brand??"",code=m?.code??"",match=best?.Id??"",current=current?.name??"",source=current?.source??"",
       bands=current?.gains,pad=current?.pad??0,models=Db.Models.Count,filters=Db.Eq.Count,names=Db.Count,brands=Db.Brands,stamp=Db.Stamp,databusy,
-      remote=remoteType,remoteInfo,remoteBusy,single=remoteSingle,modes=remoteModes,air=AirEnabled,adapter=GenericMode?ExternalMonitor.Adapter(generic)?.brand??"":""};
+      remote=remoteType,remoteInfo,remoteBusy,single=remoteSingle,modes=remoteModes,air=AirEnabled,
+      airPods=AirPodsOutput,controls=apple?.Pods.Controls,adapter=GenericMode?ExternalMonitor.Adapter(generic)?.brand??"":""};
  }
  void SwitchOutput(string name,string id,bool pin,string detected=""){
     if(closed)return;
@@ -84,6 +85,7 @@ sealed partial class PanelForm {
  void DropRemote(){
     var old=remoteLife;remoteLife=null;
     old?.Cancel();old?.Dispose();
+    apple?.Dispose();apple=null;
     if(watch!=null){
        var last=watch;watch=null;
        try{last.Stop();}catch{}
@@ -99,7 +101,7 @@ sealed partial class PanelForm {
     bool same=!variantChange&&seenRadio!=0&&foreign.left==cells.l&&foreign.right==cells.r&&foreign.box==cells.box&&foreign.chargeL==cells.cl&&foreign.chargeR==cells.cr&&foreign.chargeCase==cells.cb&&foreign.wearL==cells.wl&&foreign.wearR==cells.wr&&foreign.noise==Math.Max(0,cells.mode)&&foreign.remoteNoise==(cells.choices>1);
     seenRadio=Now;
     if(same&&remoteType=="air")return;
-    foreign.online=true;foreign.status=remoteType=="air"?"BLE · примерно":"Данные получены";
+    foreign.online=true;foreign.status=remoteType=="air"?"BLE · примерно":remoteType=="aap"?"AirPods · WPods":"Данные получены";
     foreign.left=cells.l;foreign.right=cells.r;foreign.box=cells.box;
     foreign.chargeL=cells.cl;foreign.chargeR=cells.cr;foreign.chargeCase=cells.cb;
     foreign.wearL=cells.wl;foreign.wearR=cells.wr;foreign.noise=Math.Max(0,cells.mode);
@@ -116,14 +118,16 @@ sealed partial class PanelForm {
     Check("Правый",cells.r,cells.cr,ref lowRight);
     Check("Кейс",cells.box,cells.cb,ref lowBox);
     if(low.Count!=0)tray.ShowBalloonTip(5000,HeadsetTitle+" • Низкий заряд",string.Join(" · ",low),ToolTipIcon.Info);
-    if(remoteType=="air")removal.Observe(cells.wl,cells.wr,prefs.PauseSetting,Now);
+    if(remoteType is "air" or "aap")removal.Observe(cells.wl,cells.wr,prefs.PauseSetting,Now);
     Push();
  }
  void StartAir(){
     if(!AirEnabled)return;
     var models=Library.Bundled().Where(m=>m.Apple&&m.code.StartsWith("PID ")).ToArray();
-    var expected=Selected(SoundForPair());
+    // A default Windows label like "AirPods Pro" does not identify a generation.
+    var expected=Db.Models.GetValueOrDefault(SoundForPair().model??"");
     string filter=expected?.Apple==true?expected.code:"";
+    bool pods=AirPodsOutput;
     var w=new BluetoothLEAdvertisementWatcher{ScanningMode=BluetoothLEScanningMode.Passive};
     watch=w;
     ulong address=0;long stamp=0;int count=0;Cells? previous=null;
@@ -138,6 +142,7 @@ sealed partial class PanelForm {
              if(cells==null||!cells.Present||filter!=""&&code!=filter)continue;
              var m=models.FirstOrDefault(x=>x.code==code);
              if(m==null)continue;
+             if(filter==""&&pods&&m.brand!="Apple")continue;
              var source=e.BluetoothAddress;
              OnUi(()=>{
                 if(Now-stamp>16000){address=0;count=0;previous=null;removal.Reset();}
@@ -176,7 +181,8 @@ sealed partial class PanelForm {
  }
  async Task Noise(int target){
     if(GenericMode){
-       if(remoteType=="native"&&foreign.remoteNoise&&target>=0&&target<remoteModes)await ReadRemote(target);
+       if(remoteType=="aap"&&foreign.remoteNoise&&target>=0&&target<remoteModes)await AppleSetting(13,target+1);
+       else if(remoteType=="native"&&foreign.remoteNoise&&target>=0&&target<remoteModes)await ReadRemote(target);
        else Note("Нет подтверждённого управления шумом");
        return;
     }
@@ -201,6 +207,11 @@ sealed partial class PanelForm {
     if(cmd=="photoStop"){previewPhoto?.Cancel();return true;}
     if(cmd=="artSave"){SaveArt(d);return true;}
     if(cmd=="routes"){OutputList();return true;}
+    if(cmd=="airSetting"){await AppleSetting(d.GetProperty("id").GetInt32(),Value(d,100));return true;}
+    if(cmd=="wpodsInfo"){
+       System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo("https://github.com/FPNDev/wpods#before-you-install"){UseShellExecute=true});
+       return true;
+    }
     if(cmd=="route"){
        if(Id()==""){SwitchOutput("","",false);_=DiscoverAudio();}
        else if(Outputs().SingleOrDefault(x=>x.key==Id()) is Endpoint e){
@@ -214,7 +225,8 @@ sealed partial class PanelForm {
        var action=Id();
        if(action=="refresh"){await ReadRemote();return true;}
        DropRemote();
-       if(action=="air"&&AirEnabled){
+       if(action=="aap"&&AirPodsOutput){_=MonitorPods();}
+       else if(action=="air"&&AirEnabled){
           remoteType="air";try{StartAir();}catch{DropRemote();remoteInfo="Bluetooth LE недоступен";}
        }else if(action=="bas"||action=="native"&&ExternalMonitor.Adapter(generic)!=null){
           remoteType=action;remoteLife=new();await ReadRemote();
@@ -250,7 +262,7 @@ sealed partial class PanelForm {
     switch(cmd){
        case "pickModel":
           if(!GenericMode||Id()!=""&&!Db.Models.ContainsKey(Id()))return true;
-          if(remoteType=="air")DropRemote();
+          if(remoteType is "air" or "aap")DropRemote();
           tone.model=Id();AutomaticCorrection();break;
        case "pickFilter":
           if(!Db.Eq.ContainsKey(Id()))return true;

@@ -1,4 +1,4 @@
-CoreTune 4.2 Universal • CoreTune contributors
+CoreTune 4.3 Universal • CoreTune contributors
 Developed by @arseniyafanasyev (https://t.me/arseniyafanasyev)
 https://github.com/opyatiy/CoreTune
 Independent project. Samsung, Galaxy and Galaxy Buds are trademarks of their respective owners.
@@ -12,7 +12,7 @@ https://github.com/Omega-Destroyer/PairFree/tree/b105387648619880d4899e63553beef
 https://github.com/Omega-Destroyer/PairFree/blob/b105387648619880d4899e63553beef0595b3423/CONTRIBUTORS.md
 On 2026-12-16 CoreTune contributors transformed and supplemented public product data,
 aliases, battery field offsets and identifiers for Models.json, Soundcore.json and Jbl.json.
-CoreTune 4.2 includes 327 PairFree Studio SVG device drawings from assets/devices,
+CoreTune 4.3 includes 327 PairFree Studio SVG device drawings from assets/devices,
 copied with normalized filenames. Their geometry and the device name table from
 DeviceArtTable.kt are used for an offline index and a different rendering of the paths.
 https://github.com/Omega-Destroyer/PairFree/tree/b105387648619880d4899e63553beef0595b3423/assets/devices
@@ -88,9 +88,17 @@ Retain these credits when redistributing the measurements or derived spatial fil
 External interoperability references and prerequisites
 GalaxyBudsClient (timschneeb, GPL-3.0, revision 591e724) was consulted for Bluetooth protocol information.
 https://github.com/timschneeb/GalaxyBudsClient
-Equalizer APO is an optional separate application under the GPL. It is not bundled.
-https://sourceforge.net/projects/equalizerapo/
-Windows, .NET Desktop Runtime and Edge WebView2 Runtime are installed separately.
+The full build embeds the unmodified installer of Equalizer APO 1.4.2 x64,
+Jonas Thedering and contributors, GPL version 2 or later. Installation is optional.
+https://sourceforge.net/projects/equalizerapo/files/1.4.2/
+Use the license dialog to export the source archive, including EqualizerAPO-src-1.4.2.zip,
+EqualizerAPO-License.txt, CoreTune source and .NET licenses and notices.
+WPods (FPNDev, GPL-3.0) and LibrePods contributors provided interoperability references.
+https://github.com/FPNDev/wpods/tree/30dc36db1c45aa4dbdfea1dbe67354eba6bac6ef
+https://github.com/librepods-org/librepods/blob/89356c08cea3db0b6b54792d9329d09a87cc85fa/docs/control_commands.md
+CoreTune's AirPods controls are independent of Apple. WPods is not included.
+The Windows x64 full release includes .NET Desktop Runtime. Windows and Edge WebView2
+Runtime are installed separately.
 https://github.com/dotnet/runtime/blob/main/LICENSE.TXT
 https://developer.microsoft.com/microsoft-edge/webview2/
 Windows SDK projections and Microsoft runtime support are governed by applicable Microsoft terms.

@@ -163,7 +163,7 @@ sealed class Library {
  }
  public async Task<int> Update(CancellationToken ct){
     using var http=new HttpClient(new HttpClientHandler{AllowAutoRedirect=false}){Timeout=TimeSpan.FromSeconds(18),MaxResponseContentBufferSize=6000000};
-    http.DefaultRequestHeaders.UserAgent.ParseAdd("CoreTune/4.2");
+    http.DefaultRequestHeaders.UserAgent.ParseAdd("CoreTune/4.3");
     var extra=new List<ModelItem>();
     foreach(var group in Sources.Chunk(4)){
       var rows=await Task.WhenAll(group.Select(async k=>{

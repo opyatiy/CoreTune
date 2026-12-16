@@ -5,11 +5,11 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/opyatiy/CoreTune/releases/download/v4.2.0/CoreTune-4.2-win-x64.zip"><img src="docs/download.svg" width="280" height="46" alt="Скачать CoreTune для Windows x64"></a>
+  <a href="https://github.com/opyatiy/CoreTune/releases/download/v4.3.0/CoreTune-4.3-win-x64.exe"><img src="docs/download.svg" width="280" height="46" alt="Скачать CoreTune для Windows x64"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/opyatiy/CoreTune/releases/tag/v4.2.0">Версия 4.2.0</a> ·
+  <a href="https://github.com/opyatiy/CoreTune/releases/tag/v4.3.0">Версия 4.3.0</a> ·
   <a href="GUIDE.md">Руководство</a> ·
   <a href="GUIDE.md#совместимость">Совместимость</a> ·
   <a href="https://github.com/opyatiy/CoreTune/issues">Сообщить об ошибке</a>
@@ -32,11 +32,11 @@
 
 ## Быстрый запуск
 
-1. Установите [.NET 8 Desktop Runtime x64](https://dotnet.microsoft.com/download/dotnet/8.0) и [WebView2](https://developer.microsoft.com/microsoft-edge/webview2/), если их ещё нет.
-2. [Скачайте ZIP для Windows x64](https://github.com/opyatiy/CoreTune/releases/download/v4.2.0/CoreTune-4.2-win-x64.zip), распакуйте и запустите `CoreTune.exe`. У сборки нет цифровой подписи.
-3. Подключите наушники в Windows. Если CoreTune не узнает модель, выберите её в разделе **Мои устройства → Модели**.
+1. Подключите наушники и выберите их для воспроизведения звука в Windows.
+2. [Скачайте и откройте CoreTune для Windows x64](https://github.com/opyatiy/CoreTune/releases/download/v4.3.0/CoreTune-4.3-win-x64.exe). В одном EXE уже есть .NET 8 и установщик Equalizer APO. Сборка без цифровой подписи.
+3. На вкладке **Эквалайзер** нажмите **Установить Equalizer APO**. Подтвердите установку и отметьте стереовыход наушников в Device Selector. Если APO настроен, этот шаг можно пропустить.
 
-Для системного эквалайзера нужен [Equalizer APO](https://sourceforge.net/projects/equalizerapo/). При установке выберите [стереовыход наушников](GUIDE.md#установка).
+**AirPods** · Для эквалайзера достаточно шагов выше. Для управления шумом через **Шум и фон** нужна отдельно установленная служба WPods. Она меняет работу Bluetooth-адаптера на всём ПК. [Как подключить AirPods и что доступно](GUIDE.md#airpods).
 
 ---
 

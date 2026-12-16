@@ -1,5 +1,6 @@
 using CoreTune;
 using System.Text.Json;
+using System.IO.Pipes;
 static void Expect(bool flag,string name){if(!flag)throw new Exception(name);Console.WriteLine("OK "+name);}
 var radio=new Radio();radio.Changed=()=>{};radio.Held=_=>{};radio.Notify=_=>{};
 var s=radio.State;
@@ -345,4 +346,60 @@ Expect(DeviceNames.Pick(db,"Наушники (Подарок)","USB Audio","")==
 Expect(DeviceNames.Identify(db,"My WH-1000XM5 case")==null,"no loose substring match");
 Expect(DeviceNames.Title("Bluetooth Audio",webSony,true,true)=="Sony WH-1000XM5","resolve the same title for all surfaces");
 Expect(DeviceNames.Title("Galaxy Buds Core",null,false,false)=="Наушники","no placeholder Galaxy during detection");
+
+var pods=new AirPods();
+Expect(pods.Command(13,2)==null&&!pods.Read([4,0,4,0,9,0,13,0]),"AirPods require a valid mode report");
+Expect(pods.Read([4,0,4,0,9,0,13,3,0,0,0])&&pods.State is {choices:3,mode:2}&&pods.Command(13,4)==null,"transparency with no unreported adaptive mode");
+Expect(pods.Command(13,2)!.SequenceEqual(new byte[]{4,0,4,0,9,0,13,2,0,0,0})&&pods.State.mode==2,"ANC packet does not change confirmed state");
+byte[] Product(string model)=>[4,0,4,0,29,0,0,0,0,0,0,65,0,..System.Text.Encoding.ASCII.GetBytes(model),0,65];
+Expect(pods.Read(Product("A3048"))&&pods.State.choices==4&&pods.Model?.code=="PID 2024","detect AirPods Pro 2 USB-C from a device report");
+foreach(var name in new[]{"A2083","A2698","A3049","A3063","A3056","A2096","A3184","A3454","A3531"}){
+ var hardware=new AirPods();
+ Expect(hardware.Read(Product(name))&&hardware.Read([4,0,4,0,9,0,13,2,0,0,0])&&hardware.State.mode==1&&hardware.Command(13,3)!=null,"AirPods ANC with reported mode "+name);
+}
+Expect(pods.Read(Product("A3053"))&&pods.Command(13,2)==null&&pods.State.choices==0,"standard AirPods 4 never get ANC");
+pods.Read(Product("A3048"));
+Expect(pods.Read([4,0,4,0,9,0,52,2])&&pods.Command(13,1)==null&&pods.Command(13,4)!=null,"Allow Off and Adaptive are distinct");
+Expect(pods.Read([4,0,4,0,9,0,26,6])&&pods.Command(26,3)==null&&pods.Command(26,4)==null&&pods.Command(26,14)!=null,"stem cycle needs at least two allowed modes");
+Expect(pods.Read([4,0,4,0,9,0,31,20])&&pods.Command(31,80)?[8]==80&&pods.Command(31,101)==null&&pods.Command(57,15)==null,"tone bounds and unknown commands blocked");
+Expect(pods.Read([4,0,4,0,4,0,3,2,1,80,2,0,4,1,46,1,0,8,1,96,2,0])&&pods.State is {l:46,r:80,box:96,cl:true,cr:false},"AAP case and individual batteries");
+Expect(pods.Read([4,0,4,0,6,0,0,2])&&pods.State is {wl:3,wr:1}&&pods.Read([4,0,4,0,6,0,4,1])&&pods.State is {wl:2,wr:1},"AAP primary right and transitional wear reports");
+Expect(pods.Read([4,0,4,0,8,0,1])&&pods.State is {wl:2,wr:1}&&pods.Read([4,0,4,0,6,0,0,1])&&pods.State is {wl:1,wr:2},"AAP role changes preserve physical placement");
+Expect(!pods.Read([4,0,4,0,4,0,2,2,1,55,2,0])&&pods.State.r==80&&!pods.Read([4,0,4,0,9,0,13,6]),"reject truncated batteries and malformed modes");
+Expect(pods.Read([4,0,4,0,4,0,1,8,1,80,4,0])&&pods.State.box==-1,"clear disconnected case");
+Expect(pods.Read(Product("A3184"))&&pods.Read([4,0,4,0,4,0,1,1,1,97,2,0])&&pods.State is {l:97,single:true},"AirPods Max has one cell");
+using(var deadline=new CancellationTokenSource(9000)){
+ var ct=deadline.Token;
+ string name="CoreTuneChecks-"+Guid.NewGuid().ToString("N");
+ using var server=new NamedPipeServerStream(name,PipeDirection.InOut,1,PipeTransmissionMode.Message,PipeOptions.Asynchronous|PipeOptions.CurrentUserOnly,4096,4096);
+ using var client=new NamedPipeClientStream(".",name,PipeDirection.InOut,PipeOptions.Asynchronous);
+ using var link=new AppleLink(client);
+ await Task.WhenAll(server.WaitForConnectionAsync(ct),client.ConnectAsync(ct));
+ async Task<byte[]> Next(){
+    byte[] data=new byte[128];int n=await server.ReadAsync(data,ct);return data[..n];
+ }
+ var connection=link.Start(0x1234,ct);
+ Expect(Convert.ToHexString(await Next())=="41503412000000000000","WPods service handshake addresses just the selected pair");
+ await server.WriteAsync(new byte[]{2,0,0,0,0},ct);
+ Expect(Convert.ToHexString(await Next())=="00000400010002000000000000000000","AAP handshake frame");
+ await server.WriteAsync(new byte[]{3,0},ct);
+ await server.WriteAsync(new byte[]{0,1,0,4,0},ct);
+ Expect(Convert.ToHexString(await Next())=="040004004D00FF00000000000000"&&Convert.ToHexString(await Next())=="040004000F00FFFFFFFF","feature flags and notification subscription");
+ await connection;
+ await server.WriteAsync(new byte[]{0,4,0,4,0,9,0,13,3,0,0,0},ct);
+ await link.ReadReport(ct);
+ var change=link.Send(13,2,ct);
+ Expect(Convert.ToHexString(await Next())=="0400040009000D02000000"&&!change.IsCompleted,"ANC waits for a response through the pipe");
+ await server.WriteAsync(new byte[]{0,4,0,4,0,9,0,13,2,0,0,0},ct);
+ await link.ReadReport(ct);link.Confirm();
+ Expect(await change&&link.Pods.State.mode==1,"WPods echoed ANC confirmed");
+ await server.WriteAsync(new byte[]{1,0,0,0,0},ct);
+ bool closed=false;try{await link.ReadReport(ct);}catch(EndOfStreamException){closed=true;}
+ Expect(closed,"release after WPods disconnect");
+}
+using(var file=new MemoryStream([1,2,3])){
+ bool refused=false;
+ try{ApoBundle.Check(file,ApoBundle.SetupHash);}catch(InvalidDataException){refused=true;}
+ Expect(refused,"reject a damaged APO installer before running it");
+}
 

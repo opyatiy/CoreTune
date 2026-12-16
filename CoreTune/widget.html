@@ -57,6 +57,7 @@ body.basic #quick,body.basic.nodata .cells,body.basic.noiseOff .choice{display:n
 <div class="row">
 <button class="choice" id="n1" onclick="send('noise',1)"><svg viewBox="0 0 24 24"><path d="M4 10v4m4-8v12m4-15v18m4-15v12m4-8v4M3 3l18 18"/></svg>Шумодав</button>
 <button class="choice" id="n2" onclick="send('noise',2)"><svg viewBox="0 0 24 24"><path d="M2 10v4m4-8v12m4-15v18m4-14v10m4-12v14m4-9v4"/></svg>Фон</button>
+<button class="choice" id="n3" title="Адаптивный режим" onclick="send('noise',3)" hidden><svg viewBox="0 0 24 24"><path d="M3 12h3l3-7 5 14 3-7h4"/></svg>Авто</button>
 <button class="choice" id="n0" onclick="send('noise',0)"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m6 18 12-12"/></svg>Выкл.</button>
 </div>
 <div class="row slider">
@@ -133,7 +134,9 @@ chrome.webview.addEventListener('message',e=>{
    el.innerHTML='<small>'+(l.generic&&l.universal?.single?'Заряд':['Левый','Правый','Кейс'][i])+'</small><b>'+(charging?'⚡ ':'')+(valid?v+'%':'—')+'</b><div class="meter"><div style="width:'+(valid?v:0)+'%;background:'+(stale?'#85939c':v<20?'#ffbf81':'var(--a)')+'"></div></div>';$('bats').append(el)
  })
  $('caseTip').textContent=l.generic?l.universal?.remoteInfo||'':b.LiveCase?(b.chargeCase?'Кейс заряжается':'Кейс открыт'):x.known?'Кейс · последнее значение в '+x.stamp:'Открой кейс с наушником внутри'
- for(let i=0;i<3;i++){$('n'+i).disabled=!b.online||b.noiseSupported===false;$('n'+i).classList.toggle('on',b.online&&b.noise===i)}
+ const pods=l.universal?.remote==='aap'
+ $('n3').hidden=!pods||l.universal.modes!==4
+ for(let i=0;i<4;i++){$('n'+i).disabled=!b.online||b.noiseSupported===false||pods&&(l.universal.remoteBusy||i===0&&l.universal.controls?.[52]===2);$('n'+i).classList.toggle('on',b.online&&b.noise===i)}
  $('eq').classList.toggle('on',m.available&&(l.actual||m.prefs).enabled);$('eq').disabled=!m.available
  $('clock').classList.toggle('on',!!x.sleep);$('minutes').textContent=(x.sleep||30)+' м'
  $('mute').disabled=$('vol').disabled=x.volume<0;$('mute').classList.toggle('on',x.muted)

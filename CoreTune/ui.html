@@ -67,7 +67,7 @@ aside{overflow-x:hidden}.photo:before{inset:-10% -5%}.photo img{width:100%}.wher
 <symbol id="trash" viewBox="0 0 24 24"><path d="M3 6h18M9 6V3h6v3m-10 0 1 15h12l1-15M10 10v7m4-7v7"/></symbol>
 </defs></svg>
 <aside>
- <div class="logo"><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="11" fill="#70eccd"/><path d="M8 17v6m6-11v16m6-20v24m6-18v12m6-9v6" stroke="#132027" stroke-width="3.5" stroke-linecap="round"/></svg>CoreTune<small>4.2</small></div>
+ <div class="logo"><svg viewBox="0 0 40 40"><rect width="40" height="40" rx="11" fill="#70eccd"/><path d="M8 17v6m6-11v16m6-20v24m6-18v12m6-9v6" stroke="#132027" stroke-width="3.5" stroke-linecap="round"/></svg>CoreTune<small>4.3</small></div>
  <button id="switchOutput" onclick="openDevices()"><svg class="i" viewBox="0 0 24 24"><path d="M4 13v-2a8 8 0 1 1 16 0v2M4 12h3v8H5c-1 0-2-1-2-2v-4zM20 12h-3v8h2c1 0 2-1 2-2v-4z"/></svg>Мои устройства<svg class="i" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button>
  <div class="device">
  <svg class="uniphones" viewBox="0 0 210 163" fill="none" stroke-linecap="round"><circle cx="105" cy="80" r="79" fill="url(#aura)"/><circle cx="105" cy="80" r="62" stroke="#77e9cd29"/><path d="M46 109v-32a59 59 0 0 1 118 0v32" stroke="#465b62" stroke-width="14"/><path d="M44 79A61 61 0 0 1 166 79" stroke="#beede6" stroke-width="2" opacity=".6"/><path d="M50 71c6-65 104-65 110 0" stroke="#1b272d" stroke-width="7"/><g id="uCup" transform="rotate(-16 55 108)"><rect x="34" y="81" width="31" height="62" rx="14" fill="url(#body)" stroke="#57707b"/><rect x="54" y="75" width="20" height="73" rx="9" stroke="#566674" fill="url(#budShell)"/><path d="M42 96v28" stroke="var(--a)" stroke-width="2"/></g><use href="#uCup" transform="translate(210) scale(-1 1)"/></svg>
@@ -116,7 +116,16 @@ aside{overflow-x:hidden}.photo:before{inset:-10% -5%}.photo img{width:100%}.wher
 </nav>
 <div id="scroll">
 <section class="active">
- <div class="split"><h1>Эквалайзер</h1><span class="chip" id="apo">Проверяю Equalizer APO</span></div>
+ <div class="split"><h1>Эквалайзер</h1><button class="chip" id="apo" onclick="send('apoSetup','check')" title="Проверить настройки выхода ещё раз">Проверяю Equalizer APO</button></div>
+ <div class="card" id="setupCard" hidden>
+  <h2 id="setupTitle"></h2>
+  <p id="setupHint" class="sub"></p>
+  <p id="setupDevice" class="good sub" style="overflow-wrap:anywhere"></p>
+  <div class="inlinebuttons" style="margin-top:12px">
+    <button id="setupGo" class="accent" onclick="startSetup()"></button>
+    <button id="setupCheck" class="ghost" onclick="send('apoSetup','check')">Проверить снова</button>
+  </div>
+ </div>
  <div id="correctPlace"></div>
  <div class="card" id="graphic">
   <div class="split controls wrap">
@@ -168,10 +177,22 @@ aside{overflow-x:hidden}.photo:before{inset:-10% -5%}.photo img{width:100%}.wher
 </section>
 <section>
  <h1>Управление шумом</h1>
+ <div id="podsPanel" class="card" hidden>
+  <div class="split wrap"><h2>AirPods <span class="miniBadge">Бета</span></h2>
+    <button class="pale" id="podsLink" onclick="send('remote',model.lab.universal.remote==='aap'?'stop':'aap')">Подключить через WPods</button>
+  </div>
+  <p id="podsStatus" role="status" class="sub"></p>
+  <div id="podsHelp">
+   <p class="sub">Для управления шумом нужна служба WPods. При установке WPods меняет способ подключения Bluetooth-адаптера на всём ПК. CoreTune не устанавливает эту службу.</p>
+   <div class="inlinebuttons" style="margin-top:8px"><button class="ghost" onclick="send('wpodsInfo')">О службе WPods ↗</button><button class="ghost" id="podsScan" onclick="send('remote',model.lab.universal.remote==='air'?'stop':'air')">Заряд по Bluetooth LE</button></div>
+  </div>
+ </div>
  <div class="modes">
  <button class="hw" onclick="send('noise',1)" id="n1"><svg class="i"><use href="#anc"/></svg>Шумоподавление</button>
  <button class="hw" onclick="send('noise',2)" id="n2"><svg class="i"><use href="#wave"/></svg>Звуковой фон</button>
+ <button class="hw" onclick="send('noise',3)" id="n3" hidden><svg class="i"><use href="#eqIcon"/></svg>Адаптивный</button>
  <button class="hw" onclick="send('noise',0)" id="n0"><svg class="i"><use href="#off"/></svg>Выкл.</button></div>
+ <div class="card" id="podsSettings" hidden><h2>Настройки AirPods</h2><p class="sub">Здесь появляются параметры, которые передала пара.</p><div id="podsRows"></div></div>
  <div class="card">
    <div class="row"><div><h2>Громкость наушников</h2><p class="sub">Выбранный стереовыход Windows</p></div></div>
    <div class="budsVol" style="margin-top:13px"><button id="muteBuds" onclick="send(this.id)">Звук</button><input id="budVol" aria-label="Громкость наушников" type="range" min="0" max="100" step="1" oninput="$('volValue').textContent=this.value+' %'" onchange="send('volume',+this.value)"><output id="volValue"></output></div>
@@ -291,7 +312,10 @@ freqs.forEach((f,i)=>{
  $('cols').append(l)
 })
 function paint(){
- setOn($('eqOn'),eqOn);$('chart').classList.toggle('bypassed',!eqOn)
+ const connected=!!model?.available
+ $('eqOn').disabled=!connected
+ $('eqOn').title=connected?'EQ Windows':'Сначала подключи Equalizer APO'
+ setOn($('eqOn'),connected&&eqOn);$('chart').classList.toggle('bypassed',!eqOn||!connected)
  let p=gains.map((v,i)=>[50+i*100,100-v*100/12])
  let d='M0 '+p[0][1]+' L'+p[0].join(' ')
  p.slice(1).forEach(([x,y],i)=>d+=' C'+(x-50)+' '+p[i][1]+' '+(x-50)+' '+y+' '+x+' '+y)
@@ -402,6 +426,33 @@ function refreshDevice(m){
  $('cycles').hidden=!b.online||(b.holdL!==2&&b.holdR!==2)
  $('cycleL').value=b.cycleL;$('cycleR').value=b.cycleR
 }
+function startSetup(){
+ const a=model.setup.action
+ if(a==='route')openDevices()
+ else send('apoSetup',a)
+}
+function showSetup(m){
+ const s=m.setup
+ $('sourceArchive').hidden=!s?.included
+ $('setupCard').hidden=!s||m.available&&!s.busy
+ $('apo').disabled=!!s?.busy
+ if($('setupCard').hidden)return
+ const a=s.busy?'busy':s.action
+ let [title,hint,cta]=({
+   install:['Подключи эквалайзер Windows',s.included?'Equalizer APO 1.4.2 уже в комплекте. Подтверди установку в Windows и отметь стереовыход в Device Selector.':'Установи Equalizer APO и отметь стереовыход в Device Selector.',s.included?'Установить Equalizer APO':'Скачать Equalizer APO ↗'],
+   select:['Подключи этот выход к Equalizer APO','Отметь наушники в списке воспроизведения Device Selector. Пропусти Hands-Free и микрофон.','Открыть Device Selector'],
+   route:['Подключи наушники','Выбери стереовыход в Windows и проверь его в CoreTune.','Мои устройства'],
+   effects:['Включи улучшения звука','В параметрах звука выбери наушники и включи эффекты по умолчанию для устройства.','Настройки звука ↗'],
+   busy:['Заверши настройку в окне мастера','В Device Selector отметь выход воспроизведения. Если мастер попросит перезагрузку, перезагрузи ПК и открой CoreTune снова.','Жду завершения…']
+ })[a]||['Профиль сохранится без обработки',m.apo,'Проверить снова']
+ $('setupTitle').textContent=title
+ $('setupHint').textContent=hint
+ $('setupDevice').textContent=s.device||''
+ $('setupDevice').hidden=!s.device
+ $('setupGo').textContent=cta
+ $('setupGo').disabled=!!s.busy
+ $('setupCheck').hidden=s.busy||a==='check'
+}
 function refresh(m){
  if(!m)return
  let b=m.bud,s=m.prefs;model=m
@@ -409,6 +460,7 @@ function refresh(m){
  refreshDevice(m)
  updateLab(m)
  $('apo').classList.toggle('warn',!m.available);$('apo').textContent=m.available?'●   Equalizer APO':m.apo
+ showSetup(m)
  if(!upd&&Date.now()-lastChanged>300){gains=[...(m.lab.actual||s).gains];eqOn=(m.lab.actual||s).enabled}
  paint()
  all('.hw').forEach(el=>el.disabled=!b.online)

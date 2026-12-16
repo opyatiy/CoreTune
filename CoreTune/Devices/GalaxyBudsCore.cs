@@ -23,7 +23,7 @@ sealed class BudState {
    fit="Левый — "+Mark(l)+" · Правый — "+Mark(r);testing=false;
  }
  public static byte[] Cycle(int val)=>[(byte)((val>>2)&1),(byte)((val>>1)&1),(byte)(val&1)];
- public bool LiveCase=>online && box is >=0 and <=100 && (wearL==3||wearR==3);
+ public bool LiveCase=>online && box is >=0 and <=100 && (Driver==Drivers.Generic||wearL==3||wearR==3);
  public bool BothWorn=>wearL==1&&wearR==1;
  public string status = "Ищу наушники…";
  public bool online;

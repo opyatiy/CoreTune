@@ -7,7 +7,11 @@ using System.Diagnostics;
 
 namespace CoreTune;
 static class Program {
- [STAThread] static void Main(){
+ [STAThread] static void Main(string[] args){
+   if(args is ["--verify-bundle"]){
+      try{ApoBundle.Verify();}catch{Environment.ExitCode=1;}
+      return;
+   }
    ApplicationConfiguration.Initialize();
    using var mutex=new Mutex(true,@"Local\CoreTuneBudsCore",out bool first);
    if(!first){if(EventWaitHandle.TryOpenExisting(@"Local\CoreTuneShow",out var ev)){using(ev)ev.Set();}return;}
@@ -65,7 +69,7 @@ sealed partial class PanelForm:Form {
    tray.ContextMenuStrip=menu;
    Resize+=(_,_)=>{if(WindowState==FormWindowState.Minimized)Hide();};
    Controls.Add(web);
-   tick.Tick+=(_,_)=>{if(activate.WaitOne(0))Reveal();if(++timer%30==0&&!eq.Ready){InitAudio();Push();}UpdateTimers();};
+   tick.Tick+=(_,_)=>{if(activate.WaitOne(0))Reveal();if(++timer%30==0&&!apoBusy&&!eq.Ready){InitAudio();Push();}UpdateTimers();};
    Shown+=Boot;
    FormClosing+=async(_,e)=>{
      if(!exit&&prefs.closeToTray&&e.CloseReason==CloseReason.UserClosing){e.Cancel=true;Hide();return;}
@@ -137,7 +141,9 @@ sealed partial class PanelForm:Form {
       string summary="CoreTune • "+label[..Math.Min(45,label.Length)];
       if(tray.Text!=summary)tray.Text=summary;
    }
-   var msg=new {lab=StudioInfo(),bud=ShownBuds,prefs,available=eq.Ready,apo=eq.Status,capturing=bridge?.Active??false,log,taps,extra=Extras()};
+   var msg=new {lab=StudioInfo(),bud=ShownBuds,prefs,available=eq.Ready,apo=eq.Status,
+      setup=new{included=ApoBundle.Included,action=eq.Action,device=eq.Device,busy=apoBusy},
+      capturing=bridge?.Active??false,log,taps,extra=Extras()};
    var data=JsonSerializer.Serialize(msg,Settings.Json);
    ShareArt();
    web.CoreWebView2.PostWebMessageAsJson(data);
@@ -203,6 +209,30 @@ sealed partial class PanelForm:Form {
     int n=d.GetProperty("v").GetInt32();if(n<0||n>max)throw new FormatException();return n;
  }
  static byte HoldCode(string a,int side)=>a switch{"noise"=>2,"volume"=>3,"assistant"=>1,"spotify"=>4,_=>(byte)(5+side)};
+ bool apoBusy;
+ async Task ApoSetup(string? action){
+   if(apoBusy)return;
+   if(action=="check"){InitAudio();Push();Note(eq.Status);return;}
+   if(action!=eq.Action)return;
+   if(action=="effects"){Process.Start(new ProcessStartInfo("ms-settings:sound"){UseShellExecute=true});return;}
+   if(action is not ("install" or "select"))return;
+   string? selector=Equalizer.Selector();
+   if(action=="install"&&selector!=null||action=="select"&&selector==null){InitAudio();Push();return;}
+   if(selector==null&&!ApoBundle.Included){
+      Process.Start(new ProcessStartInfo("https://sourceforge.net/projects/equalizerapo/files/1.4.2/"){UseShellExecute=true});return;
+   }
+   apoBusy=true;Push();
+   string result="";
+   try{
+      if(await ApoBundle.Run(selector)!=0)result="Мастер закрыт. Проверь выбранный выход.";
+   }catch(System.ComponentModel.Win32Exception e) when(e.NativeErrorCode==1223){result="Установка отменена";}
+   catch(InvalidDataException){result="Файл повреждён. Скачай CoreTune заново.";}
+   catch{result="Не удалось запустить мастер Equalizer APO";}
+   finally{apoBusy=false;}
+   if(closed)return;
+   InitAudio();Push();
+   Note(result!=""?result:eq.Ready?"Профиль записан. Проверь звук в плеере.":eq.Status);
+ }
  async void MessageFromPage(object? sender,CoreWebView2WebMessageReceivedEventArgs e){
    if(!ready||closed)return;
    try{
@@ -212,10 +242,16 @@ sealed partial class PanelForm:Form {
     if(await UniversalCommand(type,d))return;
     if(GenericMode&&type is "eq" or "one" or "ambient" or "balance" or "toggle" or "holds" or "taps" or "release" or "cycle" or "fit" or "sideTone" or "seamless" or "callPath" or "talk" or "voiceOn" or "official" or "locate" or "phone" or "pc" or "dnaStart" or "dnaEnabled" or "dnaForget")return;
     switch(type){
+     case "apoSetup":await ApoSetup(d.GetProperty("v").GetString());break;
+     case "sources":{
+       if(!ApoBundle.Included)break;
+       using var dialog=new SaveFileDialog{FileName=ApoBundle.Archive,Filter="ZIP (*.zip)|*.zip",DefaultExt="zip"};
+       if(dialog.ShowDialog(this)==DialogResult.OK){await ApoBundle.Export(dialog.FileName);Note("Исходники сохранены");}
+       break;}
      case "connect":if(GenericMode){SwitchOutput("","",false);break;}if(away)ReturnFromPhone();else{InitAudio();radio.Reconnect(true);Push();}break;
      case "bluetooth":Process.Start(new ProcessStartInfo("ms-settings:bluetooth"){UseShellExecute=true});break;
      case "hide":WindowState=FormWindowState.Minimized;break;
-     case "noise":await Noise(Value(d,2));break;
+     case "noise":await Noise(Value(d,remoteType=="aap"?3:2));break;
      case "eq":await radio.Send(134,(byte)Value(d,5));break;
      case "one":await radio.Send(111,(byte)Value(d,1));break;
      case "ambient":await radio.Send(132,(byte)Value(d,2));break;

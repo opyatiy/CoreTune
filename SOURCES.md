@@ -1,4 +1,4 @@
-# Каталоги и источники CoreTune 4.2
+# Каталоги и источники CoreTune 4.3
 
 Снимок подготовили CoreTune contributors 16 декабря 2026 года. Редактируемые данные лежат в CoreTune/Catalog. Для обычной сборки сеть нужна только для восстановления пакетов NuGet. Для редактирования каталога вручную внешние репозитории не нужны.
 
@@ -6,6 +6,12 @@
 - [AutoEq](https://github.com/jaakkopasanen/AutoEq/tree/7ae0f56d53074872b028649617a22bbb4232feb7) от Jaakko Pasanen, лицензия MIT. Из каталога results взяты численные параметры FixedBandEQ с Q 1,41 и основной результат по индексу. Идентификатор источника соответствует пути внутри results. Запись в AutoEq.json содержит имя, источник, предусиление, десять усилений и флаг предпочтительного результата. Числа выражены в десятых долях дБ. Необработанные измерения, изображения и приложения сюда не входят.
 - Структура объявлений AirPods сверялась с [описанием протокола](https://github.com/fischejo/airpods-notify/blob/master/doc/proximity_protocol.md) и [AirPodsTray](https://github.com/ahmadashwah/AirPodsTray). Использованы сведения о полях пакетов.
 - Jbl.json сопоставляет название с флагами общей батареи и управления шумом, за которыми идут числовые PID. Soundcore.json сопоставляет код с признаком двух батарей, шкалой заряда, позицией и шкалой кейса и позицией режимов. Значение −1 в позициях отключает соответствующую функцию.
+
+## Системный звук и AirPods
+
+Полный выпуск содержит [Equalizer APO 1.4.2](https://sourceforge.net/projects/equalizerapo/files/1.4.2/). Контрольные суммы исходников и установщика зафиксированы в Tools/bundle.py. Проверка привязки выхода и состояния эффектов сверена с DeviceAPOInfo.cpp, заводской профиль с Setup/config/config.txt.
+
+Форматы локального канала и сообщений AirPods сверены с [контрактом службы WPods 0.4.5](https://github.com/FPNDev/wpods/blob/06671c10a2beb8c8179cb21a697dad31a618c5e8/src/WPods.Service/Protocol.cs), [реализацией WPods](https://github.com/FPNDev/wpods/tree/30dc36db1c45aa4dbdfea1dbe67354eba6bac6ef/src/WPods/Core) и [справочником команд LibrePods](https://github.com/librepods-org/librepods/blob/89356c08cea3db0b6b54792d9329d09a87cc85fa/docs/control_commands.md). Адаптер и имитатор сообщений для CoreTune написаны 16 декабря 2026 года. Драйверы и службы из этих проектов не распространяются с CoreTune.
 
 ## Иллюстрации
 

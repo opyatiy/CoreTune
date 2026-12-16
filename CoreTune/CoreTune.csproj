@@ -10,7 +10,7 @@
     <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
     <SelfContained>false</SelfContained>
     <DebugType>none</DebugType>
-    <Version>4.2.0</Version>
+    <Version>4.3.0</Version>
     <Authors>arseniyafanasyev</Authors>
     <Company>@arseniyafanasyev</Company>
     <Copyright>© 2026 CoreTune contributors</Copyright>
@@ -34,6 +34,10 @@
     <EmbeddedResource Include="Kemar*.wav" />
     <EmbeddedResource Include="studio.html" />
     <PackageReference Include="WebRtcVad.NET" Version="1.0.0" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(ApoBundle)' != ''">
+    <EmbeddedResource Include="$(ApoBundle)/EqualizerAPO-x64-1.4.2.exe" LogicalName="CoreTune.ApoSetup" />
+    <EmbeddedResource Include="$(ApoBundle)/CoreTune-4.3-sources.zip" LogicalName="CoreTune.Sources" />
   </ItemGroup>
   <Target Name="UseWinFormsWebViewOnly" BeforeTargets="ResolveAssemblyReferences">
     <ItemGroup>

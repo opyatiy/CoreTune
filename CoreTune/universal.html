@@ -8,6 +8,13 @@
 .generic.remoteOn .row.coreonly:has(#low){display:flex!important}
 body.oneCell .battery:not(:first-child){display:none}
 #correctPlace:empty{display:none}
+#podsPanel{background:linear-gradient(115deg,#20353190,#1b212a 63%);border-color:#304743}
+#podsStatus{color:var(--a);overflow-wrap:anywhere}
+#podsRows select{max-width:54%}
+#podsRows input{accent-color:var(--a);min-width:55px;max-width:35%;padding:0}
+#podsRows output{font-variant-numeric:tabular-nums;min-width:34px;text-align:right}
+.modes:has(#n3:not([hidden])){grid-template-columns:repeat(2,minmax(0,1fr))}
+.modes:has(#n3:not([hidden])) button{min-height:84px;gap:7px}
 #correction{padding:14px 18px;background:linear-gradient(115deg,#20353190,#1b212a 63%);border:1px solid #304743;border-radius:16px}
 #correction .uTitle{display:flex;align-items:center;gap:9px;font-size:16px;font-weight:620}
 #correction .sub{margin-top:4px;line-height:1.45;font-size:12px;overflow-wrap:anywhere}
@@ -108,6 +115,7 @@ body.oneCell .battery:not(:first-child){display:none}
   <div class="card" id="ucMonitor">
     <h3>Данные наушников <span class="miniBadge">Бета</span></h3>
     <p class="sub" id="ucRemoteHelp"></p>
+    <button class="pale" style="margin-top:8px" id="podsShortcut" hidden onclick="this.closest('dialog').close();tab(2)">Шум и настройки AirPods →</button>
     <div class="uGroup"><button id="ucAir" onclick="send('remote','air')">Слушать Bluetooth LE</button><button id="ucNative" onclick="send('remote','native')"></button><button id="ucBattery" onclick="send('remote','bas')">Заряд по BLE</button><button id="ucRefresh" onclick="send('remote','refresh')">Обновить</button><button id="ucStop" onclick="send('remote','stop')">Отключить</button></div>
     <p class="sub uLight" id="ucReadout" role="status"></p>
   </div>
@@ -240,11 +248,68 @@ function universalMessage(d){
  }
  return true
 }
+let podsStamp=''
+function updatePods(u,b){
+ const on=u.remote==='aap',scan=u.remote==='air',v=u.controls||{}
+ $('podsPanel').hidden=$('podsShortcut').hidden=!u.airPods
+ $('podsLink').textContent=on?'Отключить управление':'Подключить через WPods'
+ $('podsHelp').hidden=on
+ $('podsScan').textContent=scan?'Остановить Bluetooth LE':'Заряд по Bluetooth LE'
+ $('podsStatus').textContent=on?(u.remoteBusy?'Жду ответа AirPods…':(u.remoteInfo||'Подключено')+(b.noiseSupported?'':' · Наушники пока не сообщили режимы шума.')):
+    u.remoteInfo||'Оставь службу WPods запущенной, а само приложение закрой в трее. Для одного заряда открой кейс рядом с ПК и включи Bluetooth LE.'
+ $('n3').hidden=!on||u.modes!==4
+ $('n3').classList.toggle('selected',on&&b.noise===3)
+ if(on)for(let i=0;i<4;i++)$('n'+i).disabled=!b.online||u.remoteBusy||i===0&&v[52]===2
+ $('n0').title=on&&v[52]===2?'Сначала разреши режим «Выкл.»':''
+ const stamp=JSON.stringify([on,v,u.modes,u.remoteBusy,b.noiseSupported])
+ if(stamp===podsStamp)return
+ podsStamp=stamp
+ const rows=$('podsRows')
+ rows.replaceChildren()
+ const fields=[
+    [40,'Распознавание разговора'],[38,'Персональная громкость'],[46,'Сила адаптивного режима','range'],
+    [27,'Шумоподавление с одним наушником'],[52,'Разрешить режим «Выкл.»'],
+    [10,'Обнаружение уха'],[1,'Микрофон',['Авто','Правый','Левый']],
+    [26,'Режимы при удержании','cycle'],[23,'Скорость нажатий',['Обычная','Медленнее','Самая медленная']],
+    [24,'Длительность удержания',['Обычная','Короче','Самая короткая']],
+    [37,'Громкость свайпом'],[35,'Интервал свайпов',['Обычный','Дольше','Самый длинный']],
+    [28,'Обратное вращение Digital Crown'],[31,'Громкость сигналов','range'],
+    [49,'Сигналы кейса'],[64,'Громкость кейса','range'],[32,'Автоподключение'],[53,'Определение сна']
+ ]
+ for(const [id,title,kind] of fields){
+    if(!on||v[id]===undefined||id===26&&!b.noiseSupported)continue
+    const row=document.createElement('div'),label=document.createElement('label')
+    row.className='row';label.textContent=title;label.htmlFor='pods'+id;row.append(label)
+    const sendValue=value=>post({cmd:'airSetting',id,v:value})
+    const el=document.createElement(kind==='range'?'input':kind?'select':'button')
+    el.id=label.htmlFor;el.disabled=u.remoteBusy;row.append(el)
+    if(!kind){
+       el.className='toggle';el.setAttribute('role','switch');setOn(el,v[id]===1)
+       el.onclick=()=>sendValue(v[id]===1?2:1)
+    }else if(kind==='range'){
+       el.type='range';el.min=0;el.max=100;el.value=v[id]
+       const value=document.createElement('output');value.textContent=v[id];row.append(value)
+       el.oninput=()=>value.textContent=el.value;el.onchange=()=>sendValue(+el.value)
+    }else{
+       if(kind==='cycle'){
+          const names=['Выкл.','Шумодав','Фон','Адаптивный']
+          for(let mask=1;mask<(1<<u.modes);mask++){
+             if(!(mask&(mask-1))||v[52]===2&&(mask&1))continue
+             el.add(new Option(names.filter((n,i)=>mask&(1<<i)).join(' · '),mask))
+          }
+       }else kind.forEach((name,i)=>el.add(new Option(name,i)))
+       el.value=v[id];el.onchange=()=>sendValue(+el.value)
+    }
+    rows.append(row)
+ }
+ $('podsSettings').hidden=!rows.childElementCount
+}
 function updateUniversal(m){
  const u=m.lab.universal;if(!u)return
  const g=m.lab.generic,b=m.bud,a=u.audio,active=a.enabled&&u.current&&a.blend
  document.body.classList.toggle('remoteOn',!!g&&b.online)
- document.body.classList.toggle('airOn',!!g&&u.remote==='air')
+ document.body.classList.toggle('airOn',!!g&&['air','aap'].includes(u.remote))
+ updatePods(u,b)
  document.body.classList.toggle('oneCell',!!g&&u.single)
  $('n2').hidden=!!g&&u.modes===2
  if(g){
@@ -274,7 +339,7 @@ function updateUniversal(m){
  $('ucChoose').hidden=!g;$('ucReset').hidden=!g||!a.model;$('ucMonitor').hidden=!g
  $('ucNative').hidden=!u.adapter||!!u.remote;$('ucNative').textContent='Подключить '+u.adapter
  $('ucAir').hidden=!u.air||!!u.remote;$('ucBattery').hidden=!!u.remote
- $('ucStop').hidden=!u.remote;$('ucRefresh').hidden=!u.remote||u.remote==='air';$('ucRefresh').disabled=u.remoteBusy
+ $('ucStop').hidden=!u.remote;$('ucRefresh').hidden=!u.remote||['air','aap'].includes(u.remote);$('ucRefresh').disabled=u.remoteBusy
  $('ucReadout').textContent=u.remoteBusy?'Жду ответа…':u.remoteInfo
  $('ucRemoteHelp').textContent=u.air?'AirPods и Beats · приблизительный заряд и датчики по сигналу рядом. Возможны данные чужой пары. Убери другие пары и открой кейс. Если включена автопауза, датчики могут приостанавливать плеер.':(u.adapter?'Для '+u.adapter+' можно запросить состояние и доступные режимы шума. ':'')+'Заряд по BLE требует стандартной службы батареи и совпадения имени. Опрос каждые 45 секунд до отключения.'
  $('ucMeta').textContent=u.models+' моделей · '+u.brands.length+' брендов · '+u.stamp
