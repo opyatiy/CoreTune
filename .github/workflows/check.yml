@@ -1,0 +1,16 @@
+name: Windows checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: '8.0.x'
+      - run: dotnet run --project Tests/Checks.csproj -c Release
+      - run: dotnet publish CoreTune/CoreTune.csproj -c Release -r win-x64 --self-contained false -o artifacts

@@ -1,0 +1,307 @@
+<style>
+nav{gap:clamp(12px,1.8vw,25px);padding-inline:clamp(16px,2.4vw,36px)}nav button{font-size:clamp(12px,1.3vw,15px)}nav button:not(.last) .i{display:none}
+@media(min-width:1220px){nav button:not(.last) .i{display:block}}
+.stack{display:grid;gap:14px;min-width:0}.stack>.row{padding-block:7px}.stack .line>input[type=range]{width:118px;accent-color:var(--a);padding:0}.stack select{min-width:95px;max-width:100%}.stack input[type=checkbox]{accent-color:var(--a)}.stack span,.stack div{min-width:0;overflow-wrap:anywhere}
+.segment{display:flex;gap:5px;padding:4px;background:#11161d;border-radius:12px}.segment button{flex:1;background:none;border-color:transparent;padding:7px;color:var(--gray);font-size:13px;white-space:nowrap}.segment button:hover{background:#ffffff0b}
+.segment button.chosen,.scene.chosen{color:var(--a);background:color-mix(in srgb,var(--a) 10%,#15191f);border-color:color-mix(in srgb,var(--a) 23%,#15191f)}
+.scenegrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(136px,1fr));gap:10px}
+.scene{border:1px solid #343b46;border-radius:15px;position:relative;background:linear-gradient(145deg,#242d38,#1c222b);overflow:hidden}.scene .run{display:grid;width:100%;padding:13px 15px;gap:5px;text-align:left;justify-content:stretch;min-height:117px;background:transparent;border:none;color:inherit}.scene .run:hover{background:#ffffff08}.scene .run b,.scene small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.scene small{font-size:12px;font-weight:400}.scene .erase{position:absolute;top:3px;right:5px;width:28px;height:28px;font-size:18px;color:#99a7b9}
+.spark{height:30px;display:flex;align-items:center;gap:4px}.spark i{background:var(--a);display:block;width:5px;border-radius:3px}
+.formline{display:flex;gap:9px;flex-wrap:wrap;align-items:center}.formline input:not([type=checkbox]){flex:2;min-width:120px}.formline select{flex:1;min-width:110px}.rule{margin-top:5px;flex-wrap:wrap}.rule b{font-weight:550}.rule span{flex:1}.rule button{font-size:18px;line-height:1}.rule em{font-style:normal;color:var(--a)}
+.reading{display:grid;grid-template-columns:1fr 1fr;gap:14px}.reading b{font-size:24px;letter-spacing:-.7px;font-weight:550;display:block;margin:6px 0}.reading .card{padding:17px 20px}.reading h3{display:flex;align-items:center;gap:8px}.reading small{display:block}.reading .dot{background:var(--a)}.reading>div+div .dot{background:#a9adff}
+#plot{width:100%;height:185px;display:block}#plotHint{font-size:12px;min-height:18px}#legalBox{max-width:740px;width:88%;max-height:85vh}#legalCopy{max-height:37vh;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;background:#12161c;border-radius:12px;padding:16px;color:#c9d2db;font:12px/1.6 Consolas,monospace;user-select:text}#micPick{width:100%}.tinybar{height:5px;border-radius:5px;background:#353f47;overflow:hidden}.tinybar>div{background:var(--a);height:100%;width:0}
+.device h2{overflow-wrap:anywhere}body.generic :is(#photo,#fallback,#connectLabel){display:none!important}
+body.generic .coreonly,body.generic #dnaCard,body.generic .card:has(#native),body.generic .split:has(>#monoAuto),body.generic .card:has(.loc),body.generic .talkCard{display:none!important}
+#simple{margin:0}#simple .line input{flex:1;accent-color:var(--a);padding:0}.generic nav button:nth-child(2){display:none}.generic #simple{display:grid!important}
+#cut{color:#ffb89f}.stack .toggle{flex-shrink:0}.pillNote{font-size:12px;color:var(--a)}.micflag{color:#f7bb83;font-size:12px}
+#dnaDialog{width:min(485px,90%);max-width:510px}#dnaDialog .stack{margin-top:16px}#dnaDialog .formline button{flex:1}
+#dnaCard,#linkCard{background:linear-gradient(112deg,var(--card) 50%,color-mix(in srgb,var(--a) 7%,var(--card)));border-color:#374348}
+.eargraph{flex:1;display:grid;grid-template-columns:16px repeat(6,minmax(28px,1fr));align-items:center;text-align:center;gap:6px;font-size:12px}
+.eargraph b{font-weight:550;padding:6px 0;border-radius:6px;background:#233834;color:var(--a)}.eargraph b.right{background:#2c2d43;color:#c1bffa}
+.eargraph small{font-size:11px}.probeZone{display:grid;gap:12px;text-align:center;justify-items:center;padding:22px;border-radius:15px;background:radial-gradient(ellipse at 50% 20%,#2b4240,#12161d)}
+.probeZone strong{font-size:30px;font-weight:600}summary{cursor:pointer;color:var(--a)}#callScene{max-width:55%}
+.linkSteps{display:flex;align-items:center;gap:12px}.linkSteps i{height:1px;flex:1;background:repeating-linear-gradient(90deg,#64818b 0 5px,transparent 5px 10px)}.linkSteps span{padding:7px 14px;border:1px solid #394451;border-radius:18px;color:var(--gray);font-size:13px}.linkSteps span.chosen{color:var(--a);border-color:var(--a)}
+.drops{display:grid;gap:7px}.drops>div{display:grid;grid-template-columns:18px 1fr 72px;align-items:center;font-size:13px}.drops>div>div{height:7px;background:#313947;border-radius:7px}.drops i{height:100%;display:block;background:var(--a);border-radius:8px}.drops span{text-align:right;font-variant-numeric:tabular-nums}#drainR{background:#a9adff}
+body.family .only410,body.family nav button:nth-child(2),body.noAnc .modes,body.noAnc .talkCard{display:none!important}
+#linkCard .split small{flex:1;min-width:190px}#dnaVolHint{max-width:65%}#dnaFeedback:empty{display:none}#guardState.attn{color:#ffb57d}
+</style>
+<section>
+ <div class="split"><h1>Сценарии</h1><button id="undo" class="ghost" onclick="send('undo')"><svg class="i"><use href="#redo"/></svg>Отменить сценарий</button></div>
+ <div class="scenegrid" id="scenes"></div>
+ <div class="card stack"><div class="split wrap"><h2>Сохранить текущий звук</h2><button class="ghost" onclick="tab(1)">Назначить на касание ↗</button></div>
+ <p class="sub">Сценарий запоминает эквалайзер Windows и пространство. Выбери дополнительные настройки, которые нужно переключать вместе с ними.</p>
+ <div class="formline"><input id="sceneName" maxlength="32" placeholder="Например, вечерняя прогулка" aria-label="Название"><button class="accent" onclick="newScene()">Сохранить</button></div>
+ <div class="formline"><label><input id="volScene" type="checkbox"> Громкость</label><label><input id="budScene" type="checkbox"> Режим шума и профиль Buds</label></div></div>
+<div class="card stack">
+<div class="split"><div><h2>Режим встреч</h2><p class="sub" id="meetingInfo">Когда программа использует микрофон, включается выбранный звук.</p></div><button class="toggle" aria-label="Режим встреч" role="switch" id="meetings" onclick="option(this)"></button></div>
+<div class="split"><h3>Звук во время звонка</h3><select id="callScene" onchange="send(this.id,this.value)" aria-label="Профиль встреч"></select></div>
+<details><summary>Программы для звонков</summary>
+<p class="sub">Названия процессов через запятую. Если добавить браузер, правило будет действовать на все вкладки, использующие микрофон.</p>
+<div class="formline" style="margin-top:10px"><input aria-label="Программы для звонков" id="callApps" maxlength="850"><button class="pale" onclick="send('callApps',$('callApps').value)">Сохранить</button></div></details>
+<small>Выше приоритет, чем у обычных правил. Меняет EQ и пространство стереовыхода, не затрагивая громкость и Hands-Free. CoreTune получает статус аудиосеанса без записи голоса.</small></div>
+ <div class="card stack"><div class="split"><h2>Звук по приложениям</h2><button class="toggle" role="switch" id="automatic" onclick="option(this)" aria-label="Автопрофили"></button></div>
+ <p class="sub">Пока приложение воспроизводит звук, его EQ и пространство действуют на весь выход Buds. Первое активное правило имеет приоритет. Через 4 секунды без активной сессии вернутся ручные настройки.</p>
+ <div id="rules"></div>
+ <div class="formline"><input id="appName" list="sources" placeholder="Имя программы .exe" aria-label="Программа" maxlength="128"><datalist id="sources"></datalist><select id="ruleTarget" aria-label="Сценарий для приложения"></select><button class="pale" onclick="addRule()">Привязать</button></div>
+ <div class="split wrap"><button class="ghost" onclick="send('listApps')">Обновить список плееров</button><small id="ruleHint"></small></div></div>
+ <div class="card stack"><div class="split wrap"><h2>Звуки для отдыха</h2><small>Работают с таймером сна</small></div>
+ <div class="segment" id="sounds"><button onclick="send('sound',0)">Выкл.</button><button onclick="send('sound',1)">Дождь</button><button onclick="send('sound',2)">Бурый шум</button><button onclick="send('sound',3)">Прибой</button></div>
+ <div class="split"><label class="line"><small>Уровень</small><input type="range" min="0" max="40" id="ambience" onchange="send('ambience',+this.value)" aria-label="Уровень фонового шума"></label><button class="ghost" id="restTimer" onclick="send('sleep',model.extra.sleep?0:30)">Таймер · 30 мин</button></div></div>
+</section>
+<section>
+ <div class="split wrap"><h1>Заряд и поиск</h1><label class="line"><small>Вести историю</small><button class="toggle" role="switch" aria-label="Запись заряда" id="recordHistory" onclick="option(this)"></button></label></div>
+ <div class="reading"><div class="card"><h3><span class="dot"></span>Левый</h3><b id="eta0">—</b><small id="trend0">Собираю данные</small><small id="loss0"></small></div><div class="card"><h3><span class="dot"></span>Правый</h3><b id="eta1">—</b><small id="trend1">Собираю данные</small><small id="loss1"></small></div></div>
+<div class="card stack"><div class="split"><div><h2>Battery Guardian</h2><p id="guardState" class="sub"></p></div><button aria-label="Предупреждения о разряде" class="toggle" id="guard" role="switch" onclick="option(this)"></button></div>
+<div class="drops"><div>Л <div><i id="drainL"></i></div><span id="lossL"></span></div><div>П <div><i id="drainR"></i></div><span id="lossR"></span></div></div>
+<div class="split wrap"><small>Предупреждать при разнице расхода</small><select id="gap" onchange="send(this.id,+this.value)" aria-label="Разница расхода"><option value="3">3 п. п.</option><option value="5">5 п. п.</option><option value="6">6 п. п.</option><option value="8">8 п. п.</option><option value="10">10 п. п.</option><option value="15">15 п. п.</option><option value="20">20 п. п.</option></select></div>
+<small>Сравниваем, сколько заряда потратило каждое ухо за последние 20–60 минут совместного ношения. Важен расход за это время, даже если на старте заряд был разным.</small></div>
+ <div class="card stack"><div class="split wrap"><h2>Заряд за неделю</h2><div class="line"><small style="color:var(--a)">● Левый</small><small style="color:#a9adff">● Правый</small><small style="color:#ffbe83">● Кейс</small></div></div>
+ <canvas id="plot" role="img" aria-label="История заряда за семь дней"></canvas>
+ <small id="plotHint">График появится после подключения</small>
+ <p class="sub">Прогноз учитывает сеансы от 20 минут с расходом от 4 процентных пунктов в текущем режиме шума. После шести сеансов сравниваем время работы в первых и последних трёх. На него влияет громкость, поэтому это лишь косвенная оценка износа.</p></div>
+ <div class="split"><small>На графике до 7 дней. Локальная история до 30 дней.</small><button class="ghost" id="eraseLog" onclick="$('eraseBox').showModal()">Очистить историю</button></div>
+ <div class="card stack"><div class="split"><h2>Найти по звуку</h2><span class="miniBadge">Стерео · 8 с</span></div>
+ <p class="sub" id="findHelp">Сними оба наушника и оставь их вне кейса. При надевании сигнал остановится. Направление зависит от настроек стерео Windows.</p>
+ <div class="line wrap"><button class="loc" onclick="askLocate(1)">Левый</button><button class="loc" onclick="askLocate(2)">Правый</button><button class="loc" onclick="askLocate(3)">Оба</button><button id="cut" onclick="send('locate',0)" hidden>Стоп</button></div>
+ <small id="findStatus"></small></div>
+</section>
+<dialog id="phoneDialog"><h2>Освободить наушники для телефона?</h2><p class="sub">Текущий звук и звонок на ПК прервутся. Windows может перевести звук на динамики. Поставь воспроизведение на паузу.</p><p class="sub">CoreTune отключит эту пару от Windows. Затем выбери её в Bluetooth телефона. Сопряжение сохранится.</p><br><div class="split"><button onclick="$('phoneDialog').close()">Отмена</button><button class="pale" onclick="$('phoneDialog').close();send('phone')">Отключить от ПК</button></div></dialog>
+<dialog id="removeDna"><h2>Удалить профиль этой пары?</h2><p class="sub">Чтобы вернуть его, нужно будет заново пройти настройку.</p><br><div class="split"><button onclick="$('removeDna').close()">Отмена</button><button onclick="$('removeDna').close();send('dnaForget')">Удалить</button></div></dialog>
+<dialog id="dnaDialog" oncancel="send('dnaCancel')">
+<div class="split"><h2>Sound DNA</h2><button class="ghost" onclick="send('dnaCancel');$('dnaDialog').close()">Закрыть</button></div>
+<div class="stack" id="dnaIntro"><h3>Шесть частот для каждого уха</h3>
+<p>Надень оба наушника. Выбери тихое место, приостанови музыку и отключи моно Windows. Установи комфортную низкую громкость до 40%. Во время настройки её менять нельзя.</p>
+<p class="sub">Тон звучит только по нажатию. Отмечай, слышишь ли его. Если тон неразличим, пропусти его. При дискомфорте сразу остановись. Это субъективная настройка звука, без медицинской оценки слуха.</p>
+<div class="split"><span class="sub" id="dnaVolHint"></span><button class="accent" id="dnaBegin" onclick="send('dnaStart')">Начать</button></div></div>
+<div class="stack" id="dnaWork" hidden>
+<div class="tinybar"><div id="dnaProgress"></div></div>
+<div class="split"><span class="good" id="dnaSide"></span><small id="dnaIdx"></small></div>
+<div class="probeZone"><strong id="dnaHz"></strong><small id="dnaLevel"></small><button id="dnaPlay" class="accent" onclick="send('dnaPlay')">▶ Проиграть тон</button></div>
+<div class="formline"><button id="yesDna" class="pale" onclick="send('dnaAnswer',0)">Слышу</button><button id="noDna" onclick="send('dnaAnswer',1)">Не слышу</button></div>
+<div class="split"><button class="ghost" id="dnaBack" onclick="send('dnaAnswer',3)">← Назад</button><button class="ghost" id="skipDna" onclick="send('dnaAnswer',2)">Пропустить →</button></div></div>
+<div class="stack" id="dnaSummary" hidden><h3>Персональная коррекция</h3><div id="dnaPreview" class="eargraph"></div><small id="dnaResult"></small><div class="split"><button onclick="send('dnaAnswer',3)">← Назад</button><button id="dnaApply" class="accent" onclick="send('dnaApply')">Применить</button></div></div>
+<p class="sub" id="dnaFeedback"></p></dialog>
+<dialog id="eraseBox"><h2>Удалить историю этой пары?</h2><p class="sub">Данные о заряде и расчёты будут удалены. Запись выключится, пока ты не включишь её снова.</p><br><div class="split"><button onclick="$('eraseBox').close()">Отмена</button><button onclick="$('eraseBox').close();send('eraseHistory')">Удалить</button></div></dialog>
+<dialog id="findModal"><h2>Подать сигнал?</h2><p class="sub">Убедись, что оба наушника сняты и находятся вдали от ушей. Не надевай их, пока звучит сигнал.</p><br><div class="split"><button onclick="$('findModal').close()">Отмена</button><button class="pale" id="startFind" onclick="$('findModal').close();send('locate',findSide)">Начать</button></div></dialog>
+<dialog id="legalBox"><div class="split"><h2>CoreTune 4.2 Universal · Правовая информация</h2><button class="ghost" onclick="$('legalBox').close()">Закрыть</button></div>
+<p class="sub"><strong>Разработчик — @arseniyafanasyev</strong> · Telegram<br>github.com/opyatiy/CoreTune</p>
+<p class="sub">© 2026 CoreTune contributors. CoreTune 4.2 распространяется по GNU GPL v3. При распространении сборок приложи соответствующие исходники, лицензию и уведомления. Программа поставляется без гарантий.</p>
+<p class="sub">Независимый проект. Товарные знаки принадлежат их владельцам. Данные и векторные контуры из PairFree. Объёмные изображения иллюстративные. Коррекции AutoEq © Jaakko Pasanen. Данные KEMAR © 1994 MIT Media Laboratory, Bill Gardner и Keith Martin.</p>
+<p class="sub">Настройки и история заряда хранятся в %LOCALAPPDATA%\CoreTune. Звук и речь анализируются локально в памяти. Собственной телеметрии нет. Обновление каталога вручную обращается к GitHub. В режиме «Авто» поиск фото обращается к каталогам по модели. Удалённые изображения остаются собственностью правообладателей. Выключить загрузку можно в разделе «Внешний вид». Подробности и условия сторонних компонентов приведены ниже.</p><pre id="legalCopy"></pre></dialog>
+<script>
+let sceneStamp='',ruleStamp='',micStamp='',findSide=0,report,plotRows=[]
+const accentPalette=['#70eccd','#c7adff','#86d1ff','#ffbf89','#ffadc8']
+function newScene(){
+ const name=$('sceneName').value.trim()
+ if(!name){$('sceneName').focus();return}
+ post({cmd:'saveScene',name,vol:$('volScene').checked,hardware:$('budScene').checked});$('sceneName').value=''
+}
+function addRule(){
+ const app=$('appName').value.trim(),scene=$('ruleTarget').value
+ if(!app||!scene){note('Выбери программу и сценарий');return}
+ post({cmd:'setRule',app,scene});$('appName').value=''
+}
+function askLocate(side){findSide=side;$('startFind').textContent=['','Левый','Правый','Оба'][side]+' · 8 с';$('findModal').showModal()}
+function el(tag,cls='',txt=''){let e=document.createElement(tag);e.className=cls;e.textContent=txt;return e}
+function updateScenes(m){
+ let c=m.prefs.studio,l=m.lab,k=JSON.stringify(c.scenes)
+ if(k!==sceneStamp){
+   sceneStamp=k;let target=$('ruleTarget'),selected=target.value;target.replaceChildren();$('scenes').replaceChildren()
+   for(let [id,v] of Object.entries(c.scenes)){
+     let card=el('div','scene'),run=el('button','run'),del=el('button','ghost erase','×'),spark=el('div','spark')
+     for(let g of v.gains){let bar=el('i');bar.style.height=(14+g*.93)+'px';bar.style.opacity=.42+(g+12)*.024;spark.append(bar)}
+     let features=[['Стерео','Студия','Кино','Игра'][v.space],v.enabled?'EQ':'Без EQ']
+     if(v.noise>=0)features.push(['Без ANC','ANC','Фон'][v.noise])
+     if(v.volume>=0)features.push(v.volume+' %')
+     run.title=v.name+' · '+features.join(' · ');run.onclick=()=>send('runScene',id);card.dataset.key=id
+     run.append(spark,el('b','',v.name),el('small','',features.join(' · ')));del.title='Удалить сценарий';del.onclick=()=>{if(del.dataset.confirm==='1')send('dropScene',id);else{del.dataset.confirm='1';del.textContent='✓';note('Нажми ✓ для удаления');setTimeout(()=>{del.dataset.confirm='';del.textContent='×'},3000)}}
+     card.append(run,del);$('scenes').append(card);target.append(new Option(v.name,id))
+   }
+   if(c.scenes[selected])target.value=selected
+   for(let id of ['hold0','hold1','tap0','tap1','tap2']){
+     const select=$(id),v=select.value;select.querySelector('.sceneOptions')?.remove()
+     let group=el('optgroup','sceneOptions');group.label='Сценарии'
+     for(let [key,scene] of Object.entries(c.scenes))group.append(new Option(scene.name,'scene:'+key))
+     select.append(group);select.value=v
+   }
+ }
+ all('.scene').forEach(x=>x.classList.toggle('chosen',x.dataset.key===(l.actual?l.matched.startsWith('@')?c.meetingScene:c.rules[l.matched]:l.activeScene)))
+ let h=JSON.stringify([c.rules,l.matched,l.ruleSuspended,l.sources,k])
+ if(h!==ruleStamp){
+   ruleStamp=h;$('rules').replaceChildren();$('sources').replaceChildren()
+   for(let [app,id] of Object.entries(c.rules)){
+     let row=el('div','line rule'),del=el('button','ghost','×');del.title='Удалить правило';del.onclick=()=>post({cmd:'setRule',app,scene:''})
+     row.append(el('span','',app+'.exe'),el(l.matched===app&&!l.ruleSuspended?'em':'b','',c.scenes[id]?.name||'—'),del);$('rules').append(row)
+   }
+   for(let app of l.sources)$('sources').append(new Option(app+'.exe',app+'.exe'))
+   $('rules').hidden=!$('rules').childElementCount
+ }
+}
+function countdown(d){
+ $('talk').textContent=d.talkSecs?'Завершить · '+d.talkSecs+' с':'Включить на 30 с'
+ $('cut').textContent='Стоп · '+d.searchSecs+' с'
+}
+function labMessage(d){
+ if(d.history){report=d.history;plotHistory()}
+ if(d.statusTick)countdown(d)
+ if(d.level!=null)$('micMeter').style.width=d.level+'%'
+ if(d.legal){$('legalCopy').textContent=d.legal;$('legalCopy').scrollTop=0;$('legalBox').showModal()}
+}
+let wasTest=false,seenSceneList='',savedCalls=''
+function drawDna(id,curve){
+ const g=$(id);g.replaceChildren()
+ if(!curve)return
+ for(let label of ['Гц','250','500','1k','2k','4k','8k'])g.append(el('small','',label))
+ for(let i=0;i<2;i++){
+   g.append(el('small','',i?'П':'Л'))
+   for(let db of curve.correction.slice(6*i,6*i+6)){
+     let block=el('b',i?'right':'',String(db).replace('-','−'))
+     block.title=db+' дБ';g.append(block)
+   }
+ }
+}
+function updateAssistant(m){
+ const b=m.bud,l=m.lab,c=m.prefs.studio,a=l.assist,x=m.extra
+ if(!a)return
+ const g=a.check,t=a.test,family=b.primary===false
+ document.body.classList.toggle('family',family)
+ document.body.classList.toggle('noAnc',b.noiseSupported===false)
+ if(family&&all('section')[1].classList.contains('active'))tab(3,false)
+ $('modelCode').textContent=b.online?b.deviceModel||'':'';$('deviceLabel').textContent=(l.generic?l.universal?.model:'')||l.displayName
+ $('pauseMode').value=m.prefs.PauseSetting??0
+ $('pauseInfo').hidden=!a.pauseInfo;$('pauseInfo').textContent=a.pauseInfo||''
+ $('toPhone').textContent=a.away?'Вернуть на ПК':'На телефон';$('toPhone').disabled=a.switching||b.testing||!b.online&&!a.away
+ $('linkStatus').textContent=a.linkStatus||'Телефон должен быть заранее сопряжён с наушниками.'
+ $('pcLabel').classList.toggle('chosen',b.online&&!a.away)
+ $('phoneLabel').textContent=a.away?'Выбери на телефоне':'Телефон';$('phoneLabel').classList.toggle('chosen',a.away)
+ if(a.away){$('connectLabel').textContent='Вернуть на ПК';$('status').querySelector('span').textContent='Связь с ПК на паузе'}
+ $('release').disabled=a.switching
+ let stamp=JSON.stringify(c.scenes)
+ if(stamp!==seenSceneList){
+   seenSceneList=stamp;$('callScene').replaceChildren()
+   for(let [key,scene] of Object.entries(c.scenes))$('callScene').append(new Option(scene.name,key))
+ }
+ $('callScene').value=c.meetingScene
+ let calls=c.calls.join(', ')
+ if(calls!==savedCalls&&document.activeElement!==$('callApps')){$('callApps').value=savedCalls=calls}
+ $('meetingInfo').textContent=a.call?(l.ruleSuspended?'Ручные настройки · ':'Микрофон активен · ')+a.call:c.meetings?'Жду звонка или голосового чата':'Автоматический профиль при использовании микрофона'
+ setOn($('meetings'),c.meetings);setOn($('guard'),c.guardian&&c.history)
+ $('gap').value=c.gap;$('gap').disabled=$('guard').disabled=!c.history
+ $('guardState').classList.toggle('attn',!!g.unusual)
+ $('guardState').textContent=!c.history?'Включи историю заряда для сравнения':g.unusual?(g.faster>0?'Левый':'Правый')+' разряжается быстрее · '+g.minutes+' мин':g.minutes<20?'Совместное ношение · '+g.minutes+' из 20 мин':'Расход за '+g.minutes+' мин · заметной разницы нет'
+ for(let [k,v] of [['L',g.left],['R',g.right]]){
+   $('drain'+k).style.width=v/Math.max(10,g.left,g.right)*100+'%'
+   $('loss'+k).textContent=g.minutes?v+' п. п.':'—'
+ }
+ const dna=a.dna
+ $('dnaInfo').textContent=dna?(dna.enabled?'Профиль этой пары включён':'Профиль этой пары отключён'):'Настрой звук отдельно для левого и правого уха.'
+ $('dnaSaved').hidden=$('dnaFoot').hidden=!dna
+ $('dnaStart').textContent=dna?'Пройти заново':'Настроить'
+ if(dna){setOn($('dnaEnabled'),dna.enabled);drawDna('dnaCurves',dna)}
+ let issue=!b.online||!b.BothWorn?'Надень оба наушника':!m.available?'Нужен Equalizer APO':x.volume<0?'Нет стереовыхода':x.muted||x.volume===0||x.volume>40?'Установи громкость от 1 до 40%':l.speaking||l.mode||l.talkSecs||b.testing||a.call?'Заверши разговор, поиск или фоновый звук':''
+ $('dnaBegin').disabled=!!issue;$('dnaVolHint').textContent=issue||'Стерео · громкость '+x.volume+'%'
+ $('dnaFeedback').textContent=a.testNote||''
+ $('dnaIntro').hidden=!!t;$('dnaWork').hidden=!t||t.done;$('dnaSummary').hidden=!t?.done
+ if(wasTest&&!t){$('dnaDialog').close();if(a.testNote)note(a.testNote)}
+ wasTest=!!t
+ if(!t)return
+ if(!$('dnaDialog').open)$('dnaDialog').showModal()
+ if(t.done){
+   drawDna('dnaPreview',t.result)
+   $('dnaApply').disabled=!t.result
+   $('dnaResult').textContent=t.result?'Поправки в дБ. Профиль ослабляет хорошо слышимые частоты максимум на 6 дБ. Пропущенные частоты остаются без изменений.':'Нужно услышать хотя бы три частоты каждым ухом. Вернись назад или закрой окно и попробуй позже.'
+   return
+ }
+ $('dnaProgress').style.width=(t.index+1)/12*100+'%'
+ $('dnaSide').textContent=t.index<6?'Левое ухо':'Правое ухо'
+ $('dnaIdx').textContent=t.index+1+' из 12'
+ $('dnaHz').textContent=[250,500,1000,2000,4000,8000][t.index%6]+' Гц'
+ $('dnaLevel').textContent='Уровень '+(t.step+1)+' из 5 · '+(-56+6*t.step)+' дБFS'
+ $('dnaPlay').disabled=a.probing;$('dnaPlay').textContent=a.probing?'Слушай…':t.heard?'↻ Повторить тон':'▶ Проиграть тон'
+ $('yesDna').disabled=$('noDna').disabled=a.probing||!t.heard
+ $('noDna').textContent=t.step===4?'Не слышу · дальше':'Не слышу · +6 дБ'
+ $('dnaBack').disabled=a.probing||!t.index;$('skipDna').disabled=a.probing
+}
+
+function updateLab(m){
+ const l=m.lab,c=m.prefs.studio,b=m.bud,x=m.extra
+ updateScenes(m);countdown(l)
+ setOn($('recordHistory'),c.history);$('eraseLog').disabled=!b.identity
+ let current=l.actual||c
+ document.documentElement.style.setProperty('--a',accentPalette[c.theme])
+ $('curve').setAttribute('stroke',accentPalette[c.theme])
+ $('micFlag').hidden=!l.speaking
+ $('undo').disabled=!l.undo
+ $('ruleHint').textContent=l.ruleSuspended?'Пауза до смены приложения':l.actual?l.matched.replace(/^@/,'')+'.exe · '+l.actual.name:l.sources.length?'Доступно программ · '+l.sources.length:'Ручной режим'
+ $('apo').textContent=m.available?(l.actual?l.actual.name+' · '+l.matched:'●   Equalizer APO'):m.apo
+ $('spaceNote').textContent=l.mono?'Сейчас работает моно':l.actual?'Автоматически · '+l.actual.name:'Стереопанорама через Equalizer APO'
+ $('compare').textContent=c.alternate?'Сравнить A/B':'Создать A/B'
+ for(const [id,value] of [['space',current.space],['sounds',l.mode],['layouts',c.layout]])all('#'+id+' button').forEach((q,i)=>q.classList.toggle('chosen',i===value))
+ for(const [id,value] of [['monoAuto',c.mono],['visual',c.visual],['automatic',c.autoMix]])setOn($(id),value)
+ for(const [id,v] of [['opacity',c.opacity],['widgetSize',c.size],['ambience',l.ambience]]){
+   let q=$(id);if(!q.matches(':active')){q.value=v;if(id!=='ambience')q.nextElementSibling.textContent=v+'%'}
+ }
+ $('theme').value=c.theme;$('hang').value=c.hang
+ $('specNote').textContent=l.visualError||'Анализирует звук выбранного выхода, пока виджет открыт.'
+ $('volScene').disabled=x.volume<0;$('budScene').disabled=!b.online
+ $('restTimer').textContent=x.sleep?'Отменить · '+x.sleep+' мин':'Таймер · 30 мин'
+ let key=JSON.stringify(l.microphoneNames)
+ if(key!==micStamp){micStamp=key;$('micPick').replaceChildren(...l.microphoneNames.map((name,i)=>new Option(name,i)))}
+ $('voice').hidden=!l.microphoneNames.length;$('micPick').disabled=l.speaking;$('getMics').hidden=l.speaking
+ $('voiceBtn').textContent=l.speaking?'Выключить микрофон':'Включить микрофон';$('voiceBtn').disabled=!b.online&&!l.speaking;$('meter').hidden=!l.speaking
+ $('cut').hidden=l.mode>=0;all('.loc').forEach(btn=>btn.disabled=!l.CanLocate||l.mode<0)
+ $('findStatus').textContent=l.mode<0?'Идёт поиск':l.CanLocate?'Можно начать поиск':!b.online?'Нет связи с наушниками':x.volume<=0||x.muted?'Проверь стереовыход и громкость':'Нужны два снятых наушника вне кейса'
+ let generic=l.generic
+ document.body.classList.toggle('generic',generic)
+ document.querySelector('.device h2').textContent=(generic?l.universal?.model:'')||l.displayName
+ $('connectLabel').parentElement.hidden=generic
+ $('simple').hidden=!generic
+ if(generic){
+    if(all('section')[1].classList.contains('active'))tab(3,false)
+    $('status').classList.add('online');$('status').querySelector('span').textContent='Bluetooth · базовый режим'
+    if(!$('basicVol').matches(':active'))$('basicVol').value=x.volume;$('basicPct').textContent=x.muted?'Без звука':x.volume+'%'
+ }
+ if(report&&all('section')[5].classList.contains('active'))plotHistory()
+}
+function plotHistory(){
+ if(!report||!$('plot').clientWidth)return
+ const b=model.bud,rows=report.points
+ for(let [i,r] of [report.l,report.r].entries()){
+   let value=i?b.right:b.left,mins=Math.round(60*value/r.rate),valid=b.online&&value>=0&&value<=100
+   $('eta'+i).textContent=r.rate>0&&valid?'≈ '+Math.floor(mins/60)+' ч '+mins%60+' мин':valid?value+' %':'—'
+   $('trend'+i).textContent=r.rate>0?r.rate+' % в час · сеансов '+r.count:'Пока мало данных для прогноза'
+   $('loss'+i).textContent=r.wear==null?'':('Время работы '+(r.wear>0?'−':r.wear<0?'+':'')+Math.abs(r.wear)+' %')
+ }
+ const a=$('plot'),w=a.clientWidth,h=a.clientHeight,dpr=devicePixelRatio
+ a.width=w*dpr;a.height=h*dpr
+ let ctx=a.getContext('2d');ctx.scale(dpr,dpr);ctx.font='11px Segoe UI'
+ let start=rows[0]?.time||0,end=Math.max(start+120,rows.at(-1)?.time||0)
+ const X=t=>38+(w-52)*(t-start)/(end-start),Y=v=>10+(h-39)*(1-v/100)
+ for(let v of [100,75,50,25,0]){ctx.fillStyle='#92a0b0';ctx.fillText(v+'%',0,Y(v)+4);ctx.fillStyle='#343b46';ctx.fillRect(37,Y(v),w-50,1)}
+ const date=t=>new Date(t*1000).toLocaleString('ru-RU',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'})
+ let latest=model.prefs.studio.history?'Нет измерений. Подключи наушники.':'Запись выключена'
+ if(rows.length){
+    ctx.fillStyle='#92a0b0';ctx.fillText(date(start),38,h-5);if(rows.length>1){ctx.textAlign='right';ctx.fillText(date(rows.at(-1).time),w-14,h-5)}
+    latest=rows.length<2?'Первая точка получена. Продолжай слушать музыку.':'Последнее измерение · '+date(rows.at(-1).time)+'   ·   Наведи курсор на график'
+ }
+ $('plotHint').textContent=latest
+ for(let [k,col] of [['left',accentPalette[model.prefs.studio.theme]],['right','#a9adff'],['box','#ffbe83']]){
+    let last=null;ctx.strokeStyle=ctx.fillStyle=col;ctx.lineWidth=2;ctx.beginPath()
+    for(let p of rows){
+      if(p[k]<0){last=null;continue}
+      const x=X(p.time),y=Y(p[k])
+      if(last&&p.time-last.time<=300)ctx.lineTo(x,y)
+      else{ctx.moveTo(x,y);ctx.fillRect(x-2,y-2,4,4)}
+      last=p
+    }
+    ctx.stroke()
+ }
+ a.onmousemove=e=>{
+   if(!rows.length)return
+   let p=rows.reduce((v,r)=>Math.abs(e.offsetX-X(r.time))<Math.abs(e.offsetX-X(v.time))?r:v)
+   $('plotHint').textContent=[date(p.time),...['left','right','box'].map((k,i)=>['Л','П','Кейс'][i]+' '+(p[k]>=0?p[k]+'%':'—'))].join('   ·   ')
+ }
+ a.onmouseleave=()=>$('plotHint').textContent=latest
+}
+window.addEventListener('resize',()=>plotHistory())
+</script>

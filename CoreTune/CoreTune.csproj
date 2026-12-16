@@ -1,0 +1,43 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows10.0.22621.0</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <PublishSingleFile>true</PublishSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <SelfContained>false</SelfContained>
+    <DebugType>none</DebugType>
+    <Version>4.2.0</Version>
+    <Authors>arseniyafanasyev</Authors>
+    <Company>@arseniyafanasyev</Company>
+    <Copyright>© 2026 CoreTune contributors</Copyright>
+    <RepositoryUrl>https://github.com/opyatiy/CoreTune</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/opyatiy/CoreTune</PackageProjectUrl>
+    <ApplicationIcon>CoreTune.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.3537.50" />
+    <PackageReference Include="NAudio.Wasapi" Version="2.2.1" />
+    <EmbeddedResource Include="../LICENSE" LogicalName="CoreTune.LICENSE" />
+    <EmbeddedResource Include="../NOTICES.txt" LogicalName="CoreTune.NOTICES.txt" />
+    <EmbeddedResource Include="Catalog/*.json" LogicalName="CoreTune.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="Art/*.svg" LogicalName="CoreTune.Art.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="Catalog/Forms.png" LogicalName="CoreTune.Forms.png" />
+    <EmbeddedResource Include="appearance.html" />
+    <EmbeddedResource Include="drawing.js" />
+    <EmbeddedResource Include="universal.html" />
+    <EmbeddedResource Include="ui.html" />
+    <EmbeddedResource Include="widget.html" />
+    <EmbeddedResource Include="Kemar*.wav" />
+    <EmbeddedResource Include="studio.html" />
+    <PackageReference Include="WebRtcVad.NET" Version="1.0.0" />
+  </ItemGroup>
+  <Target Name="UseWinFormsWebViewOnly" BeforeTargets="ResolveAssemblyReferences">
+    <ItemGroup>
+      <Reference Remove="@(Reference)" Condition="'%(Reference.Filename)' == 'Microsoft.Web.WebView2.Wpf'" />
+    </ItemGroup>
+  </Target>
+</Project>

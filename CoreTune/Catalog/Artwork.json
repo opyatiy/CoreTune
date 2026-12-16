@@ -1,0 +1,6890 @@
+{
+ "1MORE|1MORE Aero": [
+  1,
+  "1more_es903",
+  true,
+  true
+ ],
+ "1MORE|1MORE AERO Q32": [
+  1,
+  "1more_aero_q32",
+  true,
+  true
+ ],
+ "1MORE|1MORE ColorBuds 2": [
+  1,
+  "1more_es602",
+  true,
+  true
+ ],
+ "1MORE|1MORE ComfoBuds 2": [
+  1,
+  "1more_es303",
+  true,
+  true
+ ],
+ "1MORE|1MORE ComfoBuds Mini": [
+  1,
+  "1more_es603",
+  true,
+  true
+ ],
+ "1MORE|1MORE ComfoBuds Pro": [
+  1,
+  "1more_es901",
+  true,
+  true
+ ],
+ "1MORE|1MORE EVO": [
+  1,
+  "1more_eh902",
+  true,
+  true
+ ],
+ "1MORE|1MORE Fit": [
+  1,
+  "1more_ef906",
+  true,
+  true
+ ],
+ "1MORE|1MORE Fit SE": [
+  1,
+  "1more_ef606",
+  true,
+  true
+ ],
+ "1MORE|1MORE G50": [
+  12,
+  "1more_g50",
+  false,
+  true
+ ],
+ "1MORE|1MORE HQ20": [
+  12,
+  "1more_hq20",
+  false,
+  true
+ ],
+ "1MORE|1MORE HQ31": [
+  12,
+  "1more_hq31",
+  false,
+  true
+ ],
+ "1MORE|1MORE HQ36": [
+  12,
+  "1more_hq36",
+  false,
+  true
+ ],
+ "1MORE|1MORE HQ51": [
+  12,
+  "1more_hq51",
+  false,
+  true
+ ],
+ "1MORE|1MORE HQ60": [
+  12,
+  "1more_hq60",
+  false,
+  true
+ ],
+ "1MORE|1MORE NANO": [
+  1,
+  "1more_nano",
+  false,
+  true
+ ],
+ "1MORE|1MORE PistonBuds Pro": [
+  1,
+  "1more_ec302",
+  true,
+  true
+ ],
+ "1MORE|1MORE PistonBuds PRO Q30": [
+  1,
+  "1more_aero_q32",
+  true,
+  true
+ ],
+ "1MORE|1MORE Q12": [
+  1,
+  "1more_q12",
+  true,
+  true
+ ],
+ "1MORE|1MORE Q21": [
+  1,
+  "1more_q21",
+  true,
+  true
+ ],
+ "1MORE|1MORE Q22": [
+  1,
+  "1more_q22",
+  true,
+  true
+ ],
+ "1MORE|1MORE Q50": [
+  1,
+  "1more_es603",
+  true,
+  true
+ ],
+ "1MORE|1MORE S-31": [
+  1,
+  "1more_s31",
+  true,
+  true
+ ],
+ "1MORE|1MORE S10AI": [
+  1,
+  "1more_s10",
+  true,
+  true
+ ],
+ "1MORE|1MORE S10S": [
+  1,
+  "1more_s10",
+  true,
+  true
+ ],
+ "1MORE|1MORE S11": [
+  1,
+  "1more_s11",
+  true,
+  true
+ ],
+ "1MORE|1MORE S12": [
+  1,
+  "1more_s12",
+  true,
+  true
+ ],
+ "1MORE|1MORE S15": [
+  1,
+  "1more_s15",
+  true,
+  true
+ ],
+ "1MORE|1MORE S20": [
+  1,
+  "1more_s20",
+  true,
+  true
+ ],
+ "1MORE|1MORE S20NOVA": [
+  1,
+  "1more_s20_nova",
+  true,
+  true
+ ],
+ "1MORE|1MORE S20PRO": [
+  1,
+  "1more_s20_nova",
+  true,
+  true
+ ],
+ "1MORE|1MORE S20Ultra": [
+  1,
+  "1more_s20_nova",
+  true,
+  true
+ ],
+ "1MORE|1MORE S21": [
+  1,
+  "1more_s21",
+  true,
+  true
+ ],
+ "1MORE|1MORE S21Air": [
+  1,
+  "1more_s20_nova",
+  true,
+  true
+ ],
+ "1MORE|1MORE S22": [
+  1,
+  "1more_s22",
+  true,
+  true
+ ],
+ "1MORE|1MORE S22Ultra": [
+  13,
+  "apple_pbhook",
+  true,
+  false
+ ],
+ "1MORE|1MORE S25": [
+  1,
+  "1more_s25",
+  true,
+  true
+ ],
+ "1MORE|1MORE S31": [
+  1,
+  "1more_ef606",
+  true,
+  true
+ ],
+ "1MORE|1MORE S32": [
+  1,
+  "1more_s31",
+  true,
+  true
+ ],
+ "1MORE|1MORE S51": [
+  1,
+  "1more_s51",
+  true,
+  true
+ ],
+ "1MORE|1MORE S52": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "1MORE|1MORE S70": [
+  1,
+  "1more_s70",
+  true,
+  true
+ ],
+ "1MORE|1MORE S90": [
+  1,
+  "1more_s15",
+  true,
+  true
+ ],
+ "1MORE|1MORE SonoFlow": [
+  12,
+  "1more_sonoflow",
+  false,
+  true
+ ],
+ "1MORE|1MORE SonoFlow QC30": [
+  12,
+  "1more_sonoflow_qc30",
+  false,
+  true
+ ],
+ "1MORE|1MORE SonoFlow S": [
+  12,
+  "1more_sonoflow_s",
+  false,
+  true
+ ],
+ "1MORE|1MORE SonoFlow SE": [
+  12,
+  "1more_sonoflow_se",
+  false,
+  true
+ ],
+ "1MORE|1MORE Z30": [
+  1,
+  "1more_q21",
+  true,
+  true
+ ],
+ "Apple|AirPods (1st generation)": [
+  5,
+  "apple_classic",
+  true,
+  true
+ ],
+ "Apple|AirPods (2nd generation)": [
+  5,
+  "apple_classic",
+  true,
+  true
+ ],
+ "Apple|AirPods (3rd generation)": [
+  5,
+  "apple_open",
+  true,
+  true
+ ],
+ "Apple|AirPods 4": [
+  5,
+  "apple_open",
+  true,
+  true
+ ],
+ "Apple|AirPods 4 with Active Noise Cancellation": [
+  5,
+  "apple_open",
+  true,
+  true
+ ],
+ "Apple|AirPods 5": [
+  5,
+  "apple_open",
+  true,
+  true
+ ],
+ "Apple|AirPods 5 with Wireless Charging Case": [
+  5,
+  "apple_open",
+  true,
+  true
+ ],
+ "Apple|AirPods Max": [
+  9,
+  "apple_max",
+  false,
+  true
+ ],
+ "Apple|AirPods Max (USB-C)": [
+  9,
+  "apple_max",
+  false,
+  true
+ ],
+ "Apple|AirPods Max 2": [
+  9,
+  "apple_max",
+  false,
+  true
+ ],
+ "Apple|AirPods Pro": [
+  4,
+  "apple_pro",
+  true,
+  true
+ ],
+ "Apple|AirPods Pro 2 (Lightning)": [
+  4,
+  "apple_pro",
+  true,
+  true
+ ],
+ "Apple|AirPods Pro 2 (USB-C)": [
+  4,
+  "apple_pro",
+  true,
+  true
+ ],
+ "Apple|AirPods Pro 3": [
+  4,
+  "apple_pro",
+  true,
+  true
+ ],
+ "Baseus|AeQur 30 Air": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|AeQur DS10": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|AeQur G10": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|AeQur GH02": [
+  11,
+  "jbl_headset",
+  false,
+  false
+ ],
+ "Baseus|AeQur N10": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|AeQur VO20": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|AirGo 1 Ring": [
+  14,
+  "sony_lbclip",
+  true,
+  false
+ ],
+ "Baseus|AirGo AG20": [
+  14,
+  "sony_lbclip",
+  true,
+  false
+ ],
+ "Baseus|AirGo AS01": [
+  14,
+  "sony_lbclip",
+  true,
+  false
+ ],
+ "Baseus|AirNora 2": [
+  5,
+  "apple_open",
+  true,
+  false
+ ],
+ "Baseus|AirNora 3": [
+  5,
+  "apple_open",
+  true,
+  false
+ ],
+ "Baseus|Baseus AirNora": [
+  5,
+  "apple_open",
+  true,
+  false
+ ],
+ "Baseus|Baseus AS01": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Baseus AS01 Air": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bass 1+": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bass BC1": [
+  14,
+  "sony_lbclip",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bass BC1 Lite": [
+  14,
+  "sony_lbclip",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bass BC1 星光版": [
+  14,
+  "sony_lbclip",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bass BC2": [
+  14,
+  "sony_lbclip",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bass BC2s": [
+  14,
+  "sony_lbclip",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bass BD1": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bass BF1": [
+  13,
+  "apple_pbhook",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bass BF1 Lite": [
+  13,
+  "apple_pbhook",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bass BH1": [
+  12,
+  "jbl_overear",
+  false,
+  false
+ ],
+ "Baseus|Baseus Bass BH1 Air": [
+  12,
+  "jbl_overear",
+  false,
+  false
+ ],
+ "Baseus|Baseus Bass BH1 Lite": [
+  12,
+  "jbl_overear",
+  false,
+  false
+ ],
+ "Baseus|Baseus Bass BH1 NC": [
+  12,
+  "jbl_overear",
+  false,
+  false
+ ],
+ "Baseus|Baseus Bass BP1 NC": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bass BP1 Pro": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bass BP1 Ultra": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bass BS1": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bass BS1 Lite": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bass BS1 NC": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bass BS2 Lite": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bass BS2 NC": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bass E19s": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bass EH10 NC": [
+  12,
+  "jbl_overear",
+  false,
+  false
+ ],
+ "Baseus|Baseus Bass EP10 NC": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bass EP10 Pro": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bass EP10 Ultra": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bass GH03": [
+  11,
+  "jbl_headset",
+  false,
+  false
+ ],
+ "Baseus|Baseus Bass TWS 1": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bass W04": [
+  5,
+  "apple_open",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bass WM01s": [
+  3,
+  "sony_wfxm5",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bass WM02s": [
+  3,
+  "sony_wfxm5",
+  true,
+  false
+ ],
+ "Baseus|Baseus BH1 NC Lite": [
+  12,
+  "jbl_overear",
+  false,
+  false
+ ],
+ "Baseus|Baseus Bowie E3 2025": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bowie M3s": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bowie M4s": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bowie MA10s": [
+  3,
+  "sony_wfxm5",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bowie MC1": [
+  14,
+  "sony_lbclip",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bowie MC1 Pro": [
+  14,
+  "sony_lbclip",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bowie MC2": [
+  14,
+  "sony_lbclip",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bowie MC2 Air": [
+  14,
+  "sony_lbclip",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bowie MC2 NC": [
+  14,
+  "sony_lbclip",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bowie MC2 S": [
+  14,
+  "sony_lbclip",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bowie MC2 S 先锋版": [
+  14,
+  "sony_lbclip",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bowie MF1": [
+  13,
+  "apple_pbhook",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bowie MH1": [
+  12,
+  "jbl_overear",
+  false,
+  false
+ ],
+ "Baseus|Baseus Bowie MP1": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Baseus Bowie MS1": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Baseus BowieE2": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Baseus BowieE3": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Baseus BowieE8": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Baseus E9": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Baseus EH10 NC Lite": [
+  12,
+  "jbl_overear",
+  false,
+  false
+ ],
+ "Baseus|Baseus Eli 15i Fit": [
+  13,
+  "apple_pbhook",
+  true,
+  false
+ ],
+ "Baseus|Baseus Eli Sport 1": [
+  13,
+  "apple_pbhook",
+  true,
+  false
+ ],
+ "Baseus|Baseus Eli Sport2": [
+  13,
+  "apple_pbhook",
+  true,
+  false
+ ],
+ "Baseus|Baseus EX": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Baseus Inspire XC1": [
+  14,
+  "sony_lbclip",
+  true,
+  false
+ ],
+ "Baseus|Baseus Inspire XH1": [
+  12,
+  "jbl_overear",
+  false,
+  false
+ ],
+ "Baseus|Baseus Inspire XP1": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Baseus NoraClip Air": [
+  14,
+  "sony_lbclip",
+  true,
+  false
+ ],
+ "Baseus|Baseus P1": [
+  15,
+  "sony_neckband",
+  false,
+  false
+ ],
+ "Baseus|Baseus P1 Lite": [
+  15,
+  "sony_neckband",
+  false,
+  false
+ ],
+ "Baseus|Baseus P1x": [
+  15,
+  "sony_neckband",
+  false,
+  false
+ ],
+ "Baseus|Baseus Sleep SK1": [
+  3,
+  "sony_wfxm5",
+  true,
+  false
+ ],
+ "Baseus|Baseus Storm 1": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Baseus Storm 3": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Baseus W04 Pro": [
+  5,
+  "apple_open",
+  true,
+  false
+ ],
+ "Baseus|Baseus W04+Pro": [
+  5,
+  "apple_open",
+  true,
+  false
+ ],
+ "Baseus|Baseus W05Lite": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Baseus WM02": [
+  3,
+  "sony_wfxm5",
+  true,
+  false
+ ],
+ "Baseus|Baseus WM02+": [
+  3,
+  "sony_wfxm5",
+  true,
+  false
+ ],
+ "Baseus|BaseusEncokW04": [
+  5,
+  "apple_open",
+  true,
+  false
+ ],
+ "Baseus|BaseusEncokW11": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|BaseusEncokW12": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Bass E12x": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Bowie  H1S": [
+  12,
+  "jbl_overear",
+  false,
+  false
+ ],
+ "Baseus|Bowie 10 Max": [
+  12,
+  "jbl_overear",
+  false,
+  false
+ ],
+ "Baseus|Bowie 30": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Bowie 30 Max": [
+  12,
+  "jbl_overear",
+  false,
+  false
+ ],
+ "Baseus|Bowie 35": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Bowie 35 Max": [
+  12,
+  "jbl_overear",
+  false,
+  false
+ ],
+ "Baseus|Bowie D05": [
+  12,
+  "jbl_overear",
+  false,
+  false
+ ],
+ "Baseus|Bowie E10": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Bowie E12": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Bowie E13": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Bowie E5": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Bowie E5x": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Bowie EZ10": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Bowie H1": [
+  12,
+  "jbl_overear",
+  false,
+  false
+ ],
+ "Baseus|Bowie H1 Pro": [
+  12,
+  "jbl_overear",
+  false,
+  false
+ ],
+ "Baseus|Bowie H1i": [
+  12,
+  "jbl_overear",
+  false,
+  false
+ ],
+ "Baseus|Bowie H1s": [
+  12,
+  "jbl_overear",
+  false,
+  false
+ ],
+ "Baseus|Bowie H1s Pro": [
+  12,
+  "jbl_overear",
+  false,
+  false
+ ],
+ "Baseus|Bowie H2": [
+  12,
+  "jbl_overear",
+  false,
+  false
+ ],
+ "Baseus|Bowie M1": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Bowie M2": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Bowie M2+": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Bowie M2s": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Bowie M2s Pro": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Bowie M3": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Bowie MA10": [
+  3,
+  "sony_wfxm5",
+  true,
+  false
+ ],
+ "Baseus|Bowie MA10 Pro": [
+  3,
+  "sony_wfxm5",
+  true,
+  false
+ ],
+ "Baseus|Bowie MA20": [
+  3,
+  "sony_wfxm5",
+  true,
+  false
+ ],
+ "Baseus|Bowie MA20 Pro": [
+  3,
+  "sony_wfxm5",
+  true,
+  false
+ ],
+ "Baseus|Bowie MZ10": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Bowie P1": [
+  15,
+  "sony_neckband",
+  false,
+  false
+ ],
+ "Baseus|Bowie U2": [
+  15,
+  "sony_neckband",
+  false,
+  false
+ ],
+ "Baseus|Bowie U2 Pro": [
+  15,
+  "sony_neckband",
+  false,
+  false
+ ],
+ "Baseus|Bowie W04": [
+  5,
+  "apple_open",
+  true,
+  false
+ ],
+ "Baseus|Bowie W04 Plus": [
+  5,
+  "apple_open",
+  true,
+  false
+ ],
+ "Baseus|Bowie W04 Pro": [
+  5,
+  "apple_open",
+  true,
+  false
+ ],
+ "Baseus|Bowie W04+": [
+  5,
+  "apple_open",
+  true,
+  false
+ ],
+ "Baseus|Bowie WM01": [
+  3,
+  "sony_wfxm5",
+  true,
+  false
+ ],
+ "Baseus|Bowie WM01Plus": [
+  3,
+  "sony_wfxm5",
+  true,
+  false
+ ],
+ "Baseus|Bowie WM03": [
+  3,
+  "sony_wfxm5",
+  true,
+  false
+ ],
+ "Baseus|Bowie WM05": [
+  3,
+  "sony_wfxm5",
+  true,
+  false
+ ],
+ "Baseus|Bowie WX5": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Bowie WX5 Pro": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|C-Mic CM10": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Eli 10i Fit": [
+  13,
+  "apple_pbhook",
+  true,
+  false
+ ],
+ "Baseus|Eli 1i Fit": [
+  13,
+  "apple_pbhook",
+  true,
+  false
+ ],
+ "Baseus|Eli Fit": [
+  13,
+  "apple_pbhook",
+  true,
+  false
+ ],
+ "Baseus|Eli Sport 1": [
+  13,
+  "apple_pbhook",
+  true,
+  false
+ ],
+ "Baseus|Encok WM01": [
+  3,
+  "sony_wfxm5",
+  true,
+  false
+ ],
+ "Baseus|M2s Ultra": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Baseus|Storm 5": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Beats|Beats Fit Pro": [
+  0,
+  "apple_wingtip",
+  true,
+  true
+ ],
+ "Beats|Beats Flex": [
+  15,
+  "apple_neckband",
+  false,
+  true
+ ],
+ "Beats|Beats Solo 4": [
+  10,
+  "apple_solo",
+  false,
+  true
+ ],
+ "Beats|Beats Solo Buds": [
+  1,
+  "apple_pill",
+  true,
+  true
+ ],
+ "Beats|Beats Solo Pro": [
+  10,
+  "apple_solo",
+  false,
+  true
+ ],
+ "Beats|Beats Solo3": [
+  10,
+  "apple_solo",
+  false,
+  true
+ ],
+ "Beats|Beats Studio Buds": [
+  1,
+  "apple_pill",
+  true,
+  true
+ ],
+ "Beats|Beats Studio Buds +": [
+  1,
+  "apple_pill",
+  true,
+  true
+ ],
+ "Beats|Beats Studio Pro": [
+  8,
+  "apple_studio",
+  false,
+  true
+ ],
+ "Beats|Beats Studio3": [
+  8,
+  "apple_studio",
+  false,
+  true
+ ],
+ "Beats|BeatsX": [
+  15,
+  "apple_neckband",
+  false,
+  true
+ ],
+ "Beats|Powerbeats Fit": [
+  0,
+  "apple_wingtip",
+  true,
+  true
+ ],
+ "Beats|Powerbeats Pro": [
+  13,
+  "apple_pbhook",
+  true,
+  true
+ ],
+ "Beats|Powerbeats Pro 2": [
+  13,
+  "apple_pbhook",
+  true,
+  true
+ ],
+ "Beats|Powerbeats3": [
+  13,
+  "apple_pbhook",
+  true,
+  true
+ ],
+ "Beats|Powerbeats4": [
+  13,
+  "apple_pbhook",
+  true,
+  true
+ ],
+ "beyerdynamic|AMIRON 100": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "beyerdynamic|AMIRON 200": [
+  13,
+  "apple_pbhook",
+  true,
+  false
+ ],
+ "beyerdynamic|AMIRON 300": [
+  3,
+  "sony_wfxm5",
+  true,
+  false
+ ],
+ "beyerdynamic|Amiron wireless": [
+  8,
+  "sony_xm5",
+  false,
+  false
+ ],
+ "beyerdynamic|AMIRON ZERO": [
+  14,
+  "sony_lbclip",
+  true,
+  false
+ ],
+ "beyerdynamic|AVENTHO 100": [
+  10,
+  "skullcandy_riff",
+  false,
+  false
+ ],
+ "beyerdynamic|AVENTHO 200": [
+  8,
+  "sony_xm5",
+  false,
+  false
+ ],
+ "beyerdynamic|AVENTHO 300": [
+  8,
+  "sony_xm5",
+  false,
+  false
+ ],
+ "beyerdynamic|Aventho wireless": [
+  8,
+  "sony_xm5",
+  false,
+  false
+ ],
+ "beyerdynamic|AVENTHO Y": [
+  8,
+  "sony_xm5",
+  false,
+  false
+ ],
+ "beyerdynamic|Blue BYRD": [
+  15,
+  "sony_neckband",
+  false,
+  false
+ ],
+ "beyerdynamic|Blue BYRD (2nd gen.)": [
+  15,
+  "sony_neckband",
+  false,
+  false
+ ],
+ "beyerdynamic|Blue BYRD ANC (2nd gen.)": [
+  15,
+  "sony_neckband",
+  false,
+  false
+ ],
+ "beyerdynamic|Free BYRD": [
+  3,
+  "sony_wfxm5",
+  true,
+  false
+ ],
+ "beyerdynamic|LAGOON ANC": [
+  12,
+  "jbl_overear",
+  false,
+  false
+ ],
+ "beyerdynamic|MMX 100 wireless": [
+  11,
+  "jbl_headset",
+  false,
+  false
+ ],
+ "beyerdynamic|MMX 130 wireless": [
+  11,
+  "jbl_headset",
+  false,
+  false
+ ],
+ "beyerdynamic|MMX 150 wireless": [
+  11,
+  "jbl_headset",
+  false,
+  false
+ ],
+ "beyerdynamic|MMX 230 wireless": [
+  11,
+  "jbl_headset",
+  false,
+  false
+ ],
+ "beyerdynamic|VERIO 200": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "beyerdynamic|XELENTO wireless": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "beyerdynamic|XELENTO wireless (2nd gen.)": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "Bose|Bose NC 700 Headphones": [
+  8,
+  "bose_nc700",
+  false,
+  true
+ ],
+ "Bose|Bose QC 2 HP": [
+  12,
+  "bose_qc45",
+  false,
+  true
+ ],
+ "Bose|Bose QC 45": [
+  12,
+  "bose_qc45",
+  false,
+  true
+ ],
+ "Bose|Bose QC Earbuds II": [
+  4,
+  "bose_qce2",
+  true,
+  true
+ ],
+ "Bose|Bose QC Ultra 2 Earbuds": [
+  4,
+  "bose_qce2",
+  true,
+  true
+ ],
+ "Bose|Bose QC Ultra 2 HP": [
+  12,
+  "bose_ultra",
+  false,
+  true
+ ],
+ "Bose|Bose QC Ultra Earbuds": [
+  4,
+  "bose_qce2",
+  true,
+  true
+ ],
+ "Bose|Bose QC Ultra Headphones": [
+  12,
+  "bose_ultra",
+  false,
+  true
+ ],
+ "Bose|Bose QuietComfort 35": [
+  12,
+  "bose_qc35",
+  false,
+  true
+ ],
+ "Bose|Bose QuietComfort 35 Series 2": [
+  12,
+  "bose_qc35",
+  false,
+  true
+ ],
+ "Bose|Bose QuietComfort Earbuds": [
+  4,
+  "bose_qce1",
+  true,
+  true
+ ],
+ "Bose|Bose QuietComfort Headphones": [
+  12,
+  "bose_qc45",
+  false,
+  true
+ ],
+ "Bose|Bose QuietControl 30": [
+  15,
+  "bose_qc30",
+  false,
+  true
+ ],
+ "Bose|Bose SoundSport": [
+  15,
+  "bose_soundsport",
+  false,
+  true
+ ],
+ "Bose|Bose SoundSport Free": [
+  1,
+  "bose_ssfree",
+  true,
+  true
+ ],
+ "Bose|Bose SoundSport Pulse": [
+  15,
+  "bose_soundsport",
+  false,
+  true
+ ],
+ "Bose|Bose Sport Earbuds": [
+  3,
+  "bose_sport",
+  true,
+  true
+ ],
+ "Bose|Bose Sport Open Earbuds": [
+  14,
+  "bose_open",
+  true,
+  true
+ ],
+ "Bose|Bose Ultra Open 2 Earbuds": [
+  14,
+  "bose_uopen",
+  true,
+  true
+ ],
+ "Bose|Bose Ultra Open Earbuds": [
+  14,
+  "bose_uopen",
+  true,
+  true
+ ],
+ "Cambridge|Melomania 1+": [
+  1,
+  "cambridge_melomania_1_plus",
+  true,
+  true
+ ],
+ "Cambridge|Melomania A100": [
+  1,
+  "cambridge_melomania_a100",
+  true,
+  true
+ ],
+ "Cambridge|Melomania A100 SE": [
+  1,
+  "cambridge_melomania_a100",
+  true,
+  true
+ ],
+ "Cambridge|Melomania M100": [
+  1,
+  "cambridge_melomania_m100",
+  true,
+  true
+ ],
+ "Cambridge|Melomania P100": [
+  12,
+  "cambridge_melomania_p100",
+  false,
+  true
+ ],
+ "Cambridge|Melomania P100 SE": [
+  12,
+  "cambridge_melomania_p100",
+  false,
+  true
+ ],
+ "Cambridge|Melomania Touch": [
+  1,
+  "cambridge_melomania_touch",
+  true,
+  true
+ ],
+ "Cambridge|Melomania X100": [
+  1,
+  "cambridge_melomania_x100",
+  false,
+  true
+ ],
+ "CMF|CMF Buds": [
+  4,
+  "nothing_cmf_buds",
+  true,
+  true
+ ],
+ "CMF|CMF Buds 2": [
+  4,
+  "nothing_cmf_buds_2",
+  true,
+  true
+ ],
+ "CMF|CMF Buds 2 Plus": [
+  4,
+  "nothing_cmf_buds_2_plus",
+  true,
+  true
+ ],
+ "CMF|CMF Buds 2a": [
+  4,
+  "nothing_cmf_buds_2a",
+  true,
+  true
+ ],
+ "CMF|CMF Buds Neo": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "CMF|CMF Buds Pro": [
+  4,
+  "nothing_cmf_buds",
+  true,
+  true
+ ],
+ "CMF|CMF Buds Pro 2": [
+  4,
+  "nothing_cmf_buds_pro_2",
+  true,
+  true
+ ],
+ "CMF|CMF Clip Pro": [
+  14,
+  "sony_lbclip",
+  true,
+  false
+ ],
+ "CMF|CMF Headphone Pro": [
+  8,
+  "nothing_cmf_headphone_pro",
+  false,
+  true
+ ],
+ "CMF|CMF Neckband Pro": [
+  15,
+  "nothing_cmf_neckband_pro",
+  false,
+  true
+ ],
+ "Dell|Dell Pro 3 Wireless ANC Headset": [
+  11,
+  "jbl_headset",
+  false,
+  false
+ ],
+ "Dell|Dell Pro 3 Wireless Headset": [
+  11,
+  "jbl_headset",
+  false,
+  false
+ ],
+ "Dell|Dell Pro 5 Earbuds": [
+  1,
+  "dell_eb525",
+  true,
+  true
+ ],
+ "Dell|Dell Pro 5 Wireless ANC Headset": [
+  11,
+  "jbl_headset",
+  false,
+  false
+ ],
+ "Dell|Dell Pro 5 Wireless Speakerphone": [
+  -1,
+  "dell_sl525",
+  false,
+  true
+ ],
+ "Dell|Dell Pro 7 Wireless ANC Headset": [
+  11,
+  "jbl_headset",
+  false,
+  false
+ ],
+ "Dell|Dell Pro Plus Wireless ANC Headset": [
+  11,
+  "jbl_headset",
+  false,
+  false
+ ],
+ "Dell|Dell Pro Premium Wireless ANC Headset": [
+  11,
+  "dell_wl7024",
+  false,
+  true
+ ],
+ "Dell|Dell Pro Wireless Headset": [
+  11,
+  "jbl_headset",
+  false,
+  false
+ ],
+ "EarFun|ATVEL Tune Pro Q7": [
+  12,
+  "earfun_wave_pro",
+  false,
+  true
+ ],
+ "EarFun|ATVEL Tune S5 Pro": [
+  4,
+  "earfun_air_pro_2",
+  true,
+  true
+ ],
+ "EarFun|ATVEL Tune S5 ProX": [
+  4,
+  "earfun_air_s",
+  true,
+  true
+ ],
+ "EarFun|EarFun Air": [
+  4,
+  "earfun_air",
+  true,
+  true
+ ],
+ "EarFun|EarFun Air 2": [
+  4,
+  "earfun_air_2",
+  true,
+  true
+ ],
+ "EarFun|EarFun Air 2 NC": [
+  4,
+  "earfun_air_2_nc",
+  true,
+  true
+ ],
+ "EarFun|EarFun Air Life": [
+  4,
+  "earfun_air_life",
+  true,
+  true
+ ],
+ "EarFun|EarFun Air Pro 2": [
+  4,
+  "earfun_air_pro_2",
+  true,
+  true
+ ],
+ "EarFun|EarFun Air Pro 3": [
+  4,
+  "earfun_air_pro_3",
+  true,
+  true
+ ],
+ "EarFun|EarFun Air Pro 4": [
+  4,
+  "earfun_air_pro_4",
+  true,
+  true
+ ],
+ "EarFun|EarFun Air Pro 4+": [
+  4,
+  "earfun_air_pro_4_plus",
+  true,
+  true
+ ],
+ "EarFun|EarFun Air Pro 4i": [
+  4,
+  "earfun_air_pro_4i",
+  true,
+  true
+ ],
+ "EarFun|EarFun Air Pro 5": [
+  4,
+  "earfun_air_pro_4_plus",
+  true,
+  true
+ ],
+ "EarFun|EarFun Air Pro SV": [
+  4,
+  "earfun_air_pro_sv",
+  true,
+  true
+ ],
+ "EarFun|EarFun Air S": [
+  4,
+  "earfun_air_s",
+  true,
+  true
+ ],
+ "EarFun|EarFun Clip": [
+  14,
+  "earfun_clip",
+  true,
+  true
+ ],
+ "EarFun|EarFun Clip 2": [
+  14,
+  "earfun_clip_2",
+  true,
+  true
+ ],
+ "EarFun|EarFun Free 1S": [
+  1,
+  "earfun_free_s",
+  true,
+  true
+ ],
+ "EarFun|EarFun Free 2S": [
+  1,
+  "earfun_free_s",
+  true,
+  true
+ ],
+ "EarFun|EarFun Free Pro 3": [
+  1,
+  "earfun_free_pro_3",
+  true,
+  true
+ ],
+ "EarFun|EarFun OpenJump": [
+  13,
+  "earfun_openjump",
+  true,
+  true
+ ],
+ "EarFun|EarFun Tune Pro": [
+  12,
+  "earfun_tune_pro",
+  false,
+  true
+ ],
+ "EarFun|EarFun Wave Life": [
+  12,
+  "earfun_wave_life",
+  false,
+  true
+ ],
+ "EarFun|EarFun Wave Pro": [
+  12,
+  "earfun_wave_pro",
+  false,
+  true
+ ],
+ "EarFun|EarFun Wave Pro 2": [
+  12,
+  "jbl_overear",
+  false,
+  false
+ ],
+ "EarFun|EarFun Wave Pro X": [
+  12,
+  "earfun_wave_pro_x",
+  false,
+  true
+ ],
+ "Fairphone|Fairbuds": [
+  1,
+  "fairbuds_fairbuds",
+  true,
+  true
+ ],
+ "Fairphone|Fairbuds 2": [
+  1,
+  "fairbuds_fairbuds_2",
+  true,
+  true
+ ],
+ "Fairphone|Fairbuds XL": [
+  12,
+  "fairbuds_fairbuds_xl",
+  false,
+  true
+ ],
+ "Google|Pixel Buds": [
+  3,
+  "pixel_pixel_buds",
+  true,
+  true
+ ],
+ "Google|Pixel Buds 2a": [
+  3,
+  "pixel_2a",
+  true,
+  true
+ ],
+ "Google|Pixel Buds A-Series": [
+  3,
+  "pixel_a_series",
+  true,
+  true
+ ],
+ "Google|Pixel Buds Pro": [
+  3,
+  "pixel_pro",
+  true,
+  true
+ ],
+ "Google|Pixel Buds Pro 2": [
+  3,
+  "pixel_pro_2",
+  true,
+  true
+ ],
+ "HONOR|HONOR Earbuds 2 Lite": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "HONOR|HONOR FlyPods 3": [
+  4,
+  "huawei_freebuds_3i",
+  true,
+  true
+ ],
+ "HONOR|HONOR Magic Earbuds": [
+  4,
+  "huawei_freebuds_3i",
+  true,
+  true
+ ],
+ "Huawei|FreeArc": [
+  13,
+  "apple_pbhook",
+  true,
+  false
+ ],
+ "Huawei|FreeBuds 3": [
+  5,
+  "huawei_freebuds_3",
+  true,
+  true
+ ],
+ "Huawei|FreeBuds 3i": [
+  4,
+  "huawei_freebuds_3i",
+  true,
+  true
+ ],
+ "Huawei|FreeBuds 4": [
+  5,
+  "huawei_freebuds_4",
+  true,
+  true
+ ],
+ "Huawei|FreeBuds 4E": [
+  5,
+  "huawei_freebuds_4",
+  true,
+  true
+ ],
+ "Huawei|FreeBuds 4E (open fit)": [
+  5,
+  "huawei_freebuds_4",
+  true,
+  true
+ ],
+ "Huawei|FreeBuds 4E 2024": [
+  5,
+  "apple_open",
+  true,
+  false
+ ],
+ "Huawei|FreeBuds 4i": [
+  4,
+  "huawei_freebuds_3i",
+  true,
+  true
+ ],
+ "Huawei|FreeBuds 5": [
+  5,
+  "huawei_freebuds_5",
+  true,
+  true
+ ],
+ "Huawei|FreeBuds 5i": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Huawei|FreeBuds 6": [
+  5,
+  "huawei_freebuds_6",
+  true,
+  true
+ ],
+ "Huawei|FreeBuds 6i": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Huawei|FreeBuds 7": [
+  5,
+  "huawei_freebuds_6",
+  true,
+  true
+ ],
+ "Huawei|FreeBuds 7i": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Huawei|FreeBuds A1": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Huawei|FreeBuds Lipstick": [
+  5,
+  "apple_open",
+  true,
+  false
+ ],
+ "Huawei|FreeBuds Lipstick 2": [
+  5,
+  "apple_open",
+  true,
+  false
+ ],
+ "Huawei|FreeBuds Lite": [
+  3,
+  "sony_wfxm5",
+  true,
+  false
+ ],
+ "Huawei|FreeBuds Neo": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Huawei|FreeBuds Pro": [
+  4,
+  "huawei_freebuds_pro_2",
+  true,
+  true
+ ],
+ "Huawei|FreeBuds Pro 2": [
+  4,
+  "huawei_freebuds_pro_2",
+  true,
+  true
+ ],
+ "Huawei|FreeBuds Pro 2+": [
+  4,
+  "huawei_freebuds_pro_2",
+  true,
+  true
+ ],
+ "Huawei|FreeBuds Pro 3": [
+  4,
+  "huawei_freebuds_pro_3",
+  true,
+  true
+ ],
+ "Huawei|FreeBuds Pro 4": [
+  4,
+  "huawei_freebuds_pro_3",
+  true,
+  true
+ ],
+ "Huawei|FreeBuds Pro 5": [
+  4,
+  "huawei_freebuds_pro_5",
+  true,
+  true
+ ],
+ "Huawei|FreeBuds SE": [
+  5,
+  "apple_open",
+  true,
+  false
+ ],
+ "Huawei|FreeBuds SE 2": [
+  5,
+  "apple_open",
+  true,
+  false
+ ],
+ "Huawei|FreeBuds SE 3": [
+  5,
+  "apple_open",
+  true,
+  false
+ ],
+ "Huawei|FreeBuds SE 4 ANC": [
+  5,
+  "apple_open",
+  true,
+  false
+ ],
+ "Huawei|FreeBuds SE 5 MAX": [
+  5,
+  "apple_open",
+  true,
+  false
+ ],
+ "Huawei|FreeBuds Studio": [
+  12,
+  "jbl_overear",
+  false,
+  false
+ ],
+ "Huawei|FreeClip": [
+  14,
+  "sony_lbclip",
+  true,
+  false
+ ],
+ "Huawei|FreeClip 2": [
+  14,
+  "sony_lbclip",
+  true,
+  false
+ ],
+ "Huawei|FreeClip 2 (Collector's Edition)": [
+  14,
+  "sony_lbclip",
+  true,
+  false
+ ],
+ "Huawei|FreeClip 2 S": [
+  14,
+  "sony_lbclip",
+  true,
+  false
+ ],
+ "Huawei|FreeGO Speaker": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Huawei|FreeLace": [
+  15,
+  "huawei_freelace",
+  false,
+  true
+ ],
+ "Huawei|FreeLace Lite": [
+  15,
+  "huawei_freelace",
+  false,
+  true
+ ],
+ "Huawei|FreeLace Pro": [
+  15,
+  "huawei_freelace",
+  false,
+  true
+ ],
+ "Huawei|FreeLace Pro 2": [
+  15,
+  "huawei_freelace",
+  false,
+  true
+ ],
+ "Huawei|HUAWEI Eyewear": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Huawei|HUAWEI Eyewear (2022)": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Huawei|HUAWEI Eyewear 2": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Huawei|HUAWEI Eyewear 3": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Huawei|HUAWEI Eyewear II": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Huawei|HUAWEI Sound": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Huawei|HUAWEI Sound X": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Huawei|W Buds": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Huawei|W Buds 2": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "HyperX|HyperX Cloud Alpha Wireless": [
+  11,
+  "jbl_headset",
+  false,
+  false
+ ],
+ "HyperX|HyperX Cloud II Wireless": [
+  11,
+  "jbl_headset",
+  false,
+  false
+ ],
+ "HyperX|HyperX Cloud III Wireless": [
+  11,
+  "jbl_headset",
+  false,
+  false
+ ],
+ "HyperX|HyperX Cloud Stinger 2 Wireless": [
+  11,
+  "jbl_headset",
+  false,
+  false
+ ],
+ "Jabra|Jabra Connect 5t": [
+  1,
+  "jabra_connect_5t",
+  true,
+  true
+ ],
+ "Jabra|Jabra Elite 10": [
+  3,
+  "jabra_elite_10",
+  true,
+  true
+ ],
+ "Jabra|Jabra Elite 10 Gen 2": [
+  3,
+  "jabra_elite_10_gen_2",
+  true,
+  true
+ ],
+ "Jabra|Jabra Elite 2": [
+  3,
+  "jabra_elite_2",
+  true,
+  true
+ ],
+ "Jabra|Jabra Elite 3": [
+  3,
+  "jabra_elite_3",
+  true,
+  true
+ ],
+ "Jabra|Jabra Elite 3 Active": [
+  3,
+  "jabra_elite_3_active",
+  true,
+  true
+ ],
+ "Jabra|Jabra Elite 4": [
+  3,
+  "jabra_elite_4",
+  true,
+  true
+ ],
+ "Jabra|Jabra Elite 4 Active": [
+  3,
+  "jabra_elite_4",
+  true,
+  true
+ ],
+ "Jabra|Jabra Elite 45e": [
+  15,
+  "jabra_elite_45e",
+  false,
+  true
+ ],
+ "Jabra|Jabra Elite 45h": [
+  3,
+  "jabra_elite_45h",
+  false,
+  true
+ ],
+ "Jabra|Jabra Elite 5": [
+  3,
+  "jabra_elite_5",
+  true,
+  true
+ ],
+ "Jabra|Jabra Elite 65e": [
+  15,
+  "jabra_elite_65e",
+  false,
+  true
+ ],
+ "Jabra|Jabra Elite 65t": [
+  3,
+  "jabra_elite_65t",
+  true,
+  true
+ ],
+ "Jabra|Jabra Elite 7 Active": [
+  3,
+  "jabra_elite_7_active",
+  true,
+  true
+ ],
+ "Jabra|Jabra Elite 7 Pro": [
+  3,
+  "jabra_elite_7_pro",
+  true,
+  true
+ ],
+ "Jabra|Jabra Elite 7 Sport": [
+  3,
+  "jabra_elite_7_sport",
+  true,
+  true
+ ],
+ "Jabra|Jabra Elite 75t": [
+  3,
+  "jabra_elite_75t",
+  true,
+  true
+ ],
+ "Jabra|Jabra Elite 8 Active": [
+  3,
+  "jabra_elite_8_active",
+  true,
+  true
+ ],
+ "Jabra|Jabra Elite 8 Active Gen 2": [
+  3,
+  "jabra_elite_8_active_gen_2",
+  true,
+  true
+ ],
+ "Jabra|Jabra Elite 85h": [
+  3,
+  "jabra_elite_85h",
+  false,
+  true
+ ],
+ "Jabra|Jabra Elite 85t": [
+  3,
+  "jabra_elite_85t",
+  true,
+  true
+ ],
+ "Jabra|Jabra Elite Active 45e": [
+  15,
+  "jabra_elite_active_45e",
+  false,
+  true
+ ],
+ "Jabra|Jabra Elite Active 65t": [
+  3,
+  "jabra_elite_active_65t",
+  true,
+  true
+ ],
+ "Jabra|Jabra Elite Active 75t": [
+  3,
+  "jabra_elite_active_75t",
+  true,
+  true
+ ],
+ "Jabra|Jabra Elite Flex": [
+  3,
+  "jabra_elite_flex",
+  false,
+  true
+ ],
+ "Jabra|Jabra Evolve 65e": [
+  15,
+  "jabra_evolve_65e",
+  false,
+  true
+ ],
+ "Jabra|Jabra Evolve 65t": [
+  1,
+  "jabra_evolve_65t",
+  true,
+  true
+ ],
+ "Jabra|Jabra Evolve2 55": [
+  11,
+  "jabra_evolve2_55",
+  false,
+  true
+ ],
+ "Jabra|Jabra Evolve2 65": [
+  11,
+  "jabra_evolve2_65",
+  false,
+  true
+ ],
+ "Jabra|Jabra Evolve2 65 Flex": [
+  11,
+  "jabra_evolve2_65_flex",
+  false,
+  true
+ ],
+ "Jabra|Jabra Evolve2 75": [
+  11,
+  "jabra_evolve2_75",
+  false,
+  true
+ ],
+ "Jabra|Jabra Evolve2 85": [
+  11,
+  "jabra_evolve2_85",
+  false,
+  true
+ ],
+ "Jabra|Jabra Evolve2 Buds": [
+  1,
+  "jabra_evolve2_buds",
+  true,
+  true
+ ],
+ "Jabra|Jabra Speak2 75": [
+  -1,
+  "jabra_speak2_75",
+  false,
+  true
+ ],
+ "JBL|JBL CLUB ONE": [
+  12,
+  "jbl_overear",
+  false,
+  true
+ ],
+ "JBL|JBL CLUB PRO+ TWS": [
+  1,
+  "jbl_bean",
+  true,
+  true
+ ],
+ "JBL|JBL CLUB700BT": [
+  10,
+  "jbl_onear",
+  false,
+  true
+ ],
+ "JBL|JBL CLUB950NC": [
+  12,
+  "jbl_overear",
+  false,
+  true
+ ],
+ "JBL|JBL Endurance Pace": [
+  15,
+  "jbl_pace",
+  false,
+  true
+ ],
+ "JBL|JBL Endurance Peak 3": [
+  13,
+  "jbl_hook",
+  true,
+  true
+ ],
+ "JBL|JBL Endurance Peak 4": [
+  13,
+  "jbl_hook",
+  true,
+  true
+ ],
+ "JBL|JBL Endurance Race 2": [
+  1,
+  "jbl_wing",
+  true,
+  true
+ ],
+ "JBL|JBL ENDURANCE RACE TWS": [
+  1,
+  "jbl_inear",
+  true,
+  true
+ ],
+ "JBL|JBL Endurance Run 3 Wireless": [
+  15,
+  "jbl_neckband",
+  false,
+  true
+ ],
+ "JBL|JBL Endurance Zone": [
+  13,
+  "jbl_openhook",
+  true,
+  true
+ ],
+ "JBL|JBL Junior 320BT": [
+  10,
+  "jbl_onear",
+  false,
+  true
+ ],
+ "JBL|JBL Junior 470NC": [
+  10,
+  "jbl_onear",
+  false,
+  true
+ ],
+ "JBL|JBL Junior Free": [
+  10,
+  "jbl_onear",
+  false,
+  true
+ ],
+ "JBL|JBL Live 670NC": [
+  10,
+  "jbl_onear",
+  false,
+  true
+ ],
+ "JBL|JBL Live 675NC": [
+  10,
+  "jbl_onear",
+  false,
+  true
+ ],
+ "JBL|JBL Live 680NC": [
+  10,
+  "jbl_onear",
+  false,
+  true
+ ],
+ "JBL|JBL Live 770NC": [
+  12,
+  "jbl_overear",
+  false,
+  true
+ ],
+ "JBL|JBL Live 775NC": [
+  12,
+  "jbl_overear",
+  false,
+  true
+ ],
+ "JBL|JBL Live 780NC": [
+  12,
+  "jbl_overear",
+  false,
+  true
+ ],
+ "JBL|JBL Live Beam 3": [
+  4,
+  "jbl_stem",
+  true,
+  true
+ ],
+ "JBL|JBL Live Beam 4": [
+  4,
+  "jbl_stem",
+  true,
+  true
+ ],
+ "JBL|JBL Live Buds 3": [
+  4,
+  "jbl_stem",
+  true,
+  true
+ ],
+ "JBL|JBL Live Buds 4": [
+  1,
+  "jbl_inear",
+  true,
+  true
+ ],
+ "JBL|JBL LIVE FLEX": [
+  4,
+  "jbl_stem",
+  true,
+  true
+ ],
+ "JBL|JBL Live Flex 3": [
+  4,
+  "jbl_stem",
+  true,
+  true
+ ],
+ "JBL|JBL Live Flex 4": [
+  4,
+  "jbl_stem",
+  true,
+  true
+ ],
+ "JBL|JBL LIVE FREE 2 TWS": [
+  1,
+  "jbl_bean",
+  true,
+  true
+ ],
+ "JBL|JBL LIVE FREE NC+ TWS": [
+  1,
+  "jbl_bean",
+  true,
+  true
+ ],
+ "JBL|JBL LIVE PRO 2 TWS": [
+  4,
+  "jbl_stem",
+  true,
+  true
+ ],
+ "JBL|JBL LIVE PRO+ TWS": [
+  4,
+  "jbl_stem",
+  true,
+  true
+ ],
+ "JBL|JBL LIVE220BT": [
+  15,
+  "jbl_neckband",
+  false,
+  true
+ ],
+ "JBL|JBL LIVE300TWS": [
+  1,
+  "jbl_bean",
+  true,
+  true
+ ],
+ "JBL|JBL LIVE400BT": [
+  10,
+  "jbl_onear",
+  false,
+  true
+ ],
+ "JBL|JBL LIVE460NC": [
+  10,
+  "jbl_onear",
+  false,
+  true
+ ],
+ "JBL|JBL LIVE500BT": [
+  12,
+  "jbl_overear",
+  false,
+  true
+ ],
+ "JBL|JBL LIVE650BTNC": [
+  12,
+  "jbl_overear",
+  false,
+  true
+ ],
+ "JBL|JBL LIVE660NC": [
+  12,
+  "jbl_overear",
+  false,
+  true
+ ],
+ "JBL|JBL Quantum 360": [
+  11,
+  "jbl_headset",
+  false,
+  true
+ ],
+ "JBL|JBL Quantum 360P": [
+  11,
+  "jbl_headset",
+  false,
+  true
+ ],
+ "JBL|JBL Quantum 360X": [
+  11,
+  "jbl_headset",
+  false,
+  true
+ ],
+ "JBL|JBL Quantum TWS": [
+  1,
+  "jbl_bean",
+  true,
+  true
+ ],
+ "JBL|JBL Quantum TWS Air": [
+  1,
+  "jbl_bean",
+  true,
+  true
+ ],
+ "JBL|JBL Quantum910": [
+  11,
+  "jbl_headset",
+  false,
+  true
+ ],
+ "JBL|JBL Quantum910P": [
+  11,
+  "jbl_headset",
+  false,
+  true
+ ],
+ "JBL|JBL Quantum910X": [
+  11,
+  "jbl_headset",
+  false,
+  true
+ ],
+ "JBL|JBL Reflect Aero": [
+  1,
+  "jbl_wing",
+  true,
+  true
+ ],
+ "JBL|JBL REFLECT MINI NC": [
+  1,
+  "jbl_wing",
+  true,
+  true
+ ],
+ "JBL|JBL RFL FLOW PRO": [
+  1,
+  "jbl_inear",
+  true,
+  true
+ ],
+ "JBL|JBL Sense Lite": [
+  13,
+  "jbl_openhook",
+  true,
+  true
+ ],
+ "JBL|JBL Sense Pro": [
+  13,
+  "jbl_openhook",
+  true,
+  true
+ ],
+ "JBL|JBL Smart Tx": [
+  -1,
+  "jbl_tx",
+  false,
+  true
+ ],
+ "JBL|JBL Soundgear Clips": [
+  14,
+  "jbl_clip",
+  true,
+  true
+ ],
+ "JBL|JBL Soundgear Frames": [
+  -1,
+  "jbl_glasses",
+  false,
+  true
+ ],
+ "JBL|JBL Soundgear Sense": [
+  13,
+  "jbl_openhook",
+  true,
+  true
+ ],
+ "JBL|JBL TOUR ONE": [
+  12,
+  "jbl_overear",
+  false,
+  true
+ ],
+ "JBL|JBL TOUR ONE M2": [
+  12,
+  "jbl_overear",
+  false,
+  true
+ ],
+ "JBL|JBL Tour One M3": [
+  12,
+  "jbl_overear",
+  false,
+  true
+ ],
+ "JBL|JBL TOUR PRO 2": [
+  4,
+  "jbl_stem",
+  true,
+  true
+ ],
+ "JBL|JBL Tour Pro 3": [
+  4,
+  "jbl_tour_pro_3",
+  true,
+  true
+ ],
+ "JBL|JBL TOUR PRO+ TWS": [
+  1,
+  "jbl_bean",
+  true,
+  true
+ ],
+ "JBL|JBL Tune 135BT": [
+  15,
+  "jbl_neckband",
+  false,
+  true
+ ],
+ "JBL|JBL Tune 235BT": [
+  15,
+  "jbl_neckband",
+  false,
+  true
+ ],
+ "JBL|JBL Tune 245NC TWS": [
+  4,
+  "jbl_stem",
+  true,
+  true
+ ],
+ "JBL|JBL Tune 255NC": [
+  4,
+  "jbl_stem",
+  true,
+  true
+ ],
+ "JBL|JBL Tune 520BT": [
+  10,
+  "jbl_onear",
+  false,
+  true
+ ],
+ "JBL|JBL Tune 520BT2": [
+  10,
+  "jbl_onear",
+  false,
+  true
+ ],
+ "JBL|JBL Tune 525BT": [
+  10,
+  "jbl_onear",
+  false,
+  true
+ ],
+ "JBL|JBL Tune 527BT": [
+  10,
+  "jbl_onear",
+  false,
+  true
+ ],
+ "JBL|JBL Tune 530BT": [
+  10,
+  "jbl_onear",
+  false,
+  true
+ ],
+ "JBL|JBL Tune 535BT": [
+  10,
+  "jbl_onear",
+  false,
+  true
+ ],
+ "JBL|JBL Tune 670NC": [
+  10,
+  "jbl_onear",
+  false,
+  true
+ ],
+ "JBL|JBL Tune 680NC": [
+  10,
+  "jbl_onear",
+  false,
+  true
+ ],
+ "JBL|JBL Tune 720BT": [
+  12,
+  "jbl_overear",
+  false,
+  true
+ ],
+ "JBL|JBL Tune 730BT": [
+  12,
+  "jbl_overear",
+  false,
+  true
+ ],
+ "JBL|JBL Tune 735BT": [
+  12,
+  "jbl_overear",
+  false,
+  true
+ ],
+ "JBL|JBL Tune 770NC": [
+  12,
+  "jbl_overear",
+  false,
+  true
+ ],
+ "JBL|JBL Tune 775NC": [
+  12,
+  "jbl_overear",
+  false,
+  true
+ ],
+ "JBL|JBL Tune 777NC": [
+  12,
+  "jbl_overear",
+  false,
+  true
+ ],
+ "JBL|JBL Tune 780NC": [
+  12,
+  "jbl_overear",
+  false,
+  true
+ ],
+ "JBL|JBL Tune 785NC": [
+  12,
+  "jbl_overear",
+  false,
+  true
+ ],
+ "JBL|JBL TUNE BEAM": [
+  4,
+  "jbl_stem",
+  true,
+  true
+ ],
+ "JBL|JBL Tune Beam 2": [
+  4,
+  "jbl_stem",
+  true,
+  true
+ ],
+ "JBL|JBL Tune Beam 3": [
+  4,
+  "jbl_stem",
+  true,
+  true
+ ],
+ "JBL|JBL TUNE BUDS": [
+  1,
+  "jbl_inear",
+  true,
+  true
+ ],
+ "JBL|JBL Tune Buds 2": [
+  1,
+  "jbl_inear",
+  true,
+  true
+ ],
+ "JBL|JBL Tune Buds 3": [
+  1,
+  "jbl_inear",
+  true,
+  true
+ ],
+ "JBL|JBL TUNE FLEX": [
+  4,
+  "jbl_stem",
+  true,
+  true
+ ],
+ "JBL|JBL Tune Flex 2": [
+  4,
+  "jbl_stem",
+  true,
+  true
+ ],
+ "JBL|JBL Tune Flex 3": [
+  4,
+  "jbl_stem",
+  true,
+  true
+ ],
+ "JBL|JBL TUNE130NC TWS": [
+  1,
+  "jbl_inear",
+  true,
+  true
+ ],
+ "JBL|JBL TUNE230NC TWS": [
+  4,
+  "jbl_stem",
+  true,
+  true
+ ],
+ "JBL|JBL TUNE235NC TWS": [
+  4,
+  "jbl_stem",
+  true,
+  true
+ ],
+ "JBL|JBL Vibe Beam 2": [
+  4,
+  "jbl_stem",
+  true,
+  true
+ ],
+ "JBL|JBL Vibe Beam 3": [
+  4,
+  "jbl_stem",
+  true,
+  true
+ ],
+ "JBL|JBL Vibe Buds 2": [
+  1,
+  "jbl_inear",
+  true,
+  true
+ ],
+ "JBL|JBL Vibe Buds 3": [
+  1,
+  "jbl_inear",
+  true,
+  true
+ ],
+ "JBL|JBL Vibe Flex 2": [
+  4,
+  "jbl_stem",
+  true,
+  true
+ ],
+ "JBL|JBL Vibe Flex 3": [
+  4,
+  "jbl_stem",
+  true,
+  true
+ ],
+ "JBL|JBL WAVE BEAM": [
+  4,
+  "jbl_stem",
+  true,
+  true
+ ],
+ "JBL|JBL Wave Beam 2": [
+  4,
+  "jbl_stem",
+  true,
+  true
+ ],
+ "JBL|JBL Wave Beam 3": [
+  4,
+  "jbl_stem",
+  true,
+  true
+ ],
+ "JBL|JBL WAVE BUDS": [
+  1,
+  "jbl_inear",
+  true,
+  true
+ ],
+ "JBL|JBL Wave Buds 2": [
+  1,
+  "jbl_inear",
+  true,
+  true
+ ],
+ "JBL|JBL Wave Buds 3": [
+  1,
+  "jbl_inear",
+  true,
+  true
+ ],
+ "JBL|JBL WAVE FLEX": [
+  4,
+  "jbl_stem",
+  true,
+  true
+ ],
+ "JBL|JBL Wave Flex 2": [
+  4,
+  "jbl_stem",
+  true,
+  true
+ ],
+ "JBL|JBL Wave Flex 3": [
+  4,
+  "jbl_stem",
+  true,
+  true
+ ],
+ "JBL|UA PROJECT ROCK": [
+  12,
+  "jbl_overear",
+  false,
+  true
+ ],
+ "Logitech|Logitech G PRO X 2 LIGHTSPEED": [
+  11,
+  "jbl_headset",
+  false,
+  false
+ ],
+ "Logitech|Logitech G PRO X Wireless": [
+  11,
+  "jbl_headset",
+  false,
+  false
+ ],
+ "Logitech|Logitech G435": [
+  11,
+  "jbl_headset",
+  false,
+  false
+ ],
+ "Logitech|Logitech G535": [
+  11,
+  "jbl_headset",
+  false,
+  false
+ ],
+ "Logitech|Logitech G733": [
+  11,
+  "jbl_headset",
+  false,
+  false
+ ],
+ "Logitech|Logitech G935": [
+  11,
+  "jbl_headset",
+  false,
+  false
+ ],
+ "Marshall|Marshall Major III Bluetooth": [
+  10,
+  "skullcandy_riff",
+  false,
+  false
+ ],
+ "Marshall|Marshall Major IV": [
+  10,
+  "skullcandy_riff",
+  false,
+  false
+ ],
+ "Marshall|Marshall Major V": [
+  10,
+  "skullcandy_riff",
+  false,
+  false
+ ],
+ "Marshall|Marshall Minor III": [
+  5,
+  "apple_open",
+  true,
+  false
+ ],
+ "Marshall|Marshall Minor IV": [
+  5,
+  "apple_open",
+  true,
+  false
+ ],
+ "Marshall|Marshall Monitor II A.N.C.": [
+  10,
+  "skullcandy_riff",
+  false,
+  false
+ ],
+ "Marshall|Marshall Monitor III A.N.C.": [
+  10,
+  "skullcandy_riff",
+  false,
+  false
+ ],
+ "Marshall|Marshall Motif A.N.C.": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Marshall|Marshall Motif II A.N.C.": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Moondrop|Alice": [
+  3,
+  "sony_wfxm5",
+  true,
+  false
+ ],
+ "Moondrop|Edge": [
+  12,
+  "jbl_overear",
+  false,
+  false
+ ],
+ "Moondrop|Edge 2": [
+  12,
+  "jbl_overear",
+  false,
+  false
+ ],
+ "Moondrop|EVO 2": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "Moondrop|Flash": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "Moondrop|Golden Ages (1979)": [
+  7,
+  "nothing_ear",
+  true,
+  false
+ ],
+ "Moondrop|Golden Ages 2": [
+  7,
+  "nothing_ear",
+  true,
+  false
+ ],
+ "Moondrop|MM3A": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "Moondrop|Nekocake": [
+  7,
+  "nothing_ear",
+  true,
+  false
+ ],
+ "Moondrop|Pill": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "Moondrop|Pill 2": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "Moondrop|Pudding": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "Moondrop|Robin": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "Moondrop|Space Travel": [
+  7,
+  "nothing_ear",
+  true,
+  false
+ ],
+ "Moondrop|Space Travel 2": [
+  4,
+  "moondrop_space_travel_2",
+  true,
+  true
+ ],
+ "Moondrop|Space Travel 2 Ultra": [
+  7,
+  "nothing_ear",
+  true,
+  false
+ ],
+ "Moondrop|Sparks": [
+  3,
+  "sony_wfxm5",
+  true,
+  false
+ ],
+ "Moondrop|Ultrasonic": [
+  7,
+  "nothing_ear",
+  true,
+  false
+ ],
+ "Moondrop|Voyager": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "Nothing|Nothing (project 24272)": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "Nothing|Nothing Ear": [
+  7,
+  "nothing_ear",
+  true,
+  true
+ ],
+ "Nothing|Nothing Ear (1)": [
+  7,
+  "nothing_ear",
+  true,
+  true
+ ],
+ "Nothing|Nothing Ear (2)": [
+  7,
+  "nothing_ear",
+  true,
+  true
+ ],
+ "Nothing|Nothing Ear (3)": [
+  7,
+  "nothing_ear",
+  true,
+  true
+ ],
+ "Nothing|Nothing Ear (3) (B201)": [
+  7,
+  "nothing_ear",
+  true,
+  false
+ ],
+ "Nothing|Nothing Ear (3a)": [
+  7,
+  "nothing_ear_a",
+  true,
+  true
+ ],
+ "Nothing|Nothing Ear (a)": [
+  7,
+  "nothing_ear_a",
+  true,
+  true
+ ],
+ "Nothing|Nothing Ear (open)": [
+  13,
+  "nothing_ear_open",
+  true,
+  true
+ ],
+ "Nothing|Nothing Ear (stick)": [
+  7,
+  "nothing_ear_stick",
+  true,
+  true
+ ],
+ "Nothing|Nothing Headphone (1)": [
+  10,
+  "nothing_headphone_1",
+  false,
+  true
+ ],
+ "Nothing|Nothing Headphone (1) Pro": [
+  10,
+  "skullcandy_riff",
+  false,
+  false
+ ],
+ "Nothing|Nothing Headphone (a)": [
+  10,
+  "skullcandy_riff",
+  false,
+  false
+ ],
+ "OnePlus|DIZO Buds P": [
+  5,
+  "apple_open",
+  true,
+  false
+ ],
+ "OnePlus|DIZO Buds Z": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "OnePlus|DIZO Buds Z Power": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "OnePlus|DIZO Buds Z Pro": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "OnePlus|DIZO GoPods": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "OnePlus|DIZO GoPods D": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "OnePlus|DIZO GoPods Neo": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "OnePlus|DIZO Wireless": [
+  15,
+  "sony_neckband",
+  false,
+  false
+ ],
+ "OnePlus|DIZO Wireless Active": [
+  15,
+  "sony_neckband",
+  false,
+  false
+ ],
+ "OnePlus|DIZO Wireless Dash": [
+  15,
+  "sony_neckband",
+  false,
+  false
+ ],
+ "OnePlus|DIZO Wireless Power": [
+  15,
+  "sony_neckband",
+  false,
+  false
+ ],
+ "OnePlus|DIZO Wireless Pro": [
+  15,
+  "sony_neckband",
+  false,
+  false
+ ],
+ "OnePlus|OnePlus Buds": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "OnePlus|OnePlus Buds 3": [
+  4,
+  "oneplus_buds_pro",
+  false,
+  true
+ ],
+ "OnePlus|OnePlus Buds 4": [
+  4,
+  "oneplus_buds_pro",
+  false,
+  true
+ ],
+ "OnePlus|OnePlus Buds Pro": [
+  4,
+  "oneplus_buds_pro",
+  false,
+  true
+ ],
+ "OnePlus|OnePlus Buds Pro 2": [
+  4,
+  "oneplus_buds_pro",
+  false,
+  true
+ ],
+ "OnePlus|OnePlus Buds Pro 2R": [
+  4,
+  "oneplus_buds_pro",
+  false,
+  true
+ ],
+ "OnePlus|OnePlus Buds Pro 3": [
+  4,
+  "oneplus_buds_pro",
+  false,
+  true
+ ],
+ "OnePlus|OnePlus Buds Z": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "OnePlus|OnePlus Buds Z2": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "OnePlus|OnePlus Bullets Wireless Z3": [
+  15,
+  "oneplus_bullets",
+  false,
+  true
+ ],
+ "OnePlus|OnePlus BulletsWireless Z2 ANC": [
+  15,
+  "oneplus_bullets",
+  false,
+  true
+ ],
+ "OnePlus|OnePlus Nord Buds": [
+  4,
+  "oneplus_nord_buds",
+  true,
+  true
+ ],
+ "OnePlus|OnePlus Nord Buds 2": [
+  4,
+  "oneplus_nord_buds",
+  true,
+  true
+ ],
+ "OnePlus|OnePlus Nord Buds 2r": [
+  4,
+  "oneplus_nord_buds",
+  true,
+  true
+ ],
+ "OnePlus|OnePlus Nord Buds 3": [
+  4,
+  "oneplus_nord_buds_3",
+  true,
+  true
+ ],
+ "OnePlus|OnePlus Nord Buds 3 Pro": [
+  4,
+  "oneplus_nord_buds_3",
+  true,
+  true
+ ],
+ "OnePlus|OnePlus Nord Buds 3r": [
+  4,
+  "oneplus_nord_buds_3",
+  true,
+  true
+ ],
+ "OnePlus|OnePlus Nord Buds CE": [
+  4,
+  "oneplus_nord_buds",
+  true,
+  true
+ ],
+ "OPPO|OPPO Enco Air": [
+  5,
+  "apple_open",
+  true,
+  false
+ ],
+ "OPPO|OPPO Enco Air Lite": [
+  5,
+  "apple_open",
+  true,
+  false
+ ],
+ "OPPO|OPPO Enco Air2": [
+  5,
+  "apple_open",
+  true,
+  false
+ ],
+ "OPPO|OPPO Enco Air2 Pro": [
+  5,
+  "apple_open",
+  true,
+  false
+ ],
+ "OPPO|OPPO Enco Air3": [
+  5,
+  "oneplus_enco_stem",
+  false,
+  true
+ ],
+ "OPPO|OPPO Enco Air3 Pro": [
+  5,
+  "oneplus_enco_stem",
+  false,
+  true
+ ],
+ "OPPO|OPPO Enco Air3i": [
+  5,
+  "oneplus_enco_stem",
+  false,
+  true
+ ],
+ "OPPO|OPPO Enco Air3s": [
+  5,
+  "oneplus_enco_stem",
+  false,
+  true
+ ],
+ "OPPO|OPPO Enco Air4": [
+  5,
+  "oneplus_enco_stem",
+  false,
+  true
+ ],
+ "OPPO|OPPO Enco Air4 Pro": [
+  5,
+  "oneplus_enco_stem",
+  false,
+  true
+ ],
+ "OPPO|OPPO Enco Air5": [
+  5,
+  "oneplus_enco_stem",
+  false,
+  true
+ ],
+ "OPPO|OPPO Enco Air5s": [
+  5,
+  "oneplus_enco_stem",
+  false,
+  true
+ ],
+ "OPPO|OPPO Enco Buds": [
+  4,
+  "oneplus_enco_buds",
+  false,
+  true
+ ],
+ "OPPO|OPPO Enco Buds2": [
+  4,
+  "oneplus_enco_buds",
+  false,
+  true
+ ],
+ "OPPO|OPPO Enco Buds2 Pro": [
+  4,
+  "oneplus_enco_buds",
+  false,
+  true
+ ],
+ "OPPO|OPPO Enco Buds3": [
+  4,
+  "oneplus_enco_buds",
+  false,
+  true
+ ],
+ "OPPO|OPPO Enco Buds3 Pro": [
+  4,
+  "oneplus_enco_buds",
+  false,
+  true
+ ],
+ "OPPO|OPPO Enco Clip": [
+  14,
+  "oneplus_enco_clip",
+  true,
+  true
+ ],
+ "OPPO|OPPO Enco Clip2": [
+  14,
+  "oneplus_enco_clip",
+  true,
+  true
+ ],
+ "OPPO|OPPO Enco Free": [
+  4,
+  "oneplus_enco_stem",
+  false,
+  true
+ ],
+ "OPPO|OPPO Enco Free2": [
+  4,
+  "oneplus_enco_stem",
+  false,
+  true
+ ],
+ "OPPO|OPPO Enco Free2i": [
+  4,
+  "oneplus_enco_stem",
+  false,
+  true
+ ],
+ "OPPO|OPPO Enco M31": [
+  15,
+  "oneplus_enco_m",
+  false,
+  true
+ ],
+ "OPPO|OPPO Enco Play": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "OPPO|OPPO Enco R": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "OPPO|OPPO Enco R Pro": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "OPPO|OPPO Enco W31": [
+  4,
+  "oneplus_enco_stem",
+  false,
+  true
+ ],
+ "OPPO|OPPO Enco W51": [
+  4,
+  "oneplus_enco_stem",
+  false,
+  true
+ ],
+ "OPPO|OPPO Enco X": [
+  4,
+  "oneplus_enco_x",
+  true,
+  true
+ ],
+ "OPPO|OPPO Enco X2": [
+  4,
+  "oneplus_enco_x",
+  true,
+  true
+ ],
+ "OPPO|OPPO Enco X3": [
+  4,
+  "oneplus_enco_x3",
+  true,
+  true
+ ],
+ "OPPO|OPPO Enco X3i": [
+  4,
+  "oneplus_enco_x3",
+  true,
+  true
+ ],
+ "OPPO|OPPO Enco X3s": [
+  4,
+  "oneplus_enco_x3",
+  true,
+  true
+ ],
+ "QCY|QCY AilyBuds Clear": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY AilyBuds E10": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY AilyBuds E20": [
+  5,
+  "qcy_open_stem",
+  true,
+  true
+ ],
+ "QCY|QCY AilyBuds E50": [
+  5,
+  "qcy_open_stem",
+  true,
+  true
+ ],
+ "QCY|QCY AilyBuds Lite": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY AilyBuds Pro": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY AilyBuds Pro+": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY AilyPods": [
+  5,
+  "qcy_open_stem",
+  true,
+  true
+ ],
+ "QCY|QCY Ailypods Neo": [
+  5,
+  "qcy_open_stem",
+  true,
+  true
+ ],
+ "QCY|QCY AilyPodsBuds Lite": [
+  5,
+  "qcy_open_stem",
+  true,
+  true
+ ],
+ "QCY|QCY Air": [
+  1,
+  "qcy_arcbuds",
+  true,
+  true
+ ],
+ "QCY|QCY ArcBuds": [
+  1,
+  "qcy_arcbuds",
+  true,
+  true
+ ],
+ "QCY|QCY ArcBuds Lite": [
+  1,
+  "qcy_arcbuds",
+  true,
+  true
+ ],
+ "QCY|QCY AT02": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY BARAM": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "QCY|QCY Buds": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY Buds ANC": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY C1": [
+  15,
+  "qcy_neckband",
+  false,
+  true
+ ],
+ "QCY|QCY C1 CANAL": [
+  15,
+  "qcy_neckband",
+  false,
+  true
+ ],
+ "QCY|QCY C1 OPEN": [
+  15,
+  "qcy_neckband",
+  false,
+  true
+ ],
+ "QCY|QCY C2": [
+  15,
+  "qcy_neckband",
+  false,
+  true
+ ],
+ "QCY|QCY Crossky C10": [
+  14,
+  "qcy_clip",
+  true,
+  true
+ ],
+ "QCY|QCY Crossky C30": [
+  14,
+  "qcy_clip",
+  true,
+  true
+ ],
+ "QCY|QCY Crossky C30S": [
+  14,
+  "qcy_clip",
+  true,
+  true
+ ],
+ "QCY|QCY Crossky C50": [
+  14,
+  "qcy_clip",
+  true,
+  true
+ ],
+ "QCY|QCY Crossky C50i": [
+  14,
+  "sony_lbclip",
+  true,
+  false
+ ],
+ "QCY|QCY Crossky C50S": [
+  14,
+  "sony_lbclip",
+  true,
+  false
+ ],
+ "QCY|QCY Crossky GTR": [
+  13,
+  "qcy_hook",
+  true,
+  true
+ ],
+ "QCY|QCY Crossky GTR2": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY Crossky Link": [
+  12,
+  "qcy_link",
+  false,
+  true
+ ],
+ "QCY|QCY Crossky Link2": [
+  12,
+  "qcy_link",
+  false,
+  true
+ ],
+ "QCY|QCY Crossky R50": [
+  13,
+  "qcy_hook",
+  true,
+  true
+ ],
+ "QCY|QCY Crossky R70": [
+  13,
+  "qcy_hook",
+  true,
+  true
+ ],
+ "QCY|QCY CT01 APP": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY CT03": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY CT06 BlueTooth 6.0": [
+  14,
+  "qcy_clip",
+  true,
+  true
+ ],
+ "QCY|QCY DT06": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY DT08": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY DT10": [
+  5,
+  "qcy_open_stem",
+  true,
+  true
+ ],
+ "QCY|QCY Era 5": [
+  12,
+  "qcy_overear",
+  false,
+  true
+ ],
+ "QCY|QCY Era 7": [
+  12,
+  "qcy_overear",
+  false,
+  true
+ ],
+ "QCY|QCY FairyBuds": [
+  5,
+  "qcy_open_stem",
+  true,
+  true
+ ],
+ "QCY|QCY G1": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY H2": [
+  12,
+  "qcy_overear",
+  false,
+  true
+ ],
+ "QCY|QCY H2 Pro": [
+  12,
+  "qcy_overear",
+  false,
+  true
+ ],
+ "QCY|QCY H2APP PRO HEADSET": [
+  11,
+  "qcy_overear",
+  false,
+  true
+ ],
+ "QCY|QCY H2S Lite": [
+  12,
+  "jbl_overear",
+  false,
+  false
+ ],
+ "QCY|QCY H3": [
+  12,
+  "qcy_overear",
+  false,
+  true
+ ],
+ "QCY|QCY H3 ANC HEADSET": [
+  11,
+  "qcy_overear",
+  false,
+  true
+ ],
+ "QCY|QCY H3 Lite": [
+  12,
+  "qcy_overear",
+  false,
+  true
+ ],
+ "QCY|QCY H3 Lite ANC APP": [
+  12,
+  "qcy_overear",
+  false,
+  true
+ ],
+ "QCY|QCY H3 Pro": [
+  12,
+  "qcy_overear",
+  false,
+  true
+ ],
+ "QCY|QCY H3 PRO ANC": [
+  12,
+  "qcy_overear",
+  false,
+  true
+ ],
+ "QCY|QCY H3S": [
+  12,
+  "qcy_overear",
+  false,
+  true
+ ],
+ "QCY|QCY H3S EXTREME ANC": [
+  12,
+  "jbl_overear",
+  false,
+  false
+ ],
+ "QCY|QCY H4": [
+  12,
+  "qcy_overear",
+  false,
+  true
+ ],
+ "QCY|QCY H4 ANC HEADSET": [
+  11,
+  "qcy_overear",
+  false,
+  true
+ ],
+ "QCY|QCY HEROAD GT2": [
+  11,
+  "jbl_headset",
+  false,
+  false
+ ],
+ "QCY|QCY Heroad V200": [
+  11,
+  "qcy_gaming",
+  false,
+  true
+ ],
+ "QCY|QCY Heroad VT200": [
+  11,
+  "jbl_headset",
+  false,
+  false
+ ],
+ "QCY|QCY HT01": [
+  4,
+  "qcy_round",
+  true,
+  true
+ ],
+ "QCY|QCY HT01C": [
+  4,
+  "qcy_round",
+  true,
+  true
+ ],
+ "QCY|QCY HT02": [
+  4,
+  "qcy_melobuds",
+  true,
+  true
+ ],
+ "QCY|QCY HT03": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY HT03S": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY HT07 ANC APP": [
+  4,
+  "qcy_arcbuds",
+  true,
+  true
+ ],
+ "QCY|QCY HT08": [
+  4,
+  "qcy_melobuds",
+  true,
+  true
+ ],
+ "QCY|QCY HT08 MeloBuds Pro Plus": [
+  4,
+  "qcy_melobuds",
+  true,
+  true
+ ],
+ "QCY|QCY HT10 Hires ANC APP": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY HT10ANC APP": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY HT12 MeloBuds N50": [
+  4,
+  "qcy_melobuds",
+  true,
+  true
+ ],
+ "QCY|QCY HT16 MeloBuds": [
+  4,
+  "qcy_melobuds",
+  true,
+  true
+ ],
+ "QCY|QCY HT19 MeloBuds DUAL BT6": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "QCY|QCY HT20 MeloBuds NEO BT6": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "QCY|QCY HT27": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "QCY|QCY M10": [
+  1,
+  "qcy_round",
+  true,
+  true
+ ],
+ "QCY|QCY M18": [
+  5,
+  "qcy_open_stem",
+  true,
+  true
+ ],
+ "QCY|QCY MeloBuds A30": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "QCY|QCY Melobuds ANC": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY MeloBuds HT18 Lite": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "QCY|QCY MeloBuds N20": [
+  4,
+  "qcy_melobuds",
+  true,
+  true
+ ],
+ "QCY|QCY MeloBuds N20 Pro": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "QCY|QCY MeloBuds N30": [
+  4,
+  "qcy_melobuds",
+  true,
+  true
+ ],
+ "QCY|QCY MeloBuds N50": [
+  4,
+  "qcy_melobuds",
+  true,
+  true
+ ],
+ "QCY|QCY MeloBuds N60": [
+  4,
+  "qcy_melobuds",
+  true,
+  true
+ ],
+ "QCY|QCY MeloBuds N65": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "QCY|QCY MeloBuds N70": [
+  4,
+  "qcy_melobuds",
+  true,
+  true
+ ],
+ "QCY|QCY MeloBuds N70i": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "QCY|QCY MeloBuds Neo": [
+  4,
+  "qcy_melobuds",
+  true,
+  true
+ ],
+ "QCY|QCY MeloBuds Pro": [
+  4,
+  "qcy_melobuds",
+  true,
+  true
+ ],
+ "QCY|QCY QT10": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY QT10 Pro": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY QT10S": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY QT11": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY QT12": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY QT12S": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY QT16": [
+  1,
+  "qcy_round",
+  true,
+  true
+ ],
+ "QCY|QCY RACE": [
+  1,
+  "qcy_arcbuds",
+  true,
+  true
+ ],
+ "QCY|QCY T11S": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY T13": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY T13 ANC": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY T13 ANC2": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY T13 ANC2 APP": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY T13 Plus": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY T13 Pro": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY T13 PRO ANC BT6": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "QCY|QCY T13X": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY T13X APP": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY T17": [
+  1,
+  "qcy_round",
+  true,
+  true
+ ],
+ "QCY|QCY T17S": [
+  1,
+  "qcy_round",
+  true,
+  true
+ ],
+ "QCY|QCY T18": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY T19": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY T1C": [
+  1,
+  "qcy_round",
+  true,
+  true
+ ],
+ "QCY|QCY T1C Pro": [
+  1,
+  "qcy_round",
+  true,
+  true
+ ],
+ "QCY|QCY T1S": [
+  1,
+  "qcy_round",
+  true,
+  true
+ ],
+ "QCY|QCY T1X": [
+  1,
+  "qcy_round",
+  true,
+  true
+ ],
+ "QCY|QCY T29 APP": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY T2C": [
+  1,
+  "qcy_round",
+  true,
+  true
+ ],
+ "QCY|QCY T3": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY T30 AIR": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY T31 MeloBuds Neo": [
+  4,
+  "qcy_melobuds",
+  true,
+  true
+ ],
+ "QCY|QCY T33 APP": [
+  14,
+  "qcy_clip",
+  true,
+  true
+ ],
+ "QCY|QCY T4": [
+  1,
+  "qcy_round",
+  true,
+  true
+ ],
+ "QCY|QCY T41 Motif": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY T43 Buds": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY T4S": [
+  1,
+  "qcy_round",
+  true,
+  true
+ ],
+ "QCY|QCY T5": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY T5 Pro": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY T5S": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY T6": [
+  13,
+  "qcy_hook",
+  true,
+  true
+ ],
+ "QCY|QCY T7": [
+  5,
+  "qcy_open_stem",
+  true,
+  true
+ ],
+ "QCY|QCY T7S": [
+  5,
+  "qcy_open_stem",
+  true,
+  true
+ ],
+ "QCY|QCY T8": [
+  5,
+  "qcy_open_stem",
+  true,
+  true
+ ],
+ "QCY|QCY T8S": [
+  5,
+  "qcy_open_stem",
+  true,
+  true
+ ],
+ "QCY|QCY T9": [
+  1,
+  "qcy_round",
+  true,
+  true
+ ],
+ "QCY|QCY T9S": [
+  1,
+  "qcy_round",
+  true,
+  true
+ ],
+ "QCY|QCY TWS HT05": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY TWS HT07": [
+  4,
+  "qcy_arcbuds",
+  true,
+  true
+ ],
+ "QCY|QCY TWS QT26": [
+  1,
+  "qcy_round",
+  true,
+  true
+ ],
+ "QCY|QCY TWS QT27": [
+  14,
+  "qcy_clip",
+  true,
+  true
+ ],
+ "QCY|QCY TWS QT29": [
+  1,
+  "qcy_round",
+  true,
+  true
+ ],
+ "QCY|QCY-T22APP": [
+  12,
+  "qcy_link",
+  false,
+  true
+ ],
+ "QCY|QCY-T35 AilyBuds": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "QCY|QCY-T37 ANC AilyBuds": [
+  4,
+  "qcy_stem",
+  true,
+  true
+ ],
+ "Razer|Razer Barracuda X": [
+  11,
+  "jbl_headset",
+  false,
+  false
+ ],
+ "Razer|Razer BlackShark V2 Pro": [
+  11,
+  "jbl_headset",
+  false,
+  false
+ ],
+ "Razer|Razer Kraken V3 Pro": [
+  11,
+  "jbl_headset",
+  false,
+  false
+ ],
+ "realme|realme Buds Air": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds Air 2": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds Air 2 Neo": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds Air 3": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds Air 3 Lite": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds Air 3 Neo": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds Air 3S": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds Air 5": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds Air 5 Pro": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds Air Neo": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds Air Pro": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds Air6": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds Air6 Pro": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds Air7": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds Air7 Pro": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds Air8": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds Air8 Pro": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds Clip": [
+  14,
+  "sony_lbclip",
+  true,
+  false
+ ],
+ "realme|realme Buds N1": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds N1 Pro": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds Q": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds Q2": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds Q2 Neo": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds Q2 TWS": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds Q2s": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds Q3": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds Qs": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds T01": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds T02": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds T100": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds T110": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds T200": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds T200 Lite": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds T200x": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds T300": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds T300 Pro": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds T310": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds T500 Pro": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds T500 Pro HP Ed": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme Buds Wireless 2": [
+  15,
+  "sony_neckband",
+  false,
+  false
+ ],
+ "realme|realme Buds Wireless 2 Neo": [
+  15,
+  "sony_neckband",
+  false,
+  false
+ ],
+ "realme|realme Buds Wireless 2S": [
+  15,
+  "sony_neckband",
+  false,
+  false
+ ],
+ "realme|realme Buds Wireless 3": [
+  15,
+  "sony_neckband",
+  false,
+  false
+ ],
+ "realme|realme Buds Wireless 3 Neo": [
+  15,
+  "sony_neckband",
+  false,
+  false
+ ],
+ "realme|realme Buds Wireless 5 ANC": [
+  15,
+  "sony_neckband",
+  false,
+  false
+ ],
+ "realme|realme Buds Wireless 6 Neo": [
+  15,
+  "sony_neckband",
+  false,
+  false
+ ],
+ "realme|realme Buds Wireless Pro": [
+  15,
+  "sony_neckband",
+  false,
+  false
+ ],
+ "realme|realme TechLife Buds": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme TechLife Buds T100": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme TechLife Buds T200 Lite": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme TechLife Buds T500": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme TechLife Buds T500 Pro": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme TechLife Wireless Z3": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "realme|realme TechLife Wireless Z3ANC": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Samsung|Galaxy Buds": [
+  0,
+  "samsung_buds",
+  true,
+  true
+ ],
+ "Samsung|Galaxy Buds Core": [
+  0,
+  "samsung_core",
+  true,
+  true
+ ],
+ "Samsung|Galaxy Buds FE": [
+  0,
+  "samsung_fe",
+  true,
+  true
+ ],
+ "Samsung|Galaxy Buds Live": [
+  2,
+  "samsung_live",
+  true,
+  true
+ ],
+ "Samsung|Galaxy Buds On": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "Samsung|Galaxy Buds Pro": [
+  1,
+  "samsung_pro",
+  true,
+  true
+ ],
+ "Samsung|Galaxy Buds+": [
+  0,
+  "samsung_buds",
+  true,
+  true
+ ],
+ "Samsung|Galaxy Buds2": [
+  1,
+  "samsung_buds2",
+  true,
+  true
+ ],
+ "Samsung|Galaxy Buds2 Pro": [
+  1,
+  "samsung_buds2pro",
+  true,
+  true
+ ],
+ "Samsung|Galaxy Buds3": [
+  6,
+  "samsung_buds3",
+  true,
+  true
+ ],
+ "Samsung|Galaxy Buds3 FE": [
+  6,
+  "samsung_buds3fe",
+  true,
+  true
+ ],
+ "Samsung|Galaxy Buds3 Pro": [
+  6,
+  "samsung_buds3pro",
+  true,
+  true
+ ],
+ "Samsung|Galaxy Buds4": [
+  6,
+  "samsung_buds4",
+  true,
+  true
+ ],
+ "Samsung|Galaxy Buds4 Pro": [
+  6,
+  "samsung_buds4pro",
+  true,
+  true
+ ],
+ "Samsung|Samsung H1": [
+  12,
+  "jbl_overear",
+  false,
+  false
+ ],
+ "Samsung|Samsung T1": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "Sennheiser|Accentum": [
+  12,
+  "sennheiser_accentum",
+  false,
+  true
+ ],
+ "Sennheiser|Accentum Plus": [
+  12,
+  "sennheiser_accentum_plus",
+  false,
+  true
+ ],
+ "Sennheiser|Accentum True Wireless": [
+  1,
+  "sennheiser_accentum_tw",
+  true,
+  true
+ ],
+ "Sennheiser|CX 200 True Wireless": [
+  1,
+  "sennheiser_cx_200_tw",
+  true,
+  true
+ ],
+ "Sennheiser|CX 350BT": [
+  15,
+  "sennheiser_cx_350bt",
+  false,
+  true
+ ],
+ "Sennheiser|CX 400BT True Wireless": [
+  1,
+  "sennheiser_cx_400_tw",
+  true,
+  true
+ ],
+ "Sennheiser|CX 500BT True Wireless": [
+  1,
+  "sennheiser_cx_500_tw",
+  true,
+  true
+ ],
+ "Sennheiser|CX Plus True Wireless": [
+  1,
+  "sennheiser_cx_plus_tw",
+  true,
+  true
+ ],
+ "Sennheiser|CX Sport True Wireless": [
+  1,
+  "sennheiser_cx_sport_tw",
+  true,
+  true
+ ],
+ "Sennheiser|HD 250BT": [
+  12,
+  "sennheiser_hd_250",
+  false,
+  true
+ ],
+ "Sennheiser|HD 350BT": [
+  12,
+  "sennheiser_hd_350",
+  false,
+  true
+ ],
+ "Sennheiser|HD 450BT": [
+  12,
+  "sennheiser_hd_450",
+  false,
+  true
+ ],
+ "Sennheiser|HD 450SE": [
+  12,
+  "sennheiser_hd_450",
+  false,
+  true
+ ],
+ "Sennheiser|HD 458BT": [
+  12,
+  "sennheiser_hd_458",
+  false,
+  true
+ ],
+ "Sennheiser|HDB 630": [
+  12,
+  "sennheiser_hdb_630",
+  false,
+  true
+ ],
+ "Sennheiser|HDR 275 / 255": [
+  12,
+  "sennheiser_hdr_275",
+  false,
+  true
+ ],
+ "Sennheiser|IE 80S BT": [
+  15,
+  "sennheiser_ie_80s_bt",
+  false,
+  true
+ ],
+ "Sennheiser|IE PRO BT Module": [
+  15,
+  "sony_neckband",
+  false,
+  false
+ ],
+ "Sennheiser|Momentum 3 Wireless": [
+  12,
+  "sennheiser_momentum_3",
+  false,
+  true
+ ],
+ "Sennheiser|Momentum 4 Wireless": [
+  8,
+  "sennheiser_momentum_4",
+  false,
+  true
+ ],
+ "Sennheiser|Momentum 5 Wireless": [
+  8,
+  "sennheiser_momentum_5",
+  false,
+  true
+ ],
+ "Sennheiser|Momentum Sport": [
+  1,
+  "sennheiser_momentum_sport",
+  true,
+  true
+ ],
+ "Sennheiser|Momentum True Wireless": [
+  3,
+  "sennheiser_momentum_tw",
+  true,
+  true
+ ],
+ "Sennheiser|Momentum True Wireless 2": [
+  3,
+  "sennheiser_momentum_tw_2",
+  true,
+  true
+ ],
+ "Sennheiser|Momentum True Wireless 3": [
+  3,
+  "sennheiser_momentum_tw_3",
+  true,
+  true
+ ],
+ "Sennheiser|Momentum True Wireless 4": [
+  3,
+  "sennheiser_momentum_tw_4",
+  true,
+  true
+ ],
+ "Sennheiser|Momentum True Wireless 5": [
+  3,
+  "sennheiser_momentum_tw_4",
+  true,
+  true
+ ],
+ "Sennheiser|PXC 550": [
+  12,
+  "sennheiser_pxc_550",
+  false,
+  true
+ ],
+ "Sennheiser|PXC 550-II": [
+  12,
+  "sennheiser_pxc_550_ii",
+  false,
+  true
+ ],
+ "Shokz|Shokz OpenFit": [
+  13,
+  "apple_pbhook",
+  true,
+  false
+ ],
+ "Shokz|Shokz OpenFit 2": [
+  13,
+  "apple_pbhook",
+  true,
+  false
+ ],
+ "Shokz|Shokz OpenRun": [
+  15,
+  "sony_neckband",
+  false,
+  false
+ ],
+ "Shokz|Shokz OpenRun Pro": [
+  15,
+  "sony_neckband",
+  false,
+  false
+ ],
+ "Shokz|Shokz OpenRun Pro 2": [
+  15,
+  "sony_neckband",
+  false,
+  false
+ ],
+ "Shokz|Shokz OpenSwim Pro": [
+  15,
+  "sony_neckband",
+  false,
+  false
+ ],
+ "Skullcandy|AVIATOR 900 ANC": [
+  12,
+  "skullcandy_aviator_900",
+  false,
+  true
+ ],
+ "Skullcandy|Crusher 1080 ANC": [
+  12,
+  "skullcandy_crusher_1080",
+  false,
+  true
+ ],
+ "Skullcandy|Crusher 540 Active": [
+  12,
+  "skullcandy_crusher_540",
+  false,
+  true
+ ],
+ "Skullcandy|Crusher 720": [
+  12,
+  "skullcandy_crusher_720",
+  false,
+  true
+ ],
+ "Skullcandy|Crusher 900 ANC": [
+  12,
+  "skullcandy_crusher_720",
+  false,
+  true
+ ],
+ "Skullcandy|Crusher ANC": [
+  12,
+  "skullcandy_crusher_anc",
+  false,
+  true
+ ],
+ "Skullcandy|Crusher ANC 2": [
+  12,
+  "skullcandy_crusher_anc_2",
+  false,
+  true
+ ],
+ "Skullcandy|Crusher Evo": [
+  12,
+  "skullcandy_crusher_evo",
+  false,
+  true
+ ],
+ "Skullcandy|Crusher PLYR 720": [
+  11,
+  "skullcandy_crusher_plyr",
+  false,
+  true
+ ],
+ "Skullcandy|Crusher PLYR 720 XBOX": [
+  11,
+  "skullcandy_crusher_plyr",
+  false,
+  true
+ ],
+ "Skullcandy|Dime 2": [
+  4,
+  "skullcandy_dime",
+  true,
+  true
+ ],
+ "Skullcandy|Dime 360": [
+  4,
+  "skullcandy_dime_360",
+  true,
+  true
+ ],
+ "Skullcandy|DIME 540 ANC": [
+  4,
+  "skullcandy_dime_evo",
+  true,
+  true
+ ],
+ "Skullcandy|Dime Evo": [
+  4,
+  "skullcandy_dime_evo",
+  true,
+  true
+ ],
+ "Skullcandy|Dime XT2": [
+  4,
+  "skullcandy_dime",
+  true,
+  true
+ ],
+ "Skullcandy|Grind": [
+  1,
+  "skullcandy_grind",
+  true,
+  true
+ ],
+ "Skullcandy|Grind Fuel": [
+  1,
+  "skullcandy_grind",
+  true,
+  true
+ ],
+ "Skullcandy|Hesh 360": [
+  12,
+  "skullcandy_hesh_360",
+  false,
+  true
+ ],
+ "Skullcandy|Hesh 540 ANC": [
+  12,
+  "skullcandy_hesh_540",
+  false,
+  true
+ ],
+ "Skullcandy|Icon 180": [
+  10,
+  "skullcandy_icon_180",
+  false,
+  true
+ ],
+ "Skullcandy|Icon ANC": [
+  10,
+  "skullcandy_icon_anc",
+  false,
+  true
+ ],
+ "Skullcandy|Indy ANC": [
+  4,
+  "skullcandy_indy",
+  true,
+  true
+ ],
+ "Skullcandy|Indy Evo": [
+  4,
+  "skullcandy_indy",
+  true,
+  true
+ ],
+ "Skullcandy|Indy Fuel": [
+  4,
+  "skullcandy_indy",
+  true,
+  true
+ ],
+ "Skullcandy|Jib True XT2": [
+  1,
+  "skullcandy_jib",
+  true,
+  true
+ ],
+ "Skullcandy|Method 360 ANC": [
+  1,
+  "skullcandy_method",
+  true,
+  true
+ ],
+ "Skullcandy|Method 540 ANC": [
+  1,
+  "skullcandy_method",
+  true,
+  true
+ ],
+ "Skullcandy|Mod": [
+  1,
+  "skullcandy_mod",
+  true,
+  true
+ ],
+ "Skullcandy|PLYR": [
+  11,
+  "skullcandy_plyr",
+  false,
+  true
+ ],
+ "Skullcandy|Push 180 Open": [
+  13,
+  "skullcandy_push_720_open",
+  true,
+  true
+ ],
+ "Skullcandy|Push 540 Open": [
+  13,
+  "skullcandy_push_540_open",
+  false,
+  true
+ ],
+ "Skullcandy|Push 720 Open": [
+  13,
+  "skullcandy_push_720_open",
+  true,
+  true
+ ],
+ "Skullcandy|Push Active": [
+  13,
+  "skullcandy_push_active",
+  true,
+  true
+ ],
+ "Skullcandy|Push ANC Active": [
+  13,
+  "skullcandy_push_anc_active",
+  true,
+  true
+ ],
+ "Skullcandy|Push Ultra": [
+  13,
+  "skullcandy_push_ultra",
+  true,
+  true
+ ],
+ "Skullcandy|Rail": [
+  4,
+  "skullcandy_rail",
+  true,
+  true
+ ],
+ "Skullcandy|Rail ANC": [
+  4,
+  "skullcandy_rail_anc",
+  true,
+  true
+ ],
+ "Skullcandy|Riff Wireless 2": [
+  10,
+  "skullcandy_riff",
+  false,
+  true
+ ],
+ "Skullcandy|Sesh ANC": [
+  1,
+  "skullcandy_sesh",
+  true,
+  true
+ ],
+ "Skullcandy|Sesh ANC Active": [
+  1,
+  "skullcandy_sesh_active",
+  true,
+  true
+ ],
+ "Skullcandy|Session 360": [
+  -1,
+  "generic_speaker",
+  false,
+  false
+ ],
+ "Skullcandy|Session 540": [
+  -1,
+  "generic_speaker",
+  false,
+  false
+ ],
+ "Skullcandy|Session 720": [
+  -1,
+  "generic_speaker",
+  false,
+  false
+ ],
+ "Skullcandy|Session 900": [
+  -1,
+  "generic_speaker",
+  false,
+  false
+ ],
+ "Skullcandy|SLYR Pro Wireless": [
+  11,
+  "skullcandy_slyr_pro",
+  false,
+  true
+ ],
+ "Skullcandy|Smokin' Buds 360": [
+  4,
+  "skullcandy_smokin_buds",
+  true,
+  true
+ ],
+ "Skullcandy|Smokin' Buds 360H": [
+  4,
+  "skullcandy_smokin_buds",
+  true,
+  true
+ ],
+ "Skullcandy|Smokin' Buds 360S": [
+  4,
+  "skullcandy_smokin_buds",
+  true,
+  true
+ ],
+ "Skullcandy|Terrain": [
+  -1,
+  "generic_speaker",
+  false,
+  false
+ ],
+ "Skullcandy|Terrain Mini": [
+  -1,
+  "generic_speaker",
+  false,
+  false
+ ],
+ "Skullcandy|Terrain XL": [
+  -1,
+  "generic_speaker",
+  false,
+  false
+ ],
+ "Sony|LinkBuds": [
+  3,
+  "sony_lb",
+  true,
+  true
+ ],
+ "Sony|LinkBuds Clip": [
+  14,
+  "sony_lbclip",
+  true,
+  true
+ ],
+ "Sony|LinkBuds Fit": [
+  13,
+  "sony_lbfit",
+  true,
+  true
+ ],
+ "Sony|LinkBuds Open": [
+  3,
+  "sony_lb",
+  true,
+  true
+ ],
+ "Sony|LinkBuds S": [
+  3,
+  "sony_lbs",
+  true,
+  true
+ ],
+ "Sony|LinkBuds UC": [
+  3,
+  "sony_lbs",
+  true,
+  true
+ ],
+ "Sony|ULT WEAR": [
+  12,
+  "sony_ult",
+  false,
+  true
+ ],
+ "Sony|WF-1000XM3": [
+  3,
+  "sony_wfxm3",
+  true,
+  true
+ ],
+ "Sony|WF-1000XM4": [
+  3,
+  "sony_wfxm4",
+  true,
+  true
+ ],
+ "Sony|WF-1000XM5": [
+  3,
+  "sony_wfxm5",
+  true,
+  true
+ ],
+ "Sony|WF-1000XM6": [
+  3,
+  "sony_wfxm5",
+  true,
+  true
+ ],
+ "Sony|WF-C500": [
+  3,
+  "sony_c500",
+  true,
+  true
+ ],
+ "Sony|WF-C510": [
+  3,
+  "sony_c500",
+  true,
+  true
+ ],
+ "Sony|WF-C700N": [
+  3,
+  "sony_c700",
+  true,
+  true
+ ],
+ "Sony|WF-C710N": [
+  3,
+  "sony_c700",
+  true,
+  true
+ ],
+ "Sony|WF-SP800N": [
+  1,
+  "sony_sp800",
+  true,
+  true
+ ],
+ "Sony|WH-1000XM2": [
+  12,
+  "sony_xm4",
+  false,
+  true
+ ],
+ "Sony|WH-1000XM3": [
+  12,
+  "sony_xm4",
+  false,
+  true
+ ],
+ "Sony|WH-1000XM4": [
+  12,
+  "sony_xm4",
+  false,
+  true
+ ],
+ "Sony|WH-1000XM5": [
+  8,
+  "sony_xm5",
+  false,
+  true
+ ],
+ "Sony|WH-1000XM6": [
+  8,
+  "sony_xm5",
+  false,
+  true
+ ],
+ "Sony|WH-CH720N": [
+  8,
+  "sony_ch720",
+  false,
+  true
+ ],
+ "Sony|WI-C100": [
+  15,
+  "sony_neckband",
+  false,
+  true
+ ],
+ "Sony|WI-SP600N": [
+  15,
+  "sony_neckband",
+  false,
+  true
+ ],
+ "Soundcore|Anker AeroClip 2": [
+  14,
+  "sony_lbclip",
+  true,
+  false
+ ],
+ "Soundcore|Anker Sleep Earbuds 4": [
+  3,
+  "sony_wfxm5",
+  true,
+  false
+ ],
+ "Soundcore|Anker Sleep Earbuds 4 Pro": [
+  3,
+  "sony_wfxm5",
+  true,
+  false
+ ],
+ "Soundcore|Anker soundcore Q31i": [
+  8,
+  "sony_xm5",
+  false,
+  false
+ ],
+ "Soundcore|Anker Space 2 Pro": [
+  8,
+  "sony_xm5",
+  false,
+  false
+ ],
+ "Soundcore|Anker Space 2 Pro Max": [
+  8,
+  "sony_xm5",
+  false,
+  false
+ ],
+ "Soundcore|Liberty Buds": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Soundcore|Liberty Buds 2": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Soundcore|Soundcore A20i": [
+  1,
+  "soundcore_a20i",
+  true,
+  true
+ ],
+ "Soundcore|soundcore A30i": [
+  1,
+  "soundcore_a30i",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore AeroClip": [
+  14,
+  "soundcore_clip",
+  true,
+  true
+ ],
+ "Soundcore|soundcore AeroClip 2 Pro": [
+  14,
+  "sony_lbclip",
+  true,
+  false
+ ],
+ "Soundcore|soundcore AeroFit": [
+  13,
+  "soundcore_aerofit",
+  true,
+  true
+ ],
+ "Soundcore|soundcore AeroFit 2": [
+  13,
+  "soundcore_aerofit",
+  true,
+  true
+ ],
+ "Soundcore|soundcore AeroFit 2 Pro": [
+  13,
+  "apple_pbhook",
+  true,
+  false
+ ],
+ "Soundcore|soundcore AeroFit Pro": [
+  13,
+  "soundcore_aerofit",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore C30i": [
+  14,
+  "soundcore_clip",
+  true,
+  true
+ ],
+ "Soundcore|soundcore C40i": [
+  14,
+  "soundcore_clip",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore C50i": [
+  14,
+  "soundcore_c50i",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore Frames": [
+  -1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "Soundcore|soundcore H30i": [
+  10,
+  "soundcore_h30i",
+  false,
+  true
+ ],
+ "Soundcore|soundcore K20i": [
+  4,
+  "soundcore_stem",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore Liberty 2": [
+  3,
+  "soundcore_lib3pro",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore Liberty 2 Pro": [
+  3,
+  "soundcore_lib3pro",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore Liberty 2 Pro+": [
+  3,
+  "soundcore_lib3pro",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore Liberty 3 Pro": [
+  3,
+  "soundcore_lib3pro",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore Liberty 4": [
+  4,
+  "soundcore_liberty",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore Liberty 4 NC": [
+  4,
+  "soundcore_liberty",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore Liberty 4 Pro": [
+  4,
+  "soundcore_liberty",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore Liberty 5": [
+  4,
+  "soundcore_liberty",
+  true,
+  true
+ ],
+ "Soundcore|soundcore Liberty 5 Pro": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "Soundcore|soundcore Liberty 5 Pro Max": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "Soundcore|Soundcore Liberty Air 2 Pro": [
+  4,
+  "soundcore_liberty",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore Liberty Air2": [
+  4,
+  "soundcore_liberty",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore Life 2 Neo": [
+  12,
+  "soundcore_q20",
+  false,
+  true
+ ],
+ "Soundcore|Soundcore Life A1": [
+  1,
+  "soundcore_a3i",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore Life A2 NC": [
+  1,
+  "soundcore_a40",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore Life A3i": [
+  1,
+  "soundcore_a3i",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore Life Dot 2 NC": [
+  1,
+  "soundcore_dot",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore Life Dot 2S": [
+  1,
+  "soundcore_dot",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore Life Dot 3i": [
+  1,
+  "soundcore_dot",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore Life NC": [
+  12,
+  "soundcore_q30",
+  false,
+  true
+ ],
+ "Soundcore|Soundcore Life Note 3": [
+  1,
+  "soundcore_note",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore Life Note 3i": [
+  1,
+  "soundcore_note",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore Life Note 3S": [
+  1,
+  "soundcore_note",
+  true,
+  true
+ ],
+ "Soundcore|soundcore Life Note C": [
+  1,
+  "soundcore_note",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore Life P2 Mini": [
+  1,
+  "soundcore_note",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore Life P3": [
+  1,
+  "soundcore_note",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore Life P3i": [
+  4,
+  "soundcore_stem",
+  true,
+  true
+ ],
+ "Soundcore|soundcore Life Q20": [
+  12,
+  "soundcore_q20",
+  false,
+  true
+ ],
+ "Soundcore|Soundcore Life Q20+": [
+  12,
+  "soundcore_q20",
+  false,
+  true
+ ],
+ "Soundcore|Soundcore Life Q35": [
+  12,
+  "soundcore_q30",
+  false,
+  true
+ ],
+ "Soundcore|Soundcore Life Tune": [
+  12,
+  "soundcore_q30",
+  false,
+  true
+ ],
+ "Soundcore|Soundcore Life Tune Pro": [
+  12,
+  "soundcore_q30",
+  false,
+  true
+ ],
+ "Soundcore|Soundcore Motion+": [
+  -1,
+  "soundcore_motion",
+  false,
+  true
+ ],
+ "Soundcore|Soundcore P20i": [
+  4,
+  "soundcore_pseries",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore P30i": [
+  4,
+  "soundcore_pseries",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore P31i": [
+  4,
+  "soundcore_pseries",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore P40i": [
+  4,
+  "soundcore_pseries",
+  true,
+  true
+ ],
+ "Soundcore|soundcore P41i": [
+  4,
+  "soundcore_stem",
+  true,
+  true
+ ],
+ "Soundcore|soundcore P42i": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "Soundcore|Soundcore Q11i": [
+  12,
+  "soundcore_q20",
+  false,
+  true
+ ],
+ "Soundcore|Soundcore Q20I": [
+  12,
+  "soundcore_q20",
+  false,
+  true
+ ],
+ "Soundcore|soundcore Q20i Plus": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "Soundcore|soundcore Q21i NC": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "Soundcore|Soundcore Q30": [
+  12,
+  "soundcore_q30",
+  false,
+  true
+ ],
+ "Soundcore|soundcore R50i VI": [
+  4,
+  "soundcore_pseries",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore R60i NC": [
+  4,
+  "soundcore_pseries",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore Sleep A10": [
+  3,
+  "soundcore_sleep",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore Sleep A20": [
+  3,
+  "soundcore_sleep",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore Sleep A30": [
+  3,
+  "soundcore_dot",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore Space A40": [
+  1,
+  "soundcore_a40",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore Space One": [
+  12,
+  "soundcore_q45",
+  false,
+  true
+ ],
+ "Soundcore|Soundcore Space One Pro": [
+  12,
+  "soundcore_q45",
+  false,
+  true
+ ],
+ "Soundcore|Soundcore Space Q45": [
+  12,
+  "soundcore_q45",
+  false,
+  true
+ ],
+ "Soundcore|Soundcore Sport X10": [
+  13,
+  "soundcore_x20",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore Sport X20": [
+  13,
+  "soundcore_x20",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore V20i": [
+  13,
+  "soundcore_v20i",
+  true,
+  true
+ ],
+ "Soundcore|soundcore V30i": [
+  13,
+  "soundcore_v30i",
+  true,
+  true
+ ],
+ "Soundcore|soundcore V40i": [
+  13,
+  "soundcore_v40i",
+  true,
+  true
+ ],
+ "Soundcore|Soundcore Vortex": [
+  12,
+  "soundcore_q20",
+  false,
+  true
+ ],
+ "Soundcore|Soundcore VR P10": [
+  4,
+  "soundcore_stem",
+  true,
+  true
+ ],
+ "Soundcore|Space 2": [
+  8,
+  "sony_xm5",
+  false,
+  false
+ ],
+ "SOUNDPEATS|Air3 Deluxe HS": [
+  1,
+  "air3_deluxe",
+  true,
+  true
+ ],
+ "SOUNDPEATS|Hi Listening": [
+  4,
+  "stem",
+  true,
+  true
+ ],
+ "SOUNDPEATS|LE-SOUNDPEATS Mini HS": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "SOUNDPEATS|LE-SOUNDPEATS Mini Pro": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "SOUNDPEATS|SOUNDOEATS Q35 HD+": [
+  15,
+  "neckband",
+  false,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEAT GoFree 2s": [
+  13,
+  "hook",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS A8": [
+  4,
+  "stem",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS Air3": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "SOUNDPEATS|SOUNDPEATS Air3 Deluxe HS": [
+  1,
+  "air3_deluxe",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS Air3 Pro": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "SOUNDPEATS|SOUNDPEATS Air4": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "SOUNDPEATS|SOUNDPEATS Air4 Lite": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "SOUNDPEATS|SOUNDPEATS Air4 Pro": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "SOUNDPEATS|SOUNDPEATS Air5": [
+  1,
+  "air5",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS Air5 Lite": [
+  1,
+  "air5_lite",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS Air5 Pro": [
+  4,
+  "stem",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS Air5 Pro+": [
+  1,
+  "air5_pro_plus",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS Air6 HS": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "SOUNDPEATS|SOUNDPEATS Air6 Lite": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "SOUNDPEATS|SOUNDPEATS Air6 Pro": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "SOUNDPEATS|SOUNDPEATS AirClip": [
+  4,
+  "stem",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS Arc": [
+  1,
+  "arc",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS Aura Nebula": [
+  1,
+  "pod",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS Breezy": [
+  13,
+  "breezy",
+  false,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS C30": [
+  4,
+  "stem",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS Capsule3 Pro": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "SOUNDPEATS|SOUNDPEATS Capsule3 Pro+": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "SOUNDPEATS|SOUNDPEATS CC3 Pro": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "SOUNDPEATS|SOUNDPEATS Chasers": [
+  15,
+  "chasers",
+  false,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS ChatFree": [
+  4,
+  "stem",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS Clear": [
+  4,
+  "stem",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS Clear Dot": [
+  4,
+  "stem",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS Clear-Pods": [
+  4,
+  "stem",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS Clip1": [
+  14,
+  "clip1",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS Cove Pro": [
+  12,
+  "cove_pro",
+  false,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS CyberGear": [
+  4,
+  "stem",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS Engine 4": [
+  1,
+  "pod",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS Force Pro": [
+  4,
+  "stem",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS GoFree": [
+  13,
+  "gofree2",
+  false,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS GoFree 2": [
+  13,
+  "gofree2",
+  false,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS GoFree 2+": [
+  13,
+  "gofree2",
+  false,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS H1": [
+  1,
+  "h1",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS H3": [
+  1,
+  "h3",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS HearFit": [
+  4,
+  "stem",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS Life": [
+  1,
+  "life",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS Life3": [
+  1,
+  "life",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS LinkFree": [
+  1,
+  "pod",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS Mini Pro HS": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "SOUNDPEATS|SOUNDPEATS Opera03": [
+  1,
+  "opera",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS Opera05": [
+  1,
+  "opera05",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS PearlClip": [
+  14,
+  "pearlclip_pro",
+  false,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS PearlClip Pro": [
+  14,
+  "pearlclip_pro",
+  false,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS POP Clip": [
+  14,
+  "popclip",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS POP Clip2": [
+  14,
+  "popclip",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS Q3 Pro": [
+  4,
+  "stem_flat",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS Q30 HD+": [
+  15,
+  "neckband",
+  false,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS Q35 HD+": [
+  15,
+  "neckband",
+  false,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS Q40 HD": [
+  15,
+  "neckband",
+  false,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS RunFree": [
+  15,
+  "sony_neckband",
+  false,
+  false
+ ],
+ "SOUNDPEATS|SOUNDPEATS RunFree HS": [
+  15,
+  "sony_neckband",
+  false,
+  false
+ ],
+ "SOUNDPEATS|SOUNDPEATS RunFree Lite": [
+  15,
+  "sony_neckband",
+  false,
+  false
+ ],
+ "SOUNDPEATS|SOUNDPEATS RunFree Lite2": [
+  15,
+  "sony_neckband",
+  false,
+  false
+ ],
+ "SOUNDPEATS|SOUNDPEATS Sonic": [
+  1,
+  "sonic",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS Sonic Pro": [
+  1,
+  "sonic",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS Space": [
+  12,
+  "space",
+  false,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS Space Lite": [
+  12,
+  "space",
+  false,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS Space Pro": [
+  12,
+  "space_pro",
+  false,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS T3 Pro": [
+  4,
+  "stem",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS TrueAir2": [
+  1,
+  "samsung_buds2",
+  true,
+  false
+ ],
+ "SOUNDPEATS|SOUNDPEATS Truengine 3 SE": [
+  1,
+  "truengine3se",
+  true,
+  true
+ ],
+ "SOUNDPEATS|SOUNDPEATS Wings2": [
+  13,
+  "wings2",
+  false,
+  true
+ ],
+ "SOUNDPEATS|TRUEFREE C1": [
+  13,
+  "hook",
+  true,
+  true
+ ],
+ "SOUNDPEATS|TRUEFREE Clip C10": [
+  14,
+  "popclip",
+  true,
+  true
+ ],
+ "SOUNDPEATS|TRUEFREE F2": [
+  13,
+  "hook",
+  true,
+  true
+ ],
+ "SteelSeries|SteelSeries Arctis 7": [
+  11,
+  "jbl_headset",
+  false,
+  false
+ ],
+ "SteelSeries|SteelSeries Arctis Nova 5": [
+  11,
+  "jbl_headset",
+  false,
+  false
+ ],
+ "SteelSeries|SteelSeries Arctis Nova 7": [
+  11,
+  "jbl_headset",
+  false,
+  false
+ ],
+ "SteelSeries|SteelSeries Arctis Nova Pro Wireless": [
+  11,
+  "jbl_headset",
+  false,
+  false
+ ],
+ "Technics|Technics EAH-AZ100": [
+  3,
+  "sony_wfxm5",
+  true,
+  false
+ ],
+ "Technics|Technics EAH-AZ40": [
+  3,
+  "sony_wfxm5",
+  true,
+  false
+ ],
+ "Technics|Technics EAH-AZ40M2": [
+  3,
+  "sony_wfxm5",
+  true,
+  false
+ ],
+ "Technics|Technics EAH-AZ60": [
+  3,
+  "sony_wfxm5",
+  true,
+  false
+ ],
+ "Technics|Technics EAH-AZ60M2": [
+  3,
+  "sony_wfxm5",
+  true,
+  false
+ ],
+ "Technics|Technics EAH-AZ80": [
+  3,
+  "sony_wfxm5",
+  true,
+  false
+ ],
+ "Xiaomi|Mi True Wireless Earphones 2 Basic": [
+  5,
+  "apple_open",
+  true,
+  false
+ ],
+ "Xiaomi|Redmi Buds 3": [
+  5,
+  "apple_open",
+  true,
+  false
+ ],
+ "Xiaomi|Redmi Buds 3 Pro": [
+  3,
+  "sony_wfxm5",
+  true,
+  false
+ ],
+ "Xiaomi|Redmi Buds 4": [
+  3,
+  "sony_wfxm5",
+  true,
+  false
+ ],
+ "Xiaomi|Redmi Buds 4 Active": [
+  3,
+  "sony_wfxm5",
+  true,
+  false
+ ],
+ "Xiaomi|Redmi Buds 4 Lite": [
+  5,
+  "apple_open",
+  true,
+  false
+ ],
+ "Xiaomi|Redmi Buds 4 Pro": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Xiaomi|Redmi Buds 5": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Xiaomi|Redmi Buds 5 Pro": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Xiaomi|Redmi Buds 6": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Xiaomi|Redmi Buds 6 Active": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Xiaomi|Redmi Buds 6 Lite": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Xiaomi|Redmi Buds 6 Play": [
+  3,
+  "sony_wfxm5",
+  true,
+  false
+ ],
+ "Xiaomi|Redmi Buds 6 Pro": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Xiaomi|Redmi Buds Essential": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Xiaomi|Xiaomi Buds 3": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Xiaomi|Xiaomi Buds 3T Pro": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Xiaomi|Xiaomi Buds 4": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Xiaomi|Xiaomi Buds 4 Pro": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Xiaomi|Xiaomi Buds 5": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Xiaomi|Xiaomi Buds 5 Pro": [
+  4,
+  "apple_pro",
+  true,
+  false
+ ],
+ "Яндекс|blueberry": [
+  4,
+  "yandex_yandex_drops",
+  true,
+  false
+ ],
+ "Яндекс|cherry": [
+  4,
+  "yandex_yandex_drops",
+  true,
+  false
+ ],
+ "Яндекс|Yandex Drops": [
+  4,
+  "yandex_yandex_drops",
+  true,
+  true
+ ]
+}

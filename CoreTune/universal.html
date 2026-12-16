@@ -1,0 +1,284 @@
+<style>
+#switchOutput{margin-top:14px;background:#1f272f;border:1px solid #35404b;border-radius:12px;padding:8px 11px;font-size:13px;font-weight:550;display:flex;gap:8px;align-items:center;color:#e3eaf0}
+#switchOutput svg:last-child{margin-left:auto;width:15px;color:var(--a)}
+#switchOutput:hover,#ucTabs button.active,.uTag.on,.uFav.on{color:var(--a);background:color-mix(in srgb,var(--a) 10%,#161d23)}
+.uniphones{display:none;width:95%;max-height:23vh;margin:16px auto}body.generic .uniphones{display:block}
+.generic:not(.remoteOn) :is(#bats,#caseTip),.generic:not(.airOn) :is(.where,#pauseAir),.generic .card:has(#openSamsung),.generic .card:has(#talk){display:none!important}
+.generic.airOn .card.coreonly:has(#pauseMode){display:block!important}
+.generic.remoteOn .row.coreonly:has(#low){display:flex!important}
+body.oneCell .battery:not(:first-child){display:none}
+#correctPlace:empty{display:none}
+#correction{padding:14px 18px;background:linear-gradient(115deg,#20353190,#1b212a 63%);border:1px solid #304743;border-radius:16px}
+#correction .uTitle{display:flex;align-items:center;gap:9px;font-size:16px;font-weight:620}
+#correction .sub{margin-top:4px;line-height:1.45;font-size:12px;overflow-wrap:anywhere}
+.uTitle svg{width:24px;color:var(--a)}
+#uSettings{border-top:1px solid #ffffff15;margin-top:13px;padding-top:13px}
+.uHead{flex:1;min-width:0}.uLight{color:var(--a);font-size:12px}
+#uBlend,#uPan{flex:1;min-width:50px;accent-color:var(--a);padding:0}
+#uSettings output{color:var(--a);font-size:13px;min-width:55px;text-align:right}
+.uTag{color:#bac5d0;background:#252e38;font-size:12px;border-radius:9px;padding:7px 10px}
+.uGroup{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+#catalogBox{width:min(740px,94vw);max-width:94vw;background:#161c23;overflow:hidden;padding:0;box-shadow:0 20px 70px #0009;max-height:94vh}
+#catalogBox[open]{display:flex;flex-direction:column}
+#ucTop{background:linear-gradient(125deg,#20383366,transparent);padding:19px 22px 0}
+#ucTop h2{letter-spacing:-.4px;font-size:21px}
+#ucTop small{font-size:11px;letter-spacing:1.3px;font-weight:600;color:var(--a)}
+#ucTabs{border-bottom:1px solid #ffffff14;margin-top:15px}
+#ucTabs button{background:transparent;color:#a6b0bd;padding:11px 15px;border-radius:10px 10px 0 0;border-bottom:2px solid transparent}
+#ucTabs button.active{border-color:var(--a);color:var(--a);background:#ffffff06}
+#ucDevice{overflow:auto;padding:17px 22px 21px}
+#ucDevice .card{padding:15px 17px;border-radius:14px}
+#ucDevice .card+.card{margin-top:12px}
+#ucDevice h3{margin:0 0 6px}
+#ucDevice .sub{font-size:12px;line-height:1.55;overflow-wrap:anywhere}
+#ucDevice .uGroup{margin-top:13px}
+#routeOptions{width:100%;margin-top:12px}
+#ucList{display:flex;flex-direction:column;min-height:0;height:min(60vh,493px)}
+#ucList[hidden],#ucDevice[hidden]{display:none}
+#ucTools{flex-wrap:nowrap;padding:14px 22px;gap:9px}
+#ucQuery{flex:1;min-width:60px;margin:0;padding:10px 12px}
+#ucBrand{max-width:175px}
+#ucRows{overflow:auto;flex:1;padding:0 18px 8px;scrollbar-gutter:stable}
+.uResult{display:flex;gap:15px;align-items:center;padding:11px 8px;border-top:1px solid #ffffff0f}
+.uResult:hover{background:#ffffff04}
+.uResult b{font-size:14px;display:block;font-weight:570;overflow-wrap:anywhere}
+.uResult small{display:block;color:#9daab9;font-size:12px;margin-top:4px;line-height:1.3}
+.uGraph{width:106px;height:34px;flex-shrink:0}
+.uFav{width:34px;height:34px;font-size:19px;border-radius:50%;padding:0;background:#232c35}
+#ucFoot{padding:12px 22px;background:#1d242d;border-top:1px solid #303741;font-size:12px;color:#b0bdc9}
+#ucFoot button{font-size:13px;padding:7px 11px}
+#ucEmpty{padding:34px 16px;text-align:center;line-height:1.6;color:#aeb9c4}
+#ucData{margin-top:13px}
+#uStatus{font-size:11px;letter-spacing:.3px}
+#uHelp{overflow-wrap:anywhere}
+@media(max-height:680px){aside{padding-top:15px;padding-bottom:12px}.device{padding:8px 0}.batteries{margin-top:13px;gap:9px}.art,#photo{max-height:22vh}#switchOutput{margin-top:9px}#ucTop{padding-top:12px}#ucTabs{margin-top:8px}}
+#modelView{width:min(500px,90vw);border:1px solid #3b4e56;background:#171e26;color:#f5f8fa;border-radius:20px;padding:20px 22px;max-height:94vh;overflow:auto;box-shadow:0 20px 80px #000b}
+#modelView::backdrop{background:#050a1094;backdrop-filter:blur(6px)}
+#modelView small{color:var(--a);font-size:11px;letter-spacing:1.2px;font-weight:600}
+#modelHeading{font-size:20px;margin-top:3px;letter-spacing:-.4px;overflow-wrap:anywhere}
+#modelStage{margin:14px 0 11px;background:radial-gradient(ellipse at 50% 46%,#394f56,#22303b 60%,#1d2731);border:1px solid #344550;border-radius:15px;display:grid;place-items:center;height:clamp(140px,34vh,262px);overflow:hidden}
+#modelPreviewImg{grid-area:1/1;display:block;width:100%;height:100%;min-height:0;object-fit:contain;filter:drop-shadow(0 10px 8px #0005)}
+#modelPreviewImg[hidden]{display:none}
+#modelView .sub{font-size:12px;line-height:1.4;margin:8px 0 0}
+#modelTones{display:flex;flex-wrap:wrap;gap:8px;padding:8px 0 4px;align-items:center}
+#modelTones .tone{border-radius:50%;border:1px solid #ffffff44;width:21px;height:21px;padding:0;outline-offset:2px}
+#modelTones .on,#modelTones .tone:hover{outline:2px solid var(--a);color:var(--a)}
+#modelWeb{font-size:13px;font-weight:550;overflow-wrap:anywhere}
+#modelTry{font-size:12px;padding:5px 9px}
+.browseModel{width:63px;flex-shrink:0;display:grid;justify-items:center;gap:1px;padding:2px 3px;font-size:11px;background:#1f2933;color:var(--a);border:1px solid #34414d;border-radius:10px}
+.browseModel:hover{background:#253e3b;border-color:#64d5c1}
+.browseModel .artThumb{height:34px!important}
+</style>
+<div id="correction">
+ <div class="split wrap">
+  <div class="uHead"><div class="uTitle"><svg viewBox="0 0 26 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M2 10h3l3-7 5 14 4-11 3 4h4"/></svg>AutoEq <span class="uLight" id="uStatus"></span></div><p class="sub" id="uHelp"></p></div>
+  <div class="uGroup"><button id="uMore" class="ghost" onclick="toggleDetails()">Каналы и EQ</button><button class="pale" onclick="openDevices(2)" id="findEq">Найти профиль</button></div>
+ </div>
+ <div id="uSettings" hidden>
+  <div class="stack">
+   <div class="split wrap"><div class="uHead"><h3>Коррекция для этой пары</h3><p class="sub" id="uDetail"></p></div><button id="uRecommend" class="uTag" onclick="send('autoEq',!model.lab.universal.audio.autoEq)">Автоподбор</button><button class="toggle" role="switch" aria-label="Применять коррекцию" id="eqToggle" onclick="option(this)"></button></div>
+   <div class="line" id="uDepth"><small>Сила</small><input type="range" id="uBlend" min="0" max="100" aria-label="Доля AutoEq" oninput="$('uAmount').textContent=this.value+' %'" onchange="send('blend',+this.value)"><output id="uAmount"></output><button class="ghost" onclick="send('clearCorrection')">Убрать</button></div>
+   <div class="line"><small>Баланс</small><input type="range" id="uPan" min="-100" max="100" aria-label="Баланс Windows" oninput="$('uSide').textContent=sideText(+this.value)" onchange="send('pan',100+(+this.value))"><output id="uSide"></output><button class="ghost" onclick="send('pan',100)">Центр</button></div>
+   <div class="uGroup"><button id="mirror" class="uTag" onclick="option(this)">Поменять Л / П</button><button id="fold" class="uTag" onclick="option(this)">Моно</button><small>Через Equalizer APO · отдельно от ручного EQ</small></div>
+  </div>
+ </div>
+</div>
+<dialog id="modelView" aria-labelledby="modelHeading" onclose="if(viewModel){viewModel=null;browseTicket++;post({cmd:'cancelCatalog'});$('modelPreviewImg').removeAttribute('src')}">
+ <div class="split"><div><small>ПРЕДПРОСМОТР МОДЕЛИ</small><h2 id="modelHeading"></h2></div><button class="ghost" onclick="$('modelView').close()">Закрыть</button></div>
+ <div id="modelStage"><img id="modelPreviewImg" hidden alt=""></div>
+ <div class="split"><div id="modelWeb" role="status"></div><button class="ghost" id="modelTry" onclick="loadModelPhoto()">Повторить</button></div>
+ <div id="modelTones"></div>
+ <p class="sub">Просмотр фото из интернета. Подключение и настройки наушников сохраняются.</p>
+</dialog>
+<dialog id="catalogBox" aria-label="Мои устройства и каталог">
+ <div id="ucTop">
+  <div class="split"><div><small>CORETUNE  /  UNIVERSAL</small><h2 id="ucHeading">Мои устройства</h2></div><button class="ghost" onclick="$('catalogBox').close()">Закрыть</button></div>
+  <div class="uGroup" id="ucTabs"><button onclick="ucTab(0)">Подключение</button><button onclick="ucTab(1)">Модели</button><button onclick="ucTab(2)">AutoEq</button><button onclick="ucTab(3)">Внешний вид</button></div>
+ </div>
+ <div id="ucDevice">
+  <div class="card">
+   <div class="split"><div class="uHead"><h3>Стереовыход</h3><p class="sub">Автовыбор распознаёт наушники на основном стереовыходе Windows. Ручной выбор действует до отключения или выхода из CoreTune. Звук в Windows переключается отдельно.</p></div><button class="ghost" onclick="send('routes')">Обновить</button></div>
+   <select id="routeOptions" aria-label="Устройство вывода" onchange="send('route',this.value)"></select>
+  </div>
+  <div class="card">
+   <div class="split"><div class="uHead"><h3 id="ucModel"></h3><p id="ucMatch" class="sub"></p></div><button id="ucChoose" onclick="ucTab(1)">Уточнить модель</button></div>
+   <p class="sub" id="ucCapabilities"></p>
+   <div class="uGroup"><button class="pale" onclick="ucTab(2,true)">Подобрать AutoEq</button><button class="ghost" id="ucReset" onclick="send('pickModel','')">Сбросить модель</button><button class="ghost" onclick="send('bluetooth')">Bluetooth ↗</button></div>
+  </div>
+  <div class="card" id="ucMonitor">
+    <h3>Данные наушников <span class="miniBadge">Бета</span></h3>
+    <p class="sub" id="ucRemoteHelp"></p>
+    <div class="uGroup"><button id="ucAir" onclick="send('remote','air')">Слушать Bluetooth LE</button><button id="ucNative" onclick="send('remote','native')"></button><button id="ucBattery" onclick="send('remote','bas')">Заряд по BLE</button><button id="ucRefresh" onclick="send('remote','refresh')">Обновить</button><button id="ucStop" onclick="send('remote','stop')">Отключить</button></div>
+    <p class="sub uLight" id="ucReadout" role="status"></p>
+  </div>
+  <div class="split" id="ucData"><div><small id="ucMeta"></small><p class="sub" id="ucUpdateNote">По кнопке загружаются названия из PairFree на GitHub. База AutoEq встроена.</p></div><button class="ghost" id="ucUpdate" onclick="send('updateModels')">Обновить модели</button></div>
+ </div>
+ <div id="ucList" hidden>
+  <div id="ucTools" class="uGroup"><input type="search" aria-label="Поиск по каталогу" id="ucQuery" maxlength="145" autocomplete="off" placeholder="Марка, название или код модели" oninput="scheduleLookup()"><select aria-label="Бренд" id="ucBrand" onchange="findRows()"></select><button id="ucFav" class="uTag" onclick="onlyStars=!onlyStars;findRows()">☆ Избранное</button></div>
+  <div id="ucRows"></div>
+  <div class="split" id="ucFoot"><span id="ucTotal" role="status"></span><div class="line"><button id="ucPrev" onclick="findRows(ucPage-1)">← Назад</button><button id="ucNext" onclick="findRows(ucPage+1)">Дальше →</button></div></div>
+ </div>
+</dialog>
+<script>
+document.getElementById('correctPlace').append(document.getElementById('correction'))
+let ucPage=0,ucSection=0,onlyStars=false,lookupTimer,ucBrandKey='',recentRoutes=[]
+function sideText(v){return v?(v<0?'Л ':'П ')+Math.abs(v):'Центр'}
+function toggleDetails(){let open=$('uSettings').hidden;$('uSettings').hidden=!open;$('uMore').textContent=open?'Свернуть':'Каналы и EQ'}
+function openDevices(page=0){
+ if(!model?.lab.universal)return
+ $('catalogBox').showModal();send('routes');ucTab(page)
+}
+function ucTab(i,prefill=false){
+ ucSection=i;let u=model.lab.universal
+ $('ucHeading').textContent=['Мои устройства','Каталог моделей','Профили AutoEq','Внешний вид'][i]
+ all('#ucTabs button').forEach((b,j)=>b.classList.toggle('active',i===j))
+ clearTimeout(lookupTimer)
+ $('ucDevice').hidden=!!i;$('ucList').hidden=!i||i===3;$('ucArt').hidden=i!==3
+ if(i===3){initializeLook();return}
+ if(!i){$('ucDevice').scrollTop=0;return}
+ $('ucBrand').hidden=i===2;$('ucBrand').value='';onlyStars=false
+ $('ucQuery').value=prefill?u.model:''
+ $('ucQuery').placeholder=i===1?'Марка, название или код модели':'Например, Sony WH-1000XM5'
+ $('ucQuery').focus();$('ucQuery').select();findRows()
+}
+function scheduleLookup(){clearTimeout(lookupTimer);lookupTimer=setTimeout(()=>findRows(),130)}
+function findRows(page=0){
+ clearTimeout(lookupTimer)
+ if(!ucSection||ucSection===3)return
+ $('ucFav').classList.toggle('on',onlyStars)
+ post({cmd:'lookup',q:$('ucQuery').value,eq:ucSection===2,brand:$('ucBrand').value,page,saved:onlyStars})
+}
+let viewModel=null,viewTone='',browseTicket=0
+function modelPreview(x){
+ viewModel=x;viewTone=''
+ $('modelHeading').textContent=x.label
+ $('modelTones').replaceChildren()
+ for(const item of [{name:'Любой цвет',hex:''},...Object.values(Drawings.palette)]){
+    const b=document.createElement('button')
+    b.title=item.name;b.setAttribute('aria-label',item.name);b.dataset.tone=item.hex
+    b.className=item.hex?'tone':'uTag'
+    if(item.hex)b.style.background=item.hex;else b.textContent=item.name
+    b.onclick=()=>{viewTone=item.hex;loadModelPhoto()}
+    $('modelTones').append(b)
+ }
+ $('modelView').showModal()
+ loadModelPhoto()
+}
+function loadModelPhoto(){
+ if(!viewModel)return
+ const img=$('modelPreviewImg')
+ img.hidden=true;img.removeAttribute('src');img.alt=viewModel.label
+ $('modelTry').disabled=true
+ const title=Object.values(Drawings.palette).find(c=>c.hex===viewTone)?.name
+ $('modelWeb').textContent=title?'Ищу фото · '+title.toLowerCase()+'…':'Ищу фото модели…'
+ all('#modelTones button').forEach(b=>{b.classList.toggle('on',b.dataset.tone===viewTone);b.setAttribute('aria-pressed',b.dataset.tone===viewTone)})
+ post({cmd:'catalogPhoto',id:viewModel.id,hex:viewTone,ticket:++browseTicket})
+}
+function showModelPhoto(p){
+ if(!viewModel||p.ticket!==browseTicket)return
+ const img=$('modelPreviewImg')
+ $('modelTry').disabled=false
+ if(p.src&&p.id===viewModel.id&&p.hex===viewTone){
+    img.src=p.src;img.hidden=false
+    $('modelWeb').textContent='Фото · '+p.source.replace(/^www\./,'')+(p.shade?' · '+p.shade:'')+(p.status==='cached'?' · кэш':'')
+ }else{
+    const fallback=Drawings.catalogView(viewModel.id,viewTone)
+    if(fallback){img.src=fallback;img.hidden=false}
+    const note={limited:'Лимит запросов',unavailable:'Каталог недоступен',shade:'Нет фото в этом цвете',missing:'Фото не найдено'}[p.status]||'Фото недоступно'
+    $('modelWeb').textContent=note+(fallback?' · иллюстрация':'')
+ }
+}
+function showRoutes(){
+ const u=model.lab.universal
+ let options=[new Option('Автовыбор · Galaxy Buds или активные наушники','')]
+ for(let e of recentRoutes)options.push(new Option(e.label+(e.system?' · системный':'')+(e.galaxy?' · авто':''),e.key))
+ $('routeOptions').replaceChildren(...options);$('routeOptions').value=u.pinned?u.route:''
+}
+function universalMessage(d){
+ if(d.catalogPhoto){showModelPhoto(d.catalogPhoto);return true}
+ if(d.routes){recentRoutes=d.routes;showRoutes();return true}
+ if(d.catalogNote){$('ucUpdateNote').textContent=d.catalogNote;return true}
+ if(!d.library)return false
+ const a=d.library,u=model.lab.universal,g=model.lab.generic
+ if(ucSection===3||a.q!==$('ucQuery').value||a.eq!==(ucSection===2)||a.brand!==$('ucBrand').value||a.saved!==onlyStars)return true
+ let rows=$('ucRows');rows.replaceChildren();rows.scrollTop=0;ucPage=a.page
+ let first=a.page*30
+ $('ucTotal').textContent=a.total?(first+1)+'–'+(first+a.results.length)+' из '+a.total+(a.eq?' · '+(u.assign?'Для выбранного выхода':'Подключи наушники'):' · '+(g?'Выбор модели':'Просмотр каталога')):'Нет совпадений'
+ $('ucPrev').disabled=!a.page;$('ucNext').disabled=first+a.results.length>=a.total
+ if(!a.total){let hint=document.createElement('div');hint.id='ucEmpty';hint.textContent=onlyStars?'Нажми ☆ у модели или профиля, чтобы сохранить их здесь.':'Совпадений нет. Попробуй убрать поколение или часть названия. Перед применением сверь модель.';rows.append(hint)}
+ for(let x of a.results){
+    let el=document.createElement('div');el.className='uResult'
+    el.innerHTML='<button class="uFav" aria-label="В избранное"></button><div class="uHead"><b></b><small></small></div>'
+    let star=el.firstChild
+    if(!a.eq){
+       const thumb=document.createElement('img');thumb.alt='';thumb.className='artThumb';thumb.hidden=true;thumb.dataset.item=x.id
+       const browse=document.createElement('button');browse.className='browseModel'
+       browse.title='Найти фото '+x.label+' в интернете';browse.setAttribute('aria-label',browse.title);browse.onclick=()=>modelPreview(x)
+       browse.append(thumb,'Фото');star.after(browse);Drawings.thumbnail(x.id,thumb)
+    }
+    function drawStar(){star.textContent=x.star?'★':'☆';star.classList.toggle('on',x.star);star.setAttribute('aria-pressed',x.star)}
+    drawStar()
+    star.onclick=()=>{x.star=!x.star;drawStar();send('favorite',x.id);if(onlyStars)findRows(ucPage)}
+    el.querySelector('b').textContent=x.label
+    el.querySelector('small').textContent=x.subtitle+(x.pref?' · основной':'')+(a.eq?' · '+(x.pad/10)+' дБ':'')
+    if(a.eq){
+       let plot=document.createElementNS('http://www.w3.org/2000/svg','svg')
+       plot.setAttribute('class','uGraph');plot.setAttribute('viewBox','0 0 106 34')
+       plot.innerHTML='<path d="M0 17H106" stroke="#394a54"/><polyline fill="none" stroke="var(--a)" stroke-width="1.7" stroke-linejoin="round"/>'
+       plot.lastChild.setAttribute('points',x.bands.map((v,i)=>(3+i*11)+','+(17-Math.min(15,Math.max(-15,v/9)))).join(' '))
+       el.append(plot)
+    }
+    let use=document.createElement('button');use.className='pale'
+    use.textContent=a.eq?(x.id===u.audio.filter&&u.audio.enabled?'Применён':model.available?'Применить':'Сохранить'):g?'Выбрать':'Найти EQ'
+    use.disabled=(a.eq||g)&&!u.assign
+    use.onclick=()=>{
+       if(!a.eq&&!g){ucTab(2);$('ucQuery').value=x.label;findRows();return}
+       send(a.eq?'pickFilter':'pickModel',x.id)
+       if(a.eq){$('catalogBox').close();tab(0);if($('uSettings').hidden)toggleDetails()}else ucTab(0)
+    }
+    el.append(use);rows.append(el)
+ }
+ return true
+}
+function updateUniversal(m){
+ const u=m.lab.universal;if(!u)return
+ const g=m.lab.generic,b=m.bud,a=u.audio,active=a.enabled&&u.current&&a.blend
+ document.body.classList.toggle('remoteOn',!!g&&b.online)
+ document.body.classList.toggle('airOn',!!g&&u.remote==='air')
+ document.body.classList.toggle('oneCell',!!g&&u.single)
+ $('n2').hidden=!!g&&u.modes===2
+ if(g){
+   document.querySelector('.device h2').textContent=u.model
+   $('status').querySelector('span').textContent=b.status
+   $('modelCode').textContent=u.code||'WINDOWS AUDIO'
+   $('caseTip').textContent=u.remoteInfo||''
+   if(u.single)$('bats').querySelector('span').textContent='Заряд'
+   $('budScene').disabled=true
+ }
+ let key=u.brands.join('|')
+ if(key!==ucBrandKey){ucBrandKey=key;$('ucBrand').replaceChildren(new Option('Все бренды',''),...u.brands.map(v=>new Option(v,v)))}
+ $('uStatus').textContent=active?(m.available?'Включён · '+a.blend+' %':'Сохранён'):(u.filters.toLocaleString('ru-RU')+' профилей')
+ $('uHelp').textContent=u.current?u.current+' · '+u.source+(a.enabled?'':' · выключено'):u.match?'Есть точная коррекция для '+u.model:'Коррекция по измерениям · '+u.names.toLocaleString('ru-RU')+' моделей'
+ $('uDetail').textContent=(u.match?'Точное совпадение найдено. ':'Точного профиля для этой модели нет. ')+(a.autoEq?'Автоподбор включён.':'Автоподбор заменит текущую коррекцию.')
+ $('uRecommend').classList.toggle('on',a.autoEq)
+ $('uRecommend').disabled=!u.assign||(!u.match&&!a.autoEq)
+ $('uDepth').hidden=!u.current
+ for(let k of ['mirror','fold','eqToggle']){setOn($(k),k==='mirror'?a.swap:k==='fold'?a.mono:a.enabled);$(k).disabled=!u.assign||(k==='eqToggle'&&!u.current)}
+ if(!$('uBlend').matches(':active')){$('uBlend').value=a.blend;$('uAmount').textContent=a.blend+' %'}
+ if(!$('uPan').matches(':active')){$('uPan').value=a.balance;$('uSide').textContent=sideText(a.balance)}
+ $('uPan').disabled=!u.assign
+ $('ucModel').textContent=!g&&!b.online?'Ожидаю наушники':u.model
+ $('ucMatch').textContent=!g&&!b.online?'Выбери стереовыход или подключи Galaxy Buds.':(a.model?'Выбрано вручную':u.visual?.air?'Модель по Bluetooth LE':!g?'Модель подтверждена наушниками':u.make?'Распознано по названию':'Имя из Windows')+(u.code?' · '+u.code:'')+(a.model?' · '+(u.endpoint||m.lab.displayName):'')
+ $('ucCapabilities').hidden=!g&&!b.online
+ $('ucCapabilities').textContent=g?'Сценарии, системный EQ, панорама, плеер и виджет. Уточнение модели меняет название, фото и подбор EQ.':b.primary===false?'Galaxy · базовые команды зависят от прошивки.':'Galaxy Buds Core · шумодав, касания, датчики и профили наушников.'
+ $('ucChoose').hidden=!g;$('ucReset').hidden=!g||!a.model;$('ucMonitor').hidden=!g
+ $('ucNative').hidden=!u.adapter||!!u.remote;$('ucNative').textContent='Подключить '+u.adapter
+ $('ucAir').hidden=!u.air||!!u.remote;$('ucBattery').hidden=!!u.remote
+ $('ucStop').hidden=!u.remote;$('ucRefresh').hidden=!u.remote||u.remote==='air';$('ucRefresh').disabled=u.remoteBusy
+ $('ucReadout').textContent=u.remoteBusy?'Жду ответа…':u.remoteInfo
+ $('ucRemoteHelp').textContent=u.air?'AirPods и Beats · приблизительный заряд и датчики по сигналу рядом. Возможны данные чужой пары. Убери другие пары и открой кейс. Если включена автопауза, датчики могут приостанавливать плеер.':(u.adapter?'Для '+u.adapter+' можно запросить состояние и доступные режимы шума. ':'')+'Заряд по BLE требует стандартной службы батареи и совпадения имени. Опрос каждые 45 секунд до отключения.'
+ $('ucMeta').textContent=u.models+' моделей · '+u.brands.length+' брендов · '+u.stamp
+ $('ucUpdate').disabled=u.databusy;$('ucUpdate').textContent=u.databusy?'Загрузка…':'Обновить модели'
+ if(!$('routeOptions').matches(':focus'))$('routeOptions').value=u.pinned?u.route:''
+}
+</script>

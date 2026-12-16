@@ -1,0 +1,277 @@
+<style>
+body.hasArt #photo:not([hidden]),body.hasArt.generic #photo:not([hidden]){display:flex!important}
+body.hasArt .uniphones,body.hasArt #fallback{display:none!important}
+#photo{border-radius:16px;cursor:pointer;isolation:isolate;outline-offset:3px}
+#photo:focus-visible{outline:2px solid var(--a)}
+#photo.userPicture{overflow:hidden}
+#photo img{width:100%;height:100%;object-fit:contain}
+.artPencil{position:absolute;bottom:2px;right:2px;width:29px;height:29px;display:grid;place-items:center;border:1px solid #ffffff27;border-radius:50%;background:#151c24dd;color:#b1bfcd;z-index:2;transition:color .15s,background .15s}
+#photo:hover .artPencil,#photo:focus-visible .artPencil{background:var(--a);color:#15222b}
+.artPencil svg{width:15px;height:15px}
+#ucArt{padding:18px 22px 20px;overflow:auto;min-height:0}
+.lookGrid{display:grid;grid-template-columns: minmax(190px,.83fr) minmax(280px,1.17fr);gap:22px}
+.lookCover{border-radius:18px;border:1px solid #394550;background:radial-gradient(ellipse at 50% 32%,#314449 2%,#1d2831 45%,#151b22 83%);padding:16px;min-width:0;display:flex;flex-direction:column;justify-content:center;text-align:center;align-items:center}
+#lookFrame{width:100%;aspect-ratio:1.27;overflow:hidden;border-radius:12px;display:flex;align-items:center;justify-content:center}
+#lookImage{display:block;width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 10px 6px #02050858)}
+#lookName{font-weight:600;letter-spacing:-.3px;font-size:17px;margin-top:8px;overflow-wrap:anywhere;max-width:100%}
+#lookOrigin{display:flex;gap:7px;align-items:center;font-size:12px;color:#bfced9;margin:6px 0}
+#lookColor{display:inline-block;width:11px;height:11px;border:1px solid #ffffff40;border-radius:50%}
+#lookFormText{font-size:11px;color:#9eb0c3;line-height:1.4}
+.lookControls{min-width:0}.lookControls .sub{font-size:12px;line-height:1.4;margin:5px 0}
+.lookControls h3{margin:0 0 8px}
+#artStyle{display:flex;gap:3px;padding:4px;background:#0f151c;border:1px solid #2a343e;border-radius:13px;margin:0 0 14px}
+#artStyle button{flex:1;background:none;color:#b1bfce;padding:7px 4px;font-size:12px;white-space:nowrap;border:0}
+#artStyle .on,#uTintAuto.on{background:#2c423f;color:var(--a)}
+#artForms{display:grid;grid-template-columns:repeat(8,1fr);gap:5px}
+#artForms button{padding:2px;background:#202832;border:1px solid #34404d;border-radius:9px;min-width:0;aspect-ratio:1}
+#artForms img{width:100%;height:100%;display:block;object-fit:contain}
+#artForms button.on,#artForms button:hover{border-color:var(--a);background:#233939}
+#artSwatches{display:flex;gap:9px;flex-wrap:wrap;margin:8px 0 11px}
+#artSwatches button{width:23px;height:23px;border:1px solid #ffffff42;outline-offset:2px;border-radius:50%;padding:0}
+#artSwatches button:hover,#artSwatches button.on{outline:2px solid var(--a)}
+#ownTint{display:flex;align-items:center;gap:7px;cursor:pointer;color:#bcc8d2;font-size:12px}
+#tintPicker{width:24px;height:24px;padding:0;border:0;margin:0;cursor:pointer;background:transparent}
+#artFormsHead{margin:7px 0}
+#artFormAuto,.artSmall{font-size:12px;padding:5px 8px}
+#artFormAuto.on{color:var(--a)}
+#lookFoot{border-top:1px solid #33404b;margin-top:17px;padding-top:14px;display:flex;align-items:center;gap:10px}
+#lookToast{color:#afbecb;font-size:12px;flex:1;overflow-wrap:anywhere}
+#lookToast.err{color:#f3ac7a}
+#pickPicture{display:block;width:100%;padding:16px;border:1px dashed #5d8f8b;border-radius:14px;background:#1f302f;color:var(--a);font-weight:600}
+#customSliders{display:grid;gap:10px;margin:15px 0}
+#customSliders label{display:grid;grid-template-columns:67px minmax(80px,1fr) 39px;font-size:12px;color:#c6d3df;align-items:center;gap:9px}
+#customSliders input{margin:0;padding:0;min-width:0;accent-color:var(--a)}
+#customSliders output{text-align:right}
+#artDeleted{color:#f1ab8d}
+#artCustom.dragging #pickPicture{outline:2px solid var(--a)}
+.uResult img.artThumb{width:57px;height:44px;object-fit:contain}
+#ucArt[hidden],#customSliders[hidden],#lookImage[hidden],#artCustom[hidden],#artPalette[hidden],#artShapes[hidden]{display:none!important}
+@media(max-height:650px){#artStyle{margin-bottom:9px}#artSwatches{margin:6px 0 7px}#artFormsHead{margin:4px 0}#ucArt{padding:12px 19px}#lookFoot{margin-top:11px;padding-top:10px}.lookCover{padding:10px 15px}#lookFrame{max-height:162px}#ucTabs button{padding:8px 14px}}
+#onlineBox{margin:11px 0 0;padding:12px 13px;border:1px solid #354550;border-radius:13px;background:#1a2530}
+#onlineBox[hidden],#lookOrigin[hidden]{display:none!important}
+#onlineBox label{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;cursor:pointer}
+#photoAllow{width:26px;height:15px;position:relative;border-radius:12px;border:1px solid #536474;appearance:none;background:#2d3741;padding:0;margin:0;cursor:pointer}
+#photoAllow:checked{background:var(--a);border-color:var(--a)}
+#photoAllow:before{content:'';position:absolute;top:2px;left:2px;width:9px;height:9px;border-radius:50%;background:#c9d2de}
+#photoAllow:checked:before{left:13px;background:#152b2a}
+#photoFetch{border-radius:8px;color:var(--a);background:#263f3e;padding:6px 10px;font-size:12px;min-width:90px}
+#photoFetch:disabled{opacity:.55}
+#photoState{font-size:12px;line-height:1.4;margin:8px 0 0;color:#cedce7}
+#photoState.warn{color:#f9bb8f}
+#photoPrivacy{font-size:11px;color:#99adbf;line-height:1.4;margin:5px 0 0}
+#lookFormText{overflow-wrap:anywhere;max-width:100%}
+@media(max-height:650px){#onlineBox{margin-top:7px;padding:8px 10px}#photoState{margin-top:4px}#photoPrivacy{margin-top:2px}}
+</style>
+<div id="ucArt" hidden>
+ <div class="lookGrid">
+  <div class="lookCover">
+    <div id="lookFrame"><img id="lookImage" hidden draggable="false" alt=""></div>
+    <div id="lookName"></div>
+    <div id="lookOrigin"><i id="lookColor"></i><span id="lookTone"></span></div>
+    <div id="lookFormText"></div>
+  </div>
+  <div class="lookControls">
+    <h3>Изображение наушников</h3>
+    <div id="artStyle"><button data-mode="auto">Авто</button><button data-mode="volume">Объём</button><button data-mode="line">Контур</button><button data-mode="custom">Своё фото</button></div>
+    <div id="artPalette">
+     <div class="split"><button id="uTintAuto" class="uTag artSmall" onclick="chooseTint('')">Автоцвет</button><label id="ownTint"><input type="color" id="tintPicker" value="#798391" oninput="chooseTint(this.value)">Свой оттенок</label></div>
+     <div id="artSwatches"></div>
+     <p class="sub" id="artHint"></p>
+     <div id="onlineBox">
+       <div class="split"><label><input id="photoAllow" type="checkbox" onchange="allowPhotos(this.checked)">Фото из интернета</label><button id="photoFetch" onclick="tryPhoto()">Найти фото</button></div>
+       <p id="photoState" role="status"></p><p id="photoPrivacy">Поиск по названию модели в каталогах. Цвет сверяется на ПК. Фото сохраняется локально.</p>
+     </div>
+     <div id="artShapes">
+       <div class="split" id="artFormsHead"><b>Форма корпуса</b><button id="artFormAuto" class="ghost" onclick="chooseForm(-1)">По модели</button></div>
+       <div id="artForms"></div>
+     </div>
+     <p class="sub" id="artLineInfo"></p>
+    </div>
+    <div id="artCustom" hidden>
+      <input type="file" id="pictureFile" accept="image/png,image/jpeg,image/webp" hidden onchange="readPicture(this.files[0]);this.value=''">
+      <button id="pickPicture" onclick="$('pictureFile').click()">Выбрать файл</button>
+      <p class="sub">PNG, JPEG или WebP до 12 МБ. Копия хранится на этом ПК. Оригинал останется без изменений.</p>
+      <div id="customSliders">
+        <label>Масштаб<input id="lookZoom" type="range" min="60" max="220" step="1"><output></output></label>
+        <label>По оси X<input id="lookX" type="range" min="-60" max="60" step="1"><output></output></label>
+        <label>По оси Y<input id="lookY" type="range" min="-60" max="60" step="1"><output></output></label>
+      </div>
+      <div class="split"><button id="lookCenter" class="ghost artSmall" onclick="centerPicture()">По центру</button><button id="artDeleted" class="ghost artSmall" onclick="clearPicture()">Удалить копию</button></div>
+    </div>
+  </div>
+ </div>
+ <div id="lookFoot"><button class="ghost" onclick="resetLook()">Вернуть авто</button><span id="lookToast" role="status"></span><button class="pale" id="lookSave" onclick="storeLook()">Сохранить</button></div>
+</div>
+<script>
+document.getElementById('catalogBox').append(document.getElementById('ucArt'))
+let look=null,lookKey='',lookUpload='',removeCopy=false,picturePending=false,artBusy=false,lookGeneration=0
+let photoTicket=0,photoPending=false,photoPreview=null,photoError=''
+function clearTrial(){
+ if(photoPending)post({cmd:'photoStop'})
+ photoTicket++;photoPending=false;photoPreview=null;photoError=''
+}
+function allowPhotos(value){
+ clearTrial();look.web=value;look.preferWeb=false;look.form=-1
+ artText('Нажми «Сохранить», чтобы применить настройку для этой пары.');previewLook()
+}
+function tryPhoto(){
+ if(photoPending||$('photoFetch').disabled)return
+ const v=model.lab.universal.visual
+ photoPending=true;photoError='';previewLook()
+ post({cmd:'photoTry',ticket:++photoTicket,pair:v.pair,id:v.id,hex:look.tint||v.detected?.hex||''})
+}
+function photoResult(p){
+ if(!look||p.ticket!==photoTicket)return
+ photoPending=false
+ const v=model.lab.universal.visual
+ if(p.src&&v.pair===p.pair&&v.id===p.id&&(look.tint||v.detected?.hex||'')===p.hex){
+   photoPreview=p;look.preferWeb=true;look.form=-1;photoError=''
+   artText('Фото найдено. Нажми «Сохранить», чтобы его применить.')
+ }else photoError=p.src?'changed':p.status
+ previewLook()
+}
+function renderOnline(v,u,r,hex){
+ const box=$('onlineBox');box.hidden=look.style!=='auto'
+ if(box.hidden)return
+ const allowed=look.web!==false,net=Drawings.online(v,look,photoPreview)
+ const known=!hex||Object.values(Drawings.palette).some(c=>c.hex===hex)
+ let status=photoPending?'loading':photoError||net?.status||''
+ if(!allowed)status='off'
+ else if(!u.assign)status='disconnected'
+ else if(!v.id)status='unknown'
+ else if(!known)status='custom'
+ else if(look.form>=0)status='shape'
+ else if(!photoPending&&!photoError&&r.kind==='Из приложения Samsung')status='native'
+ const labels={
+    loading:'Ищу фото в каталогах…',limited:'Каталог ограничил запросы. Попробуй позже.',unavailable:'Не удалось получить фото. Проверь интернет или повтори позже.',
+    shade:'Модель найдена, но фото в этом цвете нет.',missing:'Точного совпадения в каталогах нет. Можно выбрать своё фото.',
+    off:'Используются только встроенные изображения и твоё фото.',native:'Для этой пары уже есть фото Samsung. Можно найти другое.',
+    unknown:'Сначала выбери модель на вкладке «Модели».',disconnected:'Подключи наушники или выбери выход Windows.',
+    shape:'Для автопоиска снова нажми «Авто».',custom:'Для поиска выбери цвет из палитры или «Автоцвет».',
+    wait:'Между запросами нужна пауза. Попробуй позже.',changed:'Пара или цвет изменились. Повтори поиск.',
+    cached:'Фото загружено из локального кэша.',memory:'Фото открыто, но сохранить его на диск не удалось.',
+    ok:'Фото найдено в каталоге.'
+ }
+ let info=labels[status]||'Если в базе нет фото, CoreTune найдёт его после сохранения.'
+ if(net?.src&&!hex&&['ok','cached'].includes(status))info='Подбор по модели. Уточни цвет наушников в палитре.'
+ $('photoState').textContent=info
+ $('photoState').classList.toggle('warn',['missing','unavailable','limited','shade','memory','changed','wait'].includes(status))
+ $('photoAllow').checked=allowed;$('photoAllow').disabled=artBusy
+ $('photoFetch').disabled=artBusy||!allowed||!v.id||!u.assign||!known||status==='loading'||status==='shape'
+ $('photoFetch').textContent=status==='loading'?'Поиск…':net?.src?'Обновить':'Найти фото'
+}
+function artText(text,warning=false){$('lookToast').textContent=text;$('lookToast').classList.toggle('err',warning)}
+function updateLook(m,r){
+ if(!look||!$('catalogBox').open||ucSection!==3)return
+ if(lookKey!==m.lab.universal.visual.pair){initializeLook();artText('Устройство изменилось. Проверь выбранную пару.',true)}
+ else if(!artBusy)previewLook()
+}
+function afterAtlas(){
+ all('.artThumb').forEach(el=>Drawings.thumbnail(el.dataset.item,el))
+ if(look&&ucSection===3){formButtons();previewLook()}
+}
+function formButtons(){
+ $('artForms').replaceChildren()
+ Drawings.forms.forEach((name,i)=>{
+    const b=document.createElement('button'),img=document.createElement('img')
+    b.title=name;b.setAttribute('aria-label',name);b.onclick=()=>chooseForm(i)
+    img.alt='';img.src=Drawings.render(i,'',true);b.append(img);$('artForms').append(b)
+ })
+}
+function initializeLook(){
+ const u=model.lab.universal
+ if(!u.visual)return
+ clearTrial();lookGeneration++;picturePending=artBusy=false;lookKey=u.visual.pair;removeCopy=false;lookUpload=''
+ look={...u.audio.art}
+ $('artSwatches').replaceChildren()
+ Object.values(Drawings.palette).forEach(({hex,name})=>{
+    const button=document.createElement('button')
+    button.title=name;button.setAttribute('aria-label',name);button.dataset.hex=hex;button.style.backgroundColor=hex
+    button.onclick=()=>chooseTint(hex);$('artSwatches').append(button)
+ })
+ all('#artStyle button').forEach(button=>button.onclick=()=>{
+    if(artBusy||picturePending)return
+    if(look.style!==button.dataset.mode)clearTrial()
+    look.style=button.dataset.mode
+    if(look.style==='line'||look.style==='auto')look.form=-1
+    previewLook()
+ })
+ for(let [key,id] of [['zoom','lookZoom'],['x','lookX'],['y','lookY']]){
+    $(id).oninput=()=>{look[key]=+$(id).value;previewLook()}
+ }
+ formButtons();artText(u.assign?'Настройка для этой пары и полного виджета.':'Подключи наушники для сохранения.',!u.assign)
+ previewLook()
+}
+function chooseForm(i){if(artBusy)return;look.form=i;previewLook()}
+function chooseTint(hex){if(artBusy)return;clearTrial();look.preferWeb=false;look.tint=hex;previewLook()}
+function resetLook(){
+ if(artBusy||picturePending)return
+ clearTrial();lookUpload='';removeCopy=false;look={web:true,preferWeb:false,style:'auto',tint:'',form:-1,x:0,y:0,zoom:100,file:model.lab.universal.audio.art.file}
+ artText('Автоподбор включится после сохранения.');previewLook()
+}
+function previewLook(){
+ if(!look)return
+ const u=model.lab.universal,v=u.visual
+ const file=lookUpload||(!removeCopy&&Drawings.custom(v)),own=look.style==='custom'
+ $('lookName').textContent=v.name
+ const result=Drawings.put($('lookImage'),removeCopy?{...v,custom:''}:v,look,lookUpload,photoPreview)
+ $('lookFormText').textContent=own&&!file?'Выбери изображение':result.kind
+ $('lookOrigin').hidden=own
+ let hex=look.tint||v.detected?.hex||''
+ $('lookColor').style.background=hex||'#9298a4'
+ $('lookTone').textContent=look.tint?(Object.values(Drawings.palette).find(c=>c.hex===look.tint)?.name||hex.toUpperCase())+' · вручную':v.detected?v.detected.name+' · авто':'Цвет не определён'
+ $('artHint').textContent=v.detected?v.source+' · '+v.detected.name.toLowerCase():'Цвет не определён. Можно выбрать оттенок вручную.'
+ $('artPalette').hidden=own;$('artCustom').hidden=!own
+ renderOnline(v,u,result,hex)
+ $('artShapes').hidden=look.style!=='volume'
+ $('artLineInfo').hidden=look.style!=='line'
+ $('artLineInfo').textContent=v.design.mapped?'Рисунок модели или серии из базы PairFree.':'Для этой модели показан близкий по форме контур.'
+ $('uTintAuto').classList.toggle('on',!look.tint)
+ $('artFormAuto').classList.toggle('on',look.form<0)
+ $('tintPicker').value=hex||'#9da6b6'
+ all('#artStyle button').forEach(b=>{let chosen=b.dataset.mode===look.style;b.classList.toggle('on',chosen);b.setAttribute('aria-pressed',chosen)})
+ all('#artForms button').forEach((b,i)=>{const on=result.slot===i;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)})
+ all('#artSwatches button').forEach(b=>{let on=b.dataset.hex===hex;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on)})
+ for(let [key,id] of [['zoom','lookZoom'],['x','lookX'],['y','lookY']]){
+    let bar=$(id);if(!bar.matches(':active'))bar.value=look[key];bar.nextElementSibling.textContent=look[key]+'%'
+ }
+ $('lookSave').disabled=artBusy||picturePending||photoPending||!u.assign||own&&!file||lookKey!==v.pair
+ $('pickPicture').textContent=picturePending?'Читаю картинку…':file?'Заменить изображение':'Выбрать файл'
+ $('pickPicture').disabled=artBusy||picturePending
+ $('customSliders').hidden=$('lookCenter').hidden=$('artDeleted').hidden=!file
+}
+function centerPicture(){look.zoom=100;look.x=look.y=0;previewLook()}
+function clearPicture(){
+ if(artBusy||picturePending)return
+ removeCopy=true;lookUpload='';look.style='auto';centerPicture();artText('Копия будет удалена после сохранения. Исходный файл останется.',true)
+}
+async function readPicture(file){
+ if(!file||picturePending||artBusy)return
+ if(!['image/png','image/jpeg','image/webp'].includes(file.type)||file.size>12*1024*1024){artText('Выбери PNG, JPEG или WebP до 12 МБ.',true);return}
+ const gen=++lookGeneration;picturePending=true;previewLook()
+ let bitmap
+ try{
+    const head=new Uint8Array(await file.slice(0,12).arrayBuffer())
+    if(!(head[0]===137&&head[1]===80||head[0]===255&&head[1]===216||head[0]===82&&head[1]===73&&head[8]===87&&head[9]===69))throw Error()
+    bitmap=await createImageBitmap(file,{imageOrientation:'from-image'})
+    if(gen!==lookGeneration)return
+    let scale=Math.min(1,640/Math.max(bitmap.width,bitmap.height))
+    let c=document.createElement('canvas');c.width=Math.max(1,Math.round(bitmap.width*scale));c.height=Math.max(1,Math.round(bitmap.height*scale))
+    let ctx=c.getContext('2d');ctx.imageSmoothingQuality='high';ctx.drawImage(bitmap,0,0,c.width,c.height)
+    let url=c.toDataURL('image/png');if(!url.startsWith('data:image/png;base64,')||url.length>3000000)throw Error()
+    lookUpload=url;removeCopy=false;look.style='custom';centerPicture();artText('Проверь положение и нажми «Сохранить».')
+ }catch{if(gen===lookGeneration)artText('Не удалось прочитать изображение. Попробуй другой файл.',true)}
+ finally{bitmap?.close();if(gen===lookGeneration){picturePending=false;previewLook()}}
+}
+function storeLook(){
+ if(!look||$('lookSave').disabled)return
+ artBusy=true;previewLook()
+ post({cmd:'artSave',pair:lookKey,settings:look,upload:lookUpload,remove:removeCopy})
+}
+function lookResult(result){
+ artBusy=false
+ if(result.ok){$('catalogBox').close();note(result.message)}
+ else{previewLook();artText(result.message,true)}
+}
+document.getElementById('catalogBox').addEventListener('close',()=>{clearTrial();lookGeneration++;look=null;lookUpload='';$('lookImage').removeAttribute('src')})
+</script>
